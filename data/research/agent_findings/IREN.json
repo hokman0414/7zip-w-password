@@ -1,13 +1,13 @@
 {
   "ticker": "IREN",
   "company": "IREN Limited",
-  "researched_at": "2026-11-12T21:45:00Z",
+  "researched_at": "2026-12-02T04:15:00Z",
   "agent_id": "research-agent-c",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For the quarter ended September 30, 2026, IREN reported total revenue of $228 million, up 66% sequentially, including AI Cloud revenue of $200 million (AI Cloud Services $135 million and AI Cloud Lease $65 million), up 182% sequentially, and an AI Cloud segment gross margin of 86%.",
+      "claim": "For the quarter ended September 30, 2026, IREN reported total revenue of $228 million, up 66% sequentially, including AI Cloud revenue of $200 million, made up of $135 million of AI Cloud Services and $65 million of AI Cloud Lease, up 182% sequentially, and an AI Cloud segment gross margin of 86% before depreciation, amortization and site-level costs.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
@@ -17,7 +17,7 @@
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "The same quarter produced a net loss of $263 million, versus net income of $385 million a year earlier, and Bitcoin mining revenue fell to $28 million from $233 million; adjusted EBITDA was $66 million versus $92 million a year earlier.",
+      "claim": "The same quarter produced a net loss of $263 million, versus net income of $385 million a year earlier, and Bitcoin mining revenue fell to $28 million from $233 million. Adjusted EBITDA was $66 million versus $92 million a year earlier.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
@@ -37,7 +37,7 @@
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "The more than $4 billion ARR target, previously set for year-end 2026, is now targeted for January 31, 2027 and may extend to the end of February 2027 after a customer-requested design change and supplier timing; the company warns ARR is not GAAP revenue and recognized revenue may be materially lower.",
+      "claim": "The more than $4 billion ARR target, previously set for year-end 2026, is now targeted for January 31, 2027 and may extend to the end of February 2027 after a customer-requested design change and supplier timing. The company warns ARR is not GAAP revenue and recognized revenue may be materially lower.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
@@ -47,9 +47,19 @@
     {
       "dimension": "technological",
       "topic": "contract",
-      "claim": "Horizon 1 was delivered to and accepted by Microsoft in August 2026 and remained in service, and AI Cloud lease revenue of $65 million in the quarter included revenue under the Microsoft Agreement after that acceptance; a Microsoft-requested network design change extended Horizon delivery dates without delay credits while fees, credits and cost reimbursements were still being discussed.",
+      "claim": "Horizon 1 was delivered to and accepted by Microsoft in August 2026 and remained in service, and AI Cloud lease revenue of $65 million in the quarter included revenue under the Microsoft Agreement after that acceptance.",
       "evidence_type": "verified",
       "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "Certain contracted capacity that IREN had targeted to deliver by December 31, 2026 is now expected in the following quarter because of a customer-requested design change, supply timing and third-party delays, and the company said completion on the revised timeline is not assured.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
       "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-11-05"
@@ -77,7 +87,7 @@
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "On December 4, 2025, IREN priced a registered direct offering of 39,699,102 ordinary shares at $41.12 per share, for aggregate proceeds of $1,632,427,074.24 before expenses.",
+      "claim": "IREN's December 4, 2025 prospectus supplement offered 39,699,102 ordinary shares at $41.12 per share, the December 2, 2025 closing price, for $1,632,427,074.24 of proceeds before expenses, with delivery expected on or about December 8, 2025.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044381/ny20060080x3_424b5.htm",
@@ -97,7 +107,7 @@
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "At September 30, 2026, six series of convertible notes had $6.746 billion of outstanding principal, maturing from December 2029 to December 2033 with coupons from 0% to 3.50%, and 127,225,107 shares issuable on those notes were excluded from diluted EPS because the quarter was a loss; the conversion-price trigger for the 2029 and 2030 notes was met, and no new convertible notes were issued in the quarter.",
+      "claim": "At September 30, 2026, six series of convertible notes had $6.746 billion of outstanding principal, maturing from December 2029 to December 2033 with coupons from 0% to 3.50%, and 127,225,107 shares issuable on those notes were excluded from diluted EPS because the quarter was a loss. The conversion-price trigger for the 2029 and 2030 notes was met, and no new convertible notes were issued in the quarter.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
@@ -183,6 +193,16 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
       "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "At the November 24, 2026 annual meeting, shareholders approved ordinary-share repurchases under prepaid-forward transactions by 293,779,457 votes to 305,120 and under capped-call transactions by 289,018,510 votes to 4,509,003. The December 1, 2026 8-K does not state how many shares will be repurchased.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/ef20086906_8k.htm",
+      "source_title": "IREN Limited Form 8-K reporting November 24, 2026 annual meeting results",
+      "published_date": "2026-12-01"
     }
   ],
   "upcoming_catalysts": [
@@ -218,7 +238,7 @@
       "stage": "implementation",
       "industry": "data centers",
       "bottleneck": "Grid interconnection studies, ERCOT large-load approval changes, and conditional Batch Zero inclusion before power can be energized",
-      "revenue_mechanism": "Secured grid power is what IREN sells as AI Cloud capacity. The company said the 2 GW Sweetwater Hub had conditional inclusion in ERCOT Batch Zero as base load, which is not yet operating revenue.",
+      "revenue_mechanism": "Secured grid power is what IREN sells as AI Cloud capacity. The earnings release said the 2 GW Sweetwater Hub had conditional inclusion in ERCOT Batch Zero as base load, which is not yet operating revenue.",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
       "published_date": "2026-11-05"
@@ -263,7 +283,7 @@
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Registered direct offering of 39,699,102 ordinary shares at $41.12 per share for $1,632,427,074.24 of proceeds before expenses.",
+      "description": "Registered direct offering of 39,699,102 ordinary shares at $41.12 per share, the December 2, 2025 closing price, for $1,632,427,074.24 of proceeds before expenses. The prospectus supplement was filed December 4, 2025 and expected delivery on or about December 8, 2025.",
       "date": "2025-12-04",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044381/ny20060080x3_424b5.htm"
     },
@@ -294,5 +314,5 @@
     }
   ],
   "going_concern_warning": false,
-  "notes": "The 10-Q states that cash, expected operating cash flow and normal-course financing should be sufficient for at least 12 months, and it does not contain going-concern language. ARR is a company operating metric, not GAAP revenue, and the earnings release says recognized revenue may be materially lower. The historical headline dollar value of the Microsoft contract was not restated in the current 10-Q, so it is omitted; the filing does confirm Horizon 1 acceptance in August 2026 and $3.645 billion of GPU Financing 1.0 supporting Horizons 1-4. The December 4, 2025 prospectus describes a concurrent confidential convertible offering of $1.0 billion 0.25% notes due 2032 and $1.0 billion 1.00% notes due 2033, plus $150 million greenshoes, and tells readers not to assume that concurrent offering closed. Outstanding convertible principal of $6.746 billion is from the September 30, 2026 10-Q. The $3.0 billion of convertible-note proceeds in the June 2026 quarter is from the November 5, 2026 earnings-release cash-flow statement. GPU Financing 3.0 is described in the notes as $363 million at 9.51%; a debt-maturity table also shows a $355 million carrying amount. The claim uses the note narrative."
+  "notes": "The 10-Q states that cash, expected operating cash flow and normal-course financing should be sufficient for at least 12 months, and the downloaded 10-Q text does not contain going-concern language. ARR is a company operating metric, not GAAP revenue, and the earnings release says recognized revenue may be materially lower. The December 4, 2025 prospectus describes a concurrent confidential offering of $1.0 billion 0.25% notes due 2032 and $1.0 billion 1.00% notes due 2033, plus $150 million greenshoes on each, and tells readers not to assume that concurrent offering closed. Outstanding convertible principal of $6.746 billion is from the September 30, 2026 10-Q. The $3.0 billion of convertible-note proceeds in the June 2026 quarter is from the November 5, 2026 earnings-release cash-flow statement, whose columns are the September 30, 2026 quarter and then the June 30, 2026 quarter. GPU Financing 2.0 is shown as $2,447 million of borrowing capacity in the debt note and described in narrative as up to $2.4 billion; funded plus remaining commitment is $947 million plus $1,500 million. The November 24, 2026 shareholder approvals of prepaid-forward and capped-call repurchases were reported on December 1, 2026 and do not quantify shares. Investing cash outflow of $5.146 billion is the September 30, 2026 column of the earnings-release cash-flow statement and matches the 10-Q financing discussion of hardware and construction spending. The Horizon acceptance finding is positive because Horizon 1 is in service, while the separate capacity finding records the later-horizon delay."
 }
