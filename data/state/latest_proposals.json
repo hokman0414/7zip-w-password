@@ -1,14 +1,14 @@
 {
- "run_id": "daily-20261130T150707Z",
- "created_at": "2026-11-30T15:07:07.805599+00:00",
+ "run_id": "daily-20261202T041758Z",
+ "created_at": "2026-12-02T04:17:58.371148+00:00",
  "proposals": [
   {
    "symbol": "MPTI",
    "side": "sell",
-   "quantity": 1.321554,
-   "est_value": 84.75,
+   "quantity": 0.074877,
+   "est_value": 5.04,
    "order_type": "market",
-   "from_weight": 0.0169,
+   "from_weight": 0.0104,
    "to_weight": 0.01,
    "rationale": "research critical veto (SEVERE_DILUTION); cap 1%",
    "kind": "risk_trim",
@@ -20,7 +20,7 @@
     "type": "market",
     "time_in_force": "gfd",
     "market_hours": "regular_hours",
-    "quantity": "1.321554"
+    "quantity": "0.074877"
    }
   },
   {
@@ -33,7 +33,7 @@
   {
    "symbol": "SPY",
    "side": "buy",
-   "dollar_amount": 1264.58,
+   "dollar_amount": 874.63,
    "order_type": "market",
    "rationale": "idle cash above the 5% reserve goes to the diversified core fund (beta ~1, capped at 20% weight)",
    "kind": "core_reinvest",
@@ -45,7 +45,7 @@
     "type": "market",
     "time_in_force": "gfd",
     "market_hours": "regular_hours",
-    "dollar_amount": "1264.58"
+    "dollar_amount": "874.63"
    }
   }
  ]

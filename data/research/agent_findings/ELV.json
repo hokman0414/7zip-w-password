@@ -1,13 +1,13 @@
 {
   "ticker": "ELV",
   "company": "Elevance Health, Inc.",
-  "researched_at": "2026-11-12T21:45:00Z",
+  "researched_at": "2026-12-02T04:15:00Z",
   "agent_id": "research-agent-c",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For the quarter ended September 30, 2026, Elevance reported operating revenue of $50.4 billion, up 0.7% year over year, diluted EPS of $6.27 and adjusted diluted EPS of $6.99; the benefit expense ratio was 90.6%, 70 basis points lower than 91.3% a year earlier, which the company attributed to better Medicare Advantage and Individual ACA performance.",
+      "claim": "For the quarter ended September 30, 2026, Elevance reported operating revenue of $50.440 billion, up 0.7% year over year, shareholders' net income of $1.365 billion, diluted EPS of $6.27 and a benefit expense ratio of 90.6%, 70 basis points lower than 91.3% a year earlier, which the company attributed to better Medicare Advantage and Individual ACA performance.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000068/a3q2026elvearningsrelease.htm",
@@ -17,7 +17,7 @@
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "On October 21, 2026, Elevance raised full-year 2026 diluted EPS guidance to at least $22.00 and adjusted diluted EPS guidance to at least $29.00, raised operating cash flow guidance to at least $6.5 billion, and said it was confident in at least 12% growth in adjusted diluted EPS in 2027 from a baseline of at least $26.75.",
+      "claim": "On October 21, 2026, Elevance raised full-year 2026 diluted EPS guidance to at least $22.00 and adjusted diluted EPS guidance to at least $29.00, raised operating cash flow guidance to at least $6.5 billion, and said it was confident in at least 12% growth in adjusted diluted EPS in 2027 from a baseline of at least $26.75 that excludes non-recurring net investment income, other non-operating items and targeted one-time investments. Nine-month operating cash flow was already $7.512 billion.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000068/a3q2026elvearningsrelease.htm",
@@ -27,7 +27,7 @@
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "On November 10, 2026, Elevance reaffirmed full-year 2026 shareholders' earnings of at least $22.00 per diluted share, including about $7.00 per share of net unfavorable items, adjusted earnings of at least $29.00 per diluted share, and a benefit expense ratio of 90.2% plus or minus 50 basis points.",
+      "claim": "On November 10, 2026, Elevance said officers would reaffirm full-year 2026 shareholders' earnings of at least $22.00 per diluted share, including about $7.00 per share of net unfavorable items, adjusted earnings of at least $29.00 per diluted share, and a benefit expense ratio of 90.2% plus or minus 50 basis points.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000074/elv-20261110.htm",
@@ -37,7 +37,7 @@
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Health Benefits third-quarter operating gain fell 27.5% to $436 million from $601 million, and the segment margin fell to 1.0% from 1.4%; nine-month reportable-segment operating gain was $5.118 billion, down 25.7%, and included a $935 million accrual for the February 27, 2026 CMS Medicare Advantage risk-adjustment notice.",
+      "claim": "Health Benefits third-quarter operating gain fell 27.5% to $436 million from $601 million, and the segment margin fell to 1.0% from 1.4%. Nine-month total operating gain was $5.118 billion, down 25.7%, and the nine-month Corporate & Other result included a $935 million accrual for the February 27, 2026 CMS Medicare Advantage risk-adjustment notice.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000068/a3q2026elvearningsrelease.htm",
@@ -77,7 +77,7 @@
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "At September 30, 2026, cash and cash equivalents were $10.348 billion and the carrying value of long-term debt was $30.757 billion, of which $375 million was current; the company said it was in compliance with its debt covenants, and quarterly interest expense was $358 million.",
+      "claim": "At September 30, 2026, cash and cash equivalents were $10.348 billion and the carrying value of long-term debt was $30.757 billion, of which $375 million was current. Quarterly interest expense was $358 million. The revolving credit facility and commercial paper program were undrawn, and the company said it was in compliance with its debt covenants.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
@@ -87,7 +87,7 @@
     {
       "dimension": "legal",
       "topic": "legal",
-      "claim": "Elevance accrued about $935 million at March 31, 2026 for resubmission of certain Medicare Advantage risk-adjustment data tied to a February 2026 CMS notice, paid CMS $342 million on May 27, 2026, and still carried a $593 million accrual at September 30, 2026; management said the liability could be about $320 million lower or $320 million higher than the original accrual.",
+      "claim": "Elevance accrued about $935 million at March 31, 2026 for resubmission of certain Medicare Advantage risk-adjustment data tied to a February 2026 CMS notice, paid CMS $342 million on May 27, 2026, and still carried a $593 million accrual at September 30, 2026. Management said the liability could be about $320 million lower or $320 million higher than the original accrual.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
@@ -107,7 +107,7 @@
     {
       "dimension": "legal",
       "topic": "legal",
-      "claim": "The DOJ False Claims Act case United States v. Anthem, Inc., alleging inaccurate Medicare Part C diagnosis data, remains pending, with fact discovery scheduled to finish on November 20, 2026 and expert discovery on August 2, 2027; Elevance said the ultimate outcome cannot presently be determined.",
+      "claim": "The DOJ False Claims Act case United States v. Anthem, Inc., alleging inaccurate Medicare Part C diagnosis data, remained pending in the October 21, 2026 10-Q, with fact discovery then scheduled to finish on November 20, 2026 and expert discovery on August 2, 2027. Elevance said the ultimate outcome cannot presently be determined.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
@@ -117,7 +117,7 @@
     {
       "dimension": "political",
       "topic": "policy",
-      "claim": "CMS 2027 Medicare Advantage Star Ratings, released in October 2026 and used for 2028 payments, put about 49% of Elevance's current Medicare Advantage members in plans rated 4.0 Stars or higher, down from about 55% under the 2026 ratings that apply to 2027 payments; plans need 4.0 Stars or higher to qualify for bonus payments.",
+      "claim": "CMS 2027 Medicare Advantage Star Ratings, released in October 2026 and used for 2028 payments, put about 49% of Elevance's current Medicare Advantage members in plans rated 4.0 Stars or higher, down from about 55% under the 2026 ratings that apply to 2027 payments. Plans need 4.0 Stars or higher to qualify for bonus payments.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
@@ -137,7 +137,7 @@
     {
       "dimension": "political",
       "topic": "policy",
-      "claim": "The One Big Beautiful Bill Act, signed July 4, 2025, requires more frequent Medicaid reverification and work or community-engagement requirements for certain ACA Medicaid expansion adults, and changes Medicaid state-directed payments and provider taxes; Elevance said many Medicaid-related provisions are effective in 2027 and 2028, and states may implement some as early as 2026.",
+      "claim": "The One Big Beautiful Bill Act, signed July 4, 2025, requires more frequent Medicaid reverification and work or community-engagement requirements for certain ACA Medicaid expansion adults, and changes Medicaid state-directed payments and provider taxes. Elevance said many Medicaid-related provisions are effective in 2027 and 2028, and states may implement some as early as 2026.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
@@ -147,7 +147,7 @@
     {
       "dimension": "legal",
       "topic": "legal",
-      "claim": "In September 2026 a federal court denied in part Elevance's motion to dismiss the securities class action Miller v. Elevance Health, Inc., allowing portions of allegations about 2024 earnings guidance to proceed, and three related derivative suits against directors and officers remain pending.",
+      "claim": "In September 2026 a federal court denied in part Elevance's motion to dismiss the securities class action Miller v. Elevance Health, Inc., allowing portions of allegations about 2024 earnings guidance to proceed, and three related derivative suits against directors and officers remained pending.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
@@ -173,15 +173,29 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
       "source_title": "Elevance Health, Inc. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-21"
+    },
+    {
+      "dimension": "legal",
+      "topic": "legal",
+      "claim": "In Elevance Health, Inc. v. Department of Health and Human Services, Civil Action No. 26-3943 (D.D.C.), Elevance alleges that 11 measures used in the October 8, 2026 2027 Star Ratings for 12 contracts were unlawful and projects that excluding them would yield approximately $516 million in additional 2028 quality bonus payments and rebate retention.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/11/ELEVANCE_2026.11.06_COMPLAINT-2.pdf",
+      "source_title": "Elevance Health complaint, Civil Action No. 26-3943 (D.D.C.)",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On October 28, 2026, Elevance filed an automatic shelf registration under which it may offer from time to time senior debt securities, subordinated debt securities, preferred stock, common stock, depositary shares, warrants, rights, stock purchase contracts and stock purchase units.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000119312526436231/d165308ds3asr.htm",
+      "source_title": "Elevance Health, Inc. Form S-3ASR filed October 28, 2026",
+      "published_date": "2026-10-28"
     }
   ],
   "upcoming_catalysts": [
-    {
-      "event": "Fact-discovery deadline in United States v. Anthem, Inc. (DOJ Medicare risk-adjustment False Claims Act case)",
-      "expected_date": "2026-11-20",
-      "date_confidence": "confirmed",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm"
-    },
     {
       "event": "Quarterly dividend of $1.72 per share payable to shareholders of record on December 4, 2026",
       "expected_date": "2026-12-18",
@@ -201,14 +215,14 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm"
     },
     {
-      "event": "Expert-discovery completion deadline in United States v. Anthem, Inc.",
+      "event": "Expert-discovery completion deadline in United States v. Anthem, Inc., as stated in the October 21, 2026 10-Q",
       "expected_date": "2027-08-02",
-      "date_confidence": "confirmed",
+      "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm"
     },
     {
-      "event": "2027 Medicare Advantage Star Ratings, already released, determine 2028 CMS payments; about 49% of current MA members are in 4.0-Star or higher plans",
-      "expected_date": "2028-01-01",
+      "event": "2027 Medicare Advantage Star Ratings, already released, are used to determine 2028 CMS payments",
+      "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm"
     }
@@ -220,7 +234,7 @@
       "stage": "enacted",
       "industry": "Medicare Advantage",
       "bottleneck": "Plans must be rated 4.0 Stars or higher to qualify for bonus payments",
-      "revenue_mechanism": "CMS uses Star Ratings to set Medicare Advantage quality bonus payments; Elevance's 2026 ratings apply to 2027 payments and its 2027 ratings apply to 2028 payments.",
+      "revenue_mechanism": "CMS uses Star Ratings to set Medicare Advantage quality bonus payments. Elevance's 2026 ratings apply to 2027 payments and its 2027 ratings apply to 2028 payments.",
       "evidence_of_company_revenue": true,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
       "published_date": "2026-10-21"
@@ -231,7 +245,7 @@
       "stage": "expired",
       "industry": "Individual ACA health insurance",
       "bottleneck": "Higher net premiums for previously subsidized Public Exchange members after the credits expired",
-      "revenue_mechanism": "Exchange premium subsidies had supported Individual enrollment; Elevance said the expiration raised premiums and impacted its Individual market enrollment, which is reported inside Commercial operating revenue.",
+      "revenue_mechanism": "Exchange premium subsidies had supported Individual enrollment. Elevance said the expiration raised premiums and impacted its Individual market enrollment, which is reported inside Commercial operating revenue.",
       "evidence_of_company_revenue": true,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
       "published_date": "2026-10-21"
@@ -242,7 +256,7 @@
       "stage": "implementation",
       "industry": "Medicaid managed care",
       "bottleneck": "More frequent eligibility reverification and work or community-engagement requirements for certain expansion adults, plus changes to state-directed payments and provider taxes",
-      "revenue_mechanism": "Medicaid premium revenue depends on eligible membership and state rates; Elevance said many of these provisions take effect in 2027 and 2028 and could affect its Medicaid business.",
+      "revenue_mechanism": "Medicaid premium revenue depends on eligible membership and state rates. Elevance said many of these provisions take effect in 2027 and 2028 and could affect its Medicaid business, without quantifying a current revenue amount.",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
       "published_date": "2026-10-21"
@@ -262,13 +276,19 @@
       "published_date": "2026-10-21"
     },
     {
+      "risk": "Elevance's complaint in Civil Action No. 26-3943 projects that excluding 11 measures from the October 8, 2026 2027 Star Ratings would yield about $516 million of additional 2028 quality bonus payments and rebate retention. That figure is the company's allegation, not a judgment.",
+      "severity": "high",
+      "source_url": "https://litigationtracker.law.georgetown.edu/wp-content/uploads/2026/11/ELEVANCE_2026.11.06_COMPLAINT-2.pdf",
+      "published_date": null
+    },
+    {
       "risk": "Medicaid membership fell 4.9% and the OBBBA adds eligibility reverification and work requirements, with many Medicaid provisions effective in 2027 and 2028, while the nine-month benefit expense ratio was already pressured by elevated Medicaid medical cost trend.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
       "published_date": "2026-10-21"
     },
     {
-      "risk": "Long-term debt carrying value was $30.757 billion at September 30, 2026. The company was in compliance with covenants and held $10.348 billion of cash, so this is leverage rather than a solvency threat.",
+      "risk": "Long-term debt carrying value was $30.757 billion at September 30, 2026. The company was in compliance with covenants, had no commercial paper or revolver drawn, and held $10.348 billion of cash, so this is leverage rather than a solvency threat.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm",
       "published_date": "2026-10-21"
@@ -282,5 +302,5 @@
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "No equity offering or ATM was identified in the last 12 months. The latest 424B filing on EDGAR before this review was a 424B3 on 2025-09-09, outside the 12-month window. On 2026-10-28 the company filed an automatic shelf (S-3ASR, https://www.sec.gov/Archives/edgar/data/1156039/000119312526436231/d165308ds3asr.htm) registering senior and subordinated debt, preferred stock, common stock, depositary shares, warrants, rights, and stock-purchase contracts or units for sale from time to time; no prospectus supplement under that shelf was found in the filing list reviewed through 2026-11-12. The company reduced share count through buybacks (diluted shares 217.6 million in the quarter versus 223.7 million a year earlier). The Carelon Services consumer decline is from the October 21, 2026 earnings exhibit; the partial contract termination is from the 10-Q. No going-concern language was found. Parent-company cash and investments were about $2.4 billion, separate from consolidated cash of $10.348 billion."
+  "notes": "No completed equity offering, ATM sale or convertible issuance was identified in the last 12 months. The October 28, 2026 S-3ASR is a shelf; the EDGAR recent-filing list reviewed through December 2, 2026 showed Forms 4, 144 and the November 10, 2026 8-K after that shelf, and no 424B supplement. Diluted shares were 217.6 million in the quarter versus 223.7 million a year earlier. The 10-Q membership table shows Carelon Services consumers served of 91.0 million versus 97.6 million, a 6.8% decline, and the MD&A separately attributes part of the benefit-expense decrease to a partial care-delivery contract termination. The $516 million figure is Elevance's projection in its complaint, not a court award. The complaint copy does not show a file-stamp date; the Justia docket for 1:2026cv03943 lists the complaint as filed November 6, 2026 and was last retrieved that day (https://dockets.justia.com/docket/district-of-columbia/dcdce/1:2026cv03943/298602). No later ruling was reviewed. The November 20, 2026 fact-discovery deadline stated in the October 21 10-Q had passed by this review, and no later filing updated it, so it is not listed as an upcoming catalyst. Parent-company cash and investments were about $2.4 billion in the earnings release, separate from consolidated cash of $10.348 billion. No going-concern language was found in the 10-Q."
 }

@@ -1,215 +1,212 @@
 {
   "ticker": "GLD",
   "company": "SPDR Gold Trust",
-  "researched_at": "2026-11-12T21:41:03Z",
+  "researched_at": "2026-12-02T04:14:02Z",
   "agent_id": "research-agent-d",
   "findings": [
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "SPDR Gold Trust is a New York investment trust, sponsored by World Gold Trust Services, LLC, with The Bank of New York Mellon as trustee and HSBC Bank plc and JPMorgan Chase Bank, N.A. as custodians, and its objective is for the shares to reflect the price of gold bullion less the trust's expenses.",
+      "claim": "SPDR Gold Trust is a New York investment trust formed on November 12, 2004, sponsored by World Gold Trust Services, LLC, with The Bank of New York Mellon as trustee and HSBC Bank plc and JPMorgan Chase Bank, N.A. as custodians, and its objective is for the shares to reflect the price of gold bullion less the trust's expenses.",
       "evidence_type": "verified",
       "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "At June 30, 2026 the trust held 32,314,227.7 ounces of allocated London Good Delivery gold bars, valued at $130,098,696,246 using the LBMA Gold Price PM, with 352,000,000 shares outstanding and a net asset value of $369.47 per share.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "The trust's only recurring fixed expense is the sponsor fee, which accrues at 0.40% of daily NAV; sponsor fees were $149,764,000 in the quarter ended June 30, 2026 and $455,828,000 for the nine months then ended, and the annualized net expense ratio was 0.40%.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "For the three months ended June 30, 2026, NAV total return was -12.72% and market-price total return was -14.39%, as NAV per share fell from $423.34 to $369.47 and the LBMA Gold Price PM ended the quarter at $4,026.05 after a period high of $5,405.00 on January 29, 2026.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
     },
     {
       "dimension": "economic",
       "topic": "supply",
-      "claim": "In the quarter ended June 30, 2026, 18,500,000 shares were created for 1,698,714.7 ounces of gold, 32,900,000 shares were redeemed for 3,020,610.7 ounces, and 34,843.1 ounces were sold to pay expenses.",
+      "claim": "At September 30, 2026 the trust held 33,996,676.238 ounces of allocated London Good Delivery gold bars, valued at $141,980,318,973.43 using the LBMA Gold Price PM of $4,176.30, with 370,100,000 shares outstanding and a net asset value of $382.88 per share.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the year ended September 30, 2026, net asset value total return was 8.74% and market-price total return was 7.14%, as NAV per share rose from $352.09 to $382.88, while net income was $10.764 billion, or $29.43 per share, down from $35.554 billion, or $111.13 per share, in fiscal 2025.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "In the quarter ended June 30, 2026 the trust reported a net loss of $19.377 billion, or $53.54 per share, and for the twelve months ended September 30, 2026 the LBMA Gold Price PM peaked at $5,405.00 on January 29, 2026 before ending the fiscal year at $4,176.30, with a $10.399 billion decline in unrealized gain on gold for the year.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The trust's only recurring fixed expense is the sponsor fee, which accrues at 0.40% of daily NAV; sponsor fees were $598,191,851.95 in the year ended September 30, 2026, the trust sold 131.3 thousand ounces of gold to pay expenses, and the amount of gold represented by each share declines over time because gold is sold to pay expenses.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "In the year ended September 30, 2026, 155,400,000 shares were created for 14,278,008 ounces of gold and 139,000,000 shares were redeemed for 12,770,088 ounces, but shares outstanding then fell from 370,100,000 at September 30, 2026 to 361,800,000 as of November 23, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "The trust indenture does not authorize borrowing to pay ordinary expenses, the trust holds no derivatives or long-term debt, and at June 30, 2026 it held no cash because gold is sold to pay expenses.",
+      "claim": "At September 30, 2026 the trust held no cash and no derivative instruments, and its only liabilities were a $48.185 million payable to the sponsor and $229.726 million of gold payable; gold held in the allocated account is not traded, leased, or loaned.",
       "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "The ounces of gold represented by each basket decline over time because the trustee sells gold to pay expenses, so a long-term holder does not receive the full change in the gold price.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774925036305/gld20250930_10k.htm",
-      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2025",
-      "published_date": "2025-11-25"
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
     },
     {
       "dimension": "legal",
       "topic": "other",
-      "claim": "The June 30, 2026 10-Q added a risk that if LBMA Good Delivery Rules or the Good Delivery List change or lose acceptance, creations and redemptions could be delayed or suspended and the shares could trade at a significant premium or discount to NAV.",
+      "claim": "The trust is a grantor trust that pays no U.S. federal income tax, so gold sold to pay expenses is a taxable event to shareholders, and an individual U.S. shareholder's long-term gain attributable to gold bullion is taxed as collectibles gain at a maximum rate of 28%, plus a possible 3.8% net investment income tax.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "Shareholders do not have ordinary corporate voting rights: holders of at least 66 2/3% of the shares may vote to remove the trustee or agree to terminate the trust, and the trust distributes cash only if excess cash exceeds anticipated expenses for the next 12 months and $0.01 per share, or on liquidation.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
     },
     {
       "dimension": "legal",
       "topic": "other",
-      "claim": "The FY2025 Form 10-K states that gain recognized by an individual U.S. shareholder on shares held more than one year is treated as gain on collectibles, taxed at a maximum federal rate of 28% rather than the 20% rate applicable to most other long-term capital gains.",
+      "claim": "During creation and redemption, gold sits briefly in unallocated accounts where the trust and the authorized participant are unsecured creditors of the custodian, the trust is not a beneficiary of the custodians' insurance, and the custody agreements allow HSBC to terminate if any gold borrowed under an overdraft facility is not repaid within 30 business days of a request.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774925036305/gld20250930_10k.htm",
-      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2025",
-      "published_date": "2025-11-25"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "As of November 11, 2026, State Street reported GLD NAV of $367.82, assets of $134,292.53 million, 365.10 million shares outstanding, an LBMA Gold Price PM of $4,014.00, a closing price of $365.17, a 0.02% premium of the 4 p.m. bid/ask midpoint to indicative NAV, and a 0.01% 30-day median bid/ask spread, with the gross expense ratio still 0.40%.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-shares-gld",
-      "source_title": "SSGA fund page for SPDR Gold Shares (GLD)",
-      "published_date": "2026-11-11"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "As of October 31, 2026, SSGA reported a one-year NAV return of -2.84% and a year-to-date NAV return of -9.46%, compared with LBMA Gold Price PM returns of -2.45% and -10.41% over the same periods.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-shares-gld",
-      "source_title": "SSGA fund page for SPDR Gold Shares (GLD)",
-      "published_date": "2026-10-31"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "SSGA's premium/discount summary shows GLD traded at a discount to indicative NAV on 170 days and at a premium on 78 days in calendar 2025, and at a discount on 31 days and a premium on 33 days in the third quarter of 2026.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-gold-shares-gld",
-      "source_title": "SSGA fund page for SPDR Gold Shares (GLD)",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
     },
     {
       "dimension": "economic",
       "topic": "supply",
-      "claim": "World Gold Council data for the quarter ended September 30, 2026 show central banks and other official institutions bought 321.2 tonnes of gold, up 42% year over year, physically backed gold ETFs added 211.2 tonnes, and the average LBMA gold price was $4,262.2 per ounce, down from $4,506.3 in the prior quarter.",
+      "claim": "The 10-K says creations and redemptions depend on continued acceptance of the LBMA Good Delivery Rules and Good Delivery List, and that a material change in those standards, or loss of market acceptance, could leave the trust unable to accept gold for creations or deliver gold for redemptions.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The shares trade on NYSE Arca and are also listed on the Mexican Stock Exchange, the Singapore Exchange, The Stock Exchange of Hong Kong Limited, and the Tokyo Stock Exchange.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026",
-      "source_title": "World Gold Council Gold Demand Trends Q3 2026",
-      "published_date": "2026-11-03"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The trust's sole business is holding gold, and the 10-K says a decline in the gold price would be expected to reduce the value of the shares proportionately, with no assurance that gold will maintain its long-term purchasing power.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
     },
     {
       "dimension": "environmental",
+      "topic": "supply",
+      "claim": "LBMA Good Delivery refiners must implement the LBMA Responsible Sourcing Programme, including the Responsible Gold Guidance on money laundering, terrorist financing, human rights, and environmental considerations, and obtain annual independent assurance, or they can be removed from the Good Delivery List.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "KPMG LLP audited the trust's internal control over financial reporting and concluded it was effective as of September 30, 2026, and identified the existence of the $142.0 billion gold holdings, all held by third-party custodians, as a critical audit matter because of the nature and volume of the gold.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
+    },
+    {
+      "dimension": "legal",
       "topic": "other",
-      "claim": "Bureau Veritas completed the annual full bar count of the trust's gold at the HSBC London vault and the JPMorgan London and New York vaults on September 30, 2025, and random sample counts at those vaults on March 19 and March 25, 2026.",
+      "claim": "Bureau Veritas completed the annual full bar count of gold at the HSBC London vault and the JPMorgan London and New York vaults on September 30, 2026; JPMorgan held no trust gold at its Zurich vault during the count period, and the custodians have not used any subcustodian since August 13, 2020.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "source_title": "SPDR Gold Trust Form 10-Q for the quarter ended June 30, 2026",
-      "published_date": "2026-08-04"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "source_title": "SPDR Gold Trust Form 10-K for the year ended September 30, 2026",
+      "published_date": "2026-11-24"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Form 10-K for the fiscal year ended September 30, 2026. The FY2025 10-K was filed on November 25, 2025, and as of the EDGAR list used for this research the FY2026 10-K was not yet filed.",
-      "expected_date": null,
+      "event": "Annual full physical count of the trust's gold bars, which the 10-K says coincides with the September 30 fiscal year end",
+      "expected_date": "2027-09-30",
       "date_confidence": "estimated",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?CIK=0001222333&action=getcompany&type=10-K"
-    },
-    {
-      "event": "World Gold Council outlook that central-bank buying is likely to at least match 2025 after a strong third quarter, which would support the gold price GLD is designed to track after expenses.",
-      "expected_date": null,
-      "date_confidence": "estimated",
-      "source_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "Internal Revenue Code treatment of gold and interests in gold-holding trusts as collectibles, with a maximum 28% long-term capital-gains rate for individual shareholders",
+      "policy": "Internal Revenue Code treatment of gold bullion and interests in a gold-holding trust as collectibles, taxed to individual holders at a maximum 28% long-term rate",
       "stage": "enacted",
-      "industry": "physically backed gold ETF",
-      "bottleneck": "after-tax return to taxable individual holders",
-      "revenue_mechanism": "The rule does not create revenue for the trust. It raises the federal tax rate on an individual shareholder's long-term gain from selling shares or from gold the trust sells.",
+      "industry": "gold bullion ETFs",
+      "bottleneck": "shareholder tax on gold price gains and on gold sold to pay the sponsor fee",
+      "revenue_mechanism": "The trust pays no U.S. federal income tax. The tax is borne by shareholders when the trust sells gold or when they sell shares, so the rule does not create trust revenue.",
       "evidence_of_company_revenue": false,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774925036305/gld20250930_10k.htm",
-      "published_date": "2025-11-25"
-    },
-    {
-      "country": "China",
-      "policy": "People's Bank of China continued reported official gold purchases, adding 63 tonnes in the third quarter of 2026",
-      "stage": "implementation",
-      "industry": "gold",
-      "bottleneck": "official-sector demand for physical gold",
-      "revenue_mechanism": "Official purchases can support the LBMA gold price that sets GLD's NAV, but the World Gold Council report does not identify purchases of GLD shares or any payment to the trust.",
-      "evidence_of_company_revenue": false,
-      "source_url": "https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks",
-      "published_date": "2026-11-03"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "published_date": "2026-11-24"
     }
   ],
   "key_risks": [
     {
-      "risk": "GLD's value is the gold price minus expenses. NAV fell 12.72% in the quarter ended June 30, 2026, and the one-year NAV return was -2.84% as of October 31, 2026.",
+      "risk": "The share price is designed to move with gold, and the June 2026 quarter already produced a $19.377 billion loss after the LBMA Gold Price PM fell from a $5,405.00 high on January 29, 2026.",
       "severity": "high",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "published_date": "2026-08-04"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "published_date": "2026-11-24"
     },
     {
-      "risk": "Creations, redemptions, custody, and orderly trading depend on continued market acceptance of LBMA Good Delivery standards. A break in those standards could suspend the creation mechanism and open a large premium or discount to NAV.",
-      "severity": "high",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "published_date": "2026-08-04"
-    },
-    {
-      "risk": "The 0.40% sponsor fee is paid by selling gold, so the gold per share declines even if the gold price is unchanged, and the trust has no yield.",
+      "risk": "A 0.40% sponsor fee is paid by selling gold, so long-term holders receive less than the change in the gold price, and those sales are taxable to U.S. shareholders, with individual long-term gold gains taxed as collectibles at up to 28%.",
       "severity": "medium",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774925036305/gld20250930_10k.htm",
-      "published_date": "2025-11-25"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "published_date": "2026-11-24"
     },
     {
-      "risk": "All of the gold is held by two custodians, HSBC and JPMorgan, so a custody or sub-custody failure would hit the entire asset pool.",
+      "risk": "Creations, redemptions, and custody depend on the custodians and on LBMA Good Delivery standards; unallocated gold during transfers is an unsecured claim, and the trust is not an insured beneficiary of the custodians.",
       "severity": "medium",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926025680/gld20260630_10q.htm",
-      "published_date": "2026-08-04"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "published_date": "2026-11-24"
     }
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "GLD is a grantor trust that holds allocated gold, not an operating company, so there is no earnings guidance, debt maturity, or share offering in the corporate sense. Basket creations and redemptions are in-kind exchanges for gold. The fiscal year ends September 30. EDGAR's 10-K list showed the FY2025 Form 10-K filed November 25, 2025 and did not show a FY2026 10-K. The latest 10-Q on that list was filed August 4, 2026. November 11, 2026 NAV and the 0.02% figure are from the sponsor site: the 0.02% is the 4 p.m. bid/ask midpoint versus indicative NAV, while the same page lists an official NAV of $367.82 and a closing price of $365.17. The June 30, 2026 10-Q states there were no legal proceedings. No going-concern language was found. World Gold Council ETF-flow figures are for the global physically backed category and are not a GLD-only creation number."
+  "notes": "GLD is the SPDR Gold Trust gold bullion ETF, not a mining company. Share creations and redemptions are in-kind exchanges for gold, not cash offerings, so they are not listed as dilution. The September 30, 2026 balance sheet shows no cash and no borrowings; the custody agreement describes an HSBC gold overdraft facility, but no amount outstanding was disclosed. KPMG's opinion is unqualified and internal control was reported effective. No Form 10-Q newer than this November 24, 2026 10-K was found. The next full bar count date is inferred from the trust's stated practice of counting at fiscal year end."
 }

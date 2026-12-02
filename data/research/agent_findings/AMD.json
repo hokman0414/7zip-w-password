@@ -1,13 +1,13 @@
 {
   "ticker": "AMD",
   "company": "Advanced Micro Devices, Inc.",
-  "researched_at": "2026-11-12T21:45:00Z",
+  "researched_at": "2026-12-02T04:15:00Z",
   "agent_id": "research-agent-c",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For the quarter ended September 26, 2026, AMD reported revenue of $13.377 billion, up 45% year over year, GAAP gross margin of 54%, operating income of $2.832 billion, net income of $2.428 billion and diluted EPS of $1.46; non-GAAP diluted EPS was $2.09, up 74%.",
+      "claim": "For the quarter ended September 26, 2026, AMD reported revenue of $13.377 billion, up 45% year over year, GAAP gross margin of 54%, operating income of $2.832 billion, net income of $2.428 billion and diluted EPS of $1.46. Non-GAAP diluted EPS was $2.09, up 74%.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
@@ -17,7 +17,7 @@
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Data Center revenue was a record $8.546 billion, up 97% year over year, with segment operating income of $2.882 billion. Client revenue was $2.949 billion, up 7%, Gaming revenue was $773 million, down 40%, and Embedded revenue was $1.109 billion, up 29%, led by aerospace and defense, automotive, communications and industrial markets.",
+      "claim": "Data Center revenue was a record $8.546 billion, up 97% year over year, with segment operating income of $2.882 billion. Client revenue was $2.949 billion, up 7%, and Embedded revenue was $1.109 billion, up 29%, led by aerospace and defense, automotive, communications and industrial markets.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
@@ -53,6 +53,16 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
       "source_title": "AMD Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
       "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "On November 23, 2026, AMD said Microsoft had powered up its first Helios rack at an Azure research lab after accepting delivery in the fall, that Microsoft reports the system is performing early workloads in validation testing, and that Azure plans to deploy Helios at scale for AI inference.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://newsroom.amd.com/news/microsoft-running-workload-validation-amd-helios-rackscale-solution/",
+      "source_title": "Microsoft Running Workload Validation with AMD Helios Rackscale Solution",
+      "published_date": "2026-11-23"
     },
     {
       "dimension": "political",
@@ -97,12 +107,32 @@
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "On September 26, 2026 AMD agreed to acquire World Labs Technologies, Inc. for about $8.2 billion in common stock, with the share count set off a 10-day VWAP before closing, and in August 2026 agreed to acquire Taalas Inc. for about $2.9 billion in cash and stock, including up to about $1.4 billion of contingent consideration. Both deals are expected to close by the end of 2026.",
+      "claim": "AMD's November 23, 2026 resale prospectus registers up to 336,934,324 shares, including 160 million shares issuable to OpenAI under an October 5, 2025 warrant and 160 million shares issuable to Meta under a February 23, 2026 warrant, each at $0.01, with full vesting contingent on purchases of six gigawatts and stock-price targets that escalate to $600. Neither warrant was expected to be exercisable within 60 days of November 18, 2026, when 1,656,317,509 shares were outstanding.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
-      "source_title": "Advanced Micro Devices, Inc. Form 10-Q for the quarter ended September 26, 2026",
-      "published_date": "2026-11-04"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+      "source_title": "AMD Form S-3ASR resale prospectus filed November 23, 2026",
+      "published_date": "2026-11-23"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "AMD closed the World Labs acquisition on November 13, 2026 and issued 14,978,322 shares of common stock for a purchase price of approximately $8.2 billion that had been set off a 10-day volume-weighted average price.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+      "source_title": "AMD Form 8-K/A reporting World Labs share issuance",
+      "published_date": "2026-11-16"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "AMD closed the Taalas acquisition on November 17, 2026 and issued 16,627 common shares plus exchangeable preferred shares convertible into 466,267 common shares, with up to 568,128 additional common shares and 904,980 underlying shares still issuable as contingent consideration.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+      "source_title": "AMD Form S-3ASR resale prospectus filed November 23, 2026",
+      "published_date": "2026-11-23"
     },
     {
       "dimension": "economic",
@@ -147,7 +177,7 @@
     {
       "dimension": "political",
       "topic": "policy",
-      "claim": "U.S. export rules imposed in April 2025 require licenses for certain Instinct MI308 shipments to D5 countries including China. AMD received some licenses and began shipping MI308 products at the end of fiscal 2025 after taking 2025 inventory charges. In the first half of 2026 it received some licenses to ship MI325 products to certain China customers, and those shipments must be inspected in the United States and are subject to a 25% tariff on importation for that inspection.",
+      "claim": "U.S. export rules imposed in April 2025 require licenses for certain Instinct MI308 shipments to D5 countries, including China. AMD received some licenses and began shipping MI308 products to certain China customers at the end of fiscal 2025 after taking 2025 inventory charges. In the first half of 2026 it received some licenses to ship MI325 products to certain China customers, and those shipments must be inspected in the United States and are subject to a 25% tariff on importation for that inspection.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
@@ -157,7 +187,7 @@
     {
       "dimension": "technological",
       "topic": "supply",
-      "claim": "AMD said it develops and licenses Helios racks but does not manufacture or sell the completed racks, and that networking, memory, power, cooling and mechanical components are sourced by customers and their manufacturers. Customers may generally cancel orders for standard products more than 30 days before shipment without a significant fee.",
+      "claim": "AMD said it develops and licenses Helios racks but does not manufacture or sell the completed racks, and that networking, memory, power, cooling and mechanical components are sourced by customers and their manufacturers. Customers may generally cancel orders for standard products more than 30 days before shipment without a significant fee, and the 10-Q says an industry-wide memory shortage has raised memory prices.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
@@ -177,19 +207,19 @@
   ],
   "upcoming_catalysts": [
     {
-      "event": "Expected closings of the World Labs all-stock acquisition (about $8.2 billion) and the Taalas cash-and-stock acquisition (about $2.9 billion including contingent consideration)",
-      "expected_date": "2026-12-31",
+      "event": "Fourth-quarter 2026 revenue guided to about $17 billion, plus or minus 3%, with non-GAAP gross margin of about 55%",
+      "expected_date": null,
       "date_confidence": "company_guided",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm"
     },
     {
-      "event": "Fourth-quarter 2026 revenue guided to about $17 billion, plus or minus 3%, with Data Center up about 50% sequentially and Client and Gaming down more than 20% sequentially",
+      "event": "Prepared remarks said fourth-quarter Data Center revenue should rise about 50% sequentially and Client and Gaming should decline more than 20% sequentially",
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf"
     },
     {
-      "event": "LUMI-AI supercomputer using Instinct MI430X GPUs and 6th Gen EPYC processors planned to come online",
+      "event": "LUMI-AI supercomputer using Instinct MI430X GPUs and 6th Gen EPYC processors planned to come online in the second half of 2027",
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf"
@@ -219,7 +249,7 @@
       "stage": "funded",
       "industry": "high-performance computing",
       "bottleneck": "Deployment of the selected GPUs and CPUs into the LUMI-AI system",
-      "revenue_mechanism": "EuroHPC selected AMD Instinct MI430X GPUs and 6th Gen EPYC processors to power LUMI-AI, which is a government supercomputer award rather than a figure in the current-quarter revenue line.",
+      "revenue_mechanism": "EuroHPC selected AMD Instinct MI430X GPUs and 6th Gen EPYC processors to power LUMI-AI. The earnings release states the selection and does not report a recognized revenue amount for it.",
       "evidence_of_company_revenue": true,
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
       "published_date": "2026-11-03"
@@ -227,7 +257,7 @@
   ],
   "key_risks": [
     {
-      "risk": "Customer warrants cover up to 320 million shares at $0.01. None had vested, but $4.5 billion of grant-date value is still to be booked against future revenue and the quarter already took a $1.2 billion non-cash warrant-liability charge.",
+      "risk": "Customer warrants cover up to 320 million shares at $0.01. None had vested as of September 26, 2026, but $4.5 billion of grant-date value is still to be booked against future revenue and the quarter already took a $1.2 billion non-cash warrant-liability charge.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
       "published_date": "2026-11-04"
@@ -239,13 +269,13 @@
       "published_date": "2026-11-04"
     },
     {
-      "risk": "Purchase commitments were $48.761 billion and inventories were $11.463 billion, while customers can generally cancel standard-product orders more than 30 days before shipment. Helios rack shipments also depend on third-party memory and other components AMD does not supply.",
+      "risk": "Purchase commitments were $48.761 billion and inventories were $11.463 billion, while customers can generally cancel standard-product orders more than 30 days before shipment. Helios rack shipments also depend on third-party memory and other components AMD does not supply, and the 10-Q describes an industry-wide memory shortage.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
       "published_date": "2026-11-04"
     },
     {
-      "risk": "Guarantees of partner data-center leases and debt had $8.5 billion of maximum potential payments, and data-center leases not yet commenced had $13.3 billion of future payments. No amounts had been paid and fair value was not material, so this is contingent exposure rather than a current solvency problem. Cash and short-term investments were $15.776 billion.",
+      "risk": "Guarantees of partner data-center leases and debt had $8.5 billion of maximum potential payments, and data-center leases not yet commenced had $13.3 billion of future payments. No amounts had been paid and fair value was not material, so this is contingent exposure rather than a current solvency problem. The 10-Q reports cash, cash equivalents and short-term investments of $15.8 billion.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
       "published_date": "2026-11-04"
@@ -259,21 +289,26 @@
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Warrants issued to two customers, one in October 2025 and one in February 2026, each for up to 160 million shares at $0.01 per share. Vesting depends on purchase milestones, stock-price targets and technical conditions. No shares had vested or been exercised as of September 26, 2026. Unrecognized grant-date fair value was $4.5 billion.",
-      "date": null,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+      "description": "Warrant issued to Meta on February 23, 2026 to purchase up to 160 million shares at $0.01 per share. Vesting depends on Instinct GPU purchase milestones up to six gigawatts, stock-price targets escalating to $600, and technical conditions. The November 23, 2026 prospectus says the warrant was not expected to be exercisable within 60 days of November 18, 2026.",
+      "date": "2026-02-23",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
     },
     {
-      "description": "September 26, 2026 merger agreement to acquire World Labs Technologies, Inc. for about $8.2 billion of AMD common stock. The number of shares is not yet known and will be based on the 10-trading-day volume-weighted average price ending on the second trading day before closing.",
-      "date": "2026-09-26",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm"
+      "description": "November 23, 2026 resale registration of up to 336,934,324 shares for selling stockholders, including the Meta warrant, a 160 million share OpenAI warrant issued October 5, 2025, 14,978,322 World Labs shares, and Taalas closing and contingent shares. This is a resale shelf, not a primary company offering.",
+      "date": "2026-11-23",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
     },
     {
-      "description": "August 2026 agreement to acquire Taalas Inc. for about $2.9 billion in cash and stock, including up to about $1.4 billion of contingent consideration. The stock portion is not separately stated. Expected to close by the end of 2026.",
-      "date": null,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+      "description": "World Labs acquisition closed November 13, 2026. AMD issued 14,978,322 common shares for a purchase price of approximately $8.2 billion.",
+      "date": "2026-11-13",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+    },
+    {
+      "description": "Taalas acquisition closed November 17, 2026. AMD issued 16,627 common shares and a subsidiary issued exchangeable preferred shares convertible into 466,267 common shares. Up to 568,128 contingent common shares and 904,980 contingent underlying shares may still be issued.",
+      "date": "2026-11-17",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "No going-concern language was found. Cash, cash equivalents and short-term investments were $15.8 billion in the 10-Q MD&A, above $7.125 billion of debt principal. The August 13 and August 14, 2026 424B5 filings relate to the senior-note offering, not an equity sale. Customer warrants are contingently issuable and were excluded from diluted shares; none had vested as of September 26, 2026. The 2027 revenue, Data Center mix, server, PC-unit and sequential segment outlooks, and the LUMI-AI second-half 2027 timing, are from the November 3, 2026 prepared remarks. The EuroHPC selection itself is in the earnings release. World Labs share count is not yet determined. The Taalas stock-versus-cash split is not separately disclosed."
+  "notes": "No going-concern language was found in the November 4, 2026 10-Q. Cash, cash equivalents and short-term investments were $15.776 billion, above $7.125 billion of debt principal. The OpenAI warrant was issued October 5, 2025, which is outside the strict 12-month window ending December 2, 2026, but it remains outstanding and was registered for resale on November 23, 2026, so it is described in the findings and in the registration event rather than as a separate issuance inside the window. The 10-Q valued the Taalas agreement at approximately $2.9 billion in cash and stock, including contingent consideration of up to approximately $1.4 billion; the November 23 prospectus confirms the close and the share counts but was not used for that dollar figure. The 10-Q also disclosed equity-investment commitments of up to $5.1 billion through fiscal 2028 and a $1.0 billion investment in a public-company equity offering in October 2026. World Labs and Taalas both closed in November, after the 10-Q said they were expected to close by the end of 2026. Customer warrants were excluded from diluted shares and none had vested as of September 26, 2026. The November 18, 2026 bylaw amendment 8-K did not change the share count."
 }

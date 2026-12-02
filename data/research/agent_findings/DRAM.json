@@ -1,17 +1,27 @@
 {
   "ticker": "DRAM",
-  "company": "Roundhill Memory ETF (a series of Roundhill ETF Trust)",
-  "researched_at": "2026-11-12T21:43:08Z",
+  "company": "Roundhill Memory ETF, a series of Roundhill ETF Trust",
+  "researched_at": "2026-12-02T04:14:00Z",
   "agent_id": "research-agent-b",
   "findings": [
     {
       "dimension": "technological",
       "topic": "product",
-      "claim": "DRAM is the Roundhill Memory ETF, a series of Roundhill ETF Trust advised by Roundhill Financial Inc., listed on Cboe BZX, and it seeks capital appreciation by investing in memory companies rather than by manufacturing chips.",
+      "claim": "DRAM is the Roundhill Memory ETF, a series of Roundhill ETF Trust advised by Roundhill Financial Inc. and sub-advised by Exchange Traded Concepts, LLC, listed on Cboe BZX, and it seeks capital appreciation by investing in memory companies rather than by manufacturing chips.",
       "evidence_type": "verified",
       "sentiment": "neutral",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf",
-      "source_title": "Roundhill Memory ETF prospectus dated April 1, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
+      "source_title": "Roundhill Memory ETF summary prospectus",
+      "published_date": "2026-04-01"
+    },
+    {
+      "dimension": "technological",
+      "topic": "other",
+      "claim": "Under normal circumstances the fund invests at least 80% of net assets plus borrowings in memory companies, defined as firms with at least 50% of revenue or profit from HBM, DRAM, NAND or SSDs, NOR flash, hard-disk drives, or specialty and embedded memory, rebalances at least quarterly with a general 25% single-company cap, will not buy names below a $10 billion market capitalization or $5 million average daily trading volume, is non-diversified, and concentrates more than 25% of assets in information technology.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
+      "source_title": "Roundhill Memory ETF summary prospectus",
       "published_date": "2026-04-01"
     },
     {
@@ -21,43 +31,23 @@
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
-      "source_title": "Roundhill Memory ETF summary prospectus (Rule 497)",
+      "source_title": "Roundhill Memory ETF summary prospectus",
       "published_date": "2026-04-01"
     },
     {
-      "dimension": "technological",
-      "topic": "other",
-      "claim": "Under normal circumstances the fund invests at least 80% of net assets plus borrowings in memory companies, defined as firms with at least 50% of revenue or profit from HBM, DRAM, NAND or SSDs, NOR flash, hard-disk drives, or specialty and embedded memory, rebalances at least quarterly with a general 25% single-company cap, and will not buy names below a $10 billion market capitalization or $5 million average daily trading volume.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf",
-      "source_title": "Roundhill Memory ETF prospectus dated April 1, 2026",
-      "published_date": "2026-04-01"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "The fund is classified as non-diversified and states that it will concentrate, meaning invest more than 25% of total assets, in the information-technology industries, and the prospectus says swap and forward contracts ordinarily have leverage inherent in their terms.",
+      "dimension": "political",
+      "topic": "policy",
+      "claim": "A June 5, 2026 prospectus supplement added China A-share risk, allowed investments in other Roundhill ETFs, and said the adviser agreed to waive fees and reimburse expenses so that the management fee plus acquired-fund fees and expenses do not exceed 0.66% until May 8, 2027.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf",
-      "source_title": "Roundhill Memory ETF prospectus dated April 1, 2026",
-      "published_date": "2026-04-01"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "Roundhill says DRAM uses total return swaps to stay within regulated-investment-company diversification tests, and that the separate Roundhill T-REX 2X Long DRAM Daily Target ETF (ticker RAM) is the fund that targets twice DRAM's daily move.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.roundhillinvestments.com/etf/dram/",
-      "source_title": "Roundhill Memory ETF fund page",
-      "published_date": null
+      "source_title": "Roundhill Memory ETF prospectus supplement dated June 5, 2026",
+      "published_date": "2026-06-05"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "From inception on April 1, 2026 through June 30, 2026, DRAM's NAV rose from $28.24 to $72.38, a 156.29% total return that is not annualized, net assets were $26.120 billion, the annualized expense ratio was 0.65%, portfolio turnover was 13%, and the fund paid no shareholder distribution.",
+      "claim": "From inception on April 1, 2026 through June 30, 2026, DRAM's NAV rose from $28.24 to $72.38, a 156.29% total return that is not annualized, net assets were $26.120 billion, the annualized expense ratio was 0.65%, and portfolio turnover was 13%.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf",
@@ -67,7 +57,7 @@
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "The June 30, 2026 shareholder report lists look-through issuer weights of Micron 25.8%, Samsung Electronics 25.0% and SK hynix 24.0%, alongside 21.2% in Treasury bills and 14.1% in a government money-market fund held for cash and collateral, with the sector split shown as 57.4% technology and 42.6% cash and other.",
+      "claim": "The June 30, 2026 shareholder report lists look-through issuer weights of Micron 25.8%, Samsung Electronics 25.0%, and SK hynix 24.0%, alongside 21.2% in Treasury bills and 14.1% in a government money-market fund held for cash and collateral, with the sector split shown as 57.4% technology and 42.6% cash and other, across 19 holdings and $26,120,339,189 of net assets.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_semi-annual_tsr.pdf",
@@ -77,7 +67,17 @@
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "At June 30, 2026 the fund had four total-return swaps: Micron notionals of $2.443 billion with Goldman Sachs maturing May 24, 2027 and $3.775 billion with Nomura maturing May 4, 2027, a Samsung notional of $2.763 billion and an SK hynix notional of $2.099 billion, both with Goldman Sachs and maturing May 24, 2027, and $4.294 billion of assets were pledged as swap collateral.",
+      "claim": "At June 30, 2026 the fund had four total-return swaps: Micron notionals of $2,442,805,458 with Goldman Sachs maturing May 24, 2027 at a financing rate printed as OBFR and $3,774,962,313 with Nomura maturing May 4, 2027 at OBFR plus 0.90%, plus a Samsung notional of $2,762,617,196 and an SK hynix notional of $2,098,692,926, both with Goldman Sachs at OBFR plus 3.50% and maturing May 24, 2027, with net unrealized appreciation of $1,951,478,372 and $4,294,153,387 of assets pledged as swap collateral; OBFR was 3.63%.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf",
+      "source_title": "Roundhill ETF Trust semi-annual financial statements, June 30, 2026",
+      "published_date": "2026-06-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the period from April 1, 2026 to June 30, 2026 the fund reported a $5,918,653,881 increase in net assets from operations, including $1,951,478,373 of unrealized swap appreciation and a $112,171,448 realized loss on swap contracts, against net investment income of $14,621,354 and an investment advisory fee of $15,139,685.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf",
@@ -87,171 +87,144 @@
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "On June 30, 2026 the Samsung and SK hynix swaps carried a financing rate of the overnight bank funding rate plus 3.50%, the Nomura Micron swap carried that overnight rate plus 0.90%, and the overnight rate was 3.63%; the Samsung swap had an unrealized loss of $79.9 million while net unrealized appreciation on all four swaps was $1.951 billion.",
+      "claim": "Roundhill's factsheet as of September 30, 2026 shows AUM of $25,942.4 million, 426,470,000 shares outstanding, 21 holdings, a 0.65% expense ratio, a since-inception NAV return of 115.41% and a market return of 113.74%, both not annualized, and look-through weights that combine stock and swaps of Micron 26.45%, Samsung 24.80%, SK hynix 22.50%, and CXMT 5.06%, with South Korea 47.30%, the United States 39.56%, and China 6.00%.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf",
-      "source_title": "Roundhill ETF Trust semi-annual financial statements, June 30, 2026",
-      "published_date": "2026-06-30"
+      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
+      "source_title": "Roundhill Memory ETF factsheet as of September 30, 2026",
+      "published_date": "2026-09-30"
     },
     {
       "dimension": "economic",
-      "topic": "other",
-      "claim": "For the period ended June 30, 2026 the fund recorded $21.709 billion of share creations, $1.538 billion of redemptions and a realized loss of $112.2 million on swap contracts, while net assets increased by $5.919 billion from operations.",
-      "evidence_type": "verified",
+      "topic": "earnings",
+      "claim": "Nearly all of the June 30, 2026 per-share result was mark-to-market: the financial highlights show $0.09 of net investment income per share against $43.86 of net realized and unrealized gain per share, and the footnote says the per-share gain figure is a balancing amount that may not reconcile to the statement of operations.",
+      "evidence_type": "analyst_judgment",
       "sentiment": "neutral",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf",
       "source_title": "Roundhill ETF Trust semi-annual financial statements, June 30, 2026",
       "published_date": "2026-06-30"
     },
     {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "As of September 30, 2026 the issuer factsheet reported $25,942.4 million of assets, 426,470,000 shares outstanding, 21 holdings, a since-inception NAV return of 115.41% that is not annualized, and look-through weights of Micron 26.45%, Samsung 24.80%, SK hynix 22.50%, CXMT 5.06%, Seagate 4.76% and Sandisk 4.72%.",
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "The separate Roundhill T-REX 2X Long DRAM Daily Target ETF, ticker RAM on Cboe BZX, seeks 200% of DRAM's daily move and its June 23, 2026 prospectus says the fund can lose money if DRAM is flat over a period longer than one day and that an investor could lose the full principal in one day if DRAM falls more than 50%.",
       "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
-      "source_title": "Roundhill Memory ETF factsheet as of September 30, 2026",
-      "published_date": "2026-09-30"
-    },
-    {
-      "dimension": "political",
-      "topic": "other",
-      "claim": "The September 30, 2026 factsheet puts 47.30% of the fund in South Korea, 39.56% in the United States, 6.00% in China, 3.63% in Taiwan and 3.24% in Japan, and warns that hostilities involving North Korea could have a severe adverse effect on the South Korean economy.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
-      "source_title": "Roundhill Memory ETF factsheet as of September 30, 2026",
-      "published_date": "2026-09-30"
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626001294/ck0001771146-20260624.htm",
+      "source_title": "Roundhill T-REX 2X Long DRAM Daily Target ETF prospectus",
+      "published_date": "2026-06-23"
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "Micron's 26.45% look-through weight on the September 30, 2026 factsheet sits above the prospectus's general 25% single-company cap, which applies when the portfolio is rebalanced, and the prospectus says the fund does not actively trade between rebalances.",
-      "evidence_type": "analyst_judgment",
+      "claim": "The prospectus states that swap and forward contracts ordinarily have leverage inherent in their terms, that a swap counterparty may fail to perform, and that it may not be possible to liquidate a swap at an advantageous time or price.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
+      "source_title": "Roundhill Memory ETF summary prospectus",
+      "published_date": "2026-04-01"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Direct Micron common stock was only $525,979,942 at June 30, 2026, versus Micron total-return-swap notionals of $2,442,805,458 and $3,774,962,313, so most of the Micron exposure was synthetic rather than owned shares.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf",
+      "source_title": "Roundhill ETF Trust semi-annual financial statements, June 30, 2026",
+      "published_date": "2026-06-30"
+    },
+    {
+      "dimension": "political",
+      "topic": "other",
+      "claim": "The September 30, 2026 factsheet puts 47.30% of the portfolio in South Korea and 6.00% in China and warns that an outbreak of hostilities between North Korea and South Korea could have a severe adverse effect on the South Korean economy and therefore on the fund.",
+      "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
       "source_title": "Roundhill Memory ETF factsheet as of September 30, 2026",
       "published_date": "2026-09-30"
     },
     {
-      "dimension": "political",
-      "topic": "policy",
-      "claim": "A June 5, 2026 supplement added China, including China A-shares, to the fund's principal risks and allowed investments in other Roundhill ETFs, while capping the management fee plus acquired-fund fees and expenses at 0.66% until May 8, 2027.",
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The prospectus classifies DRAM as a new fund with a limited operating history and says shareholders can lose money, that shares may trade at premiums or discounts to NAV, and that if authorized participants step away the shares could face trading halts or delisting.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf",
-      "source_title": "Roundhill Memory ETF prospectus supplement dated June 5, 2026",
-      "published_date": "2026-06-05"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
+      "source_title": "Roundhill Memory ETF summary prospectus",
+      "published_date": "2026-04-01"
     },
     {
       "dimension": "technological",
       "topic": "competition",
-      "claim": "The September 30, 2026 basket is not limited to DRAM manufacturers: Seagate, Western Digital, Sandisk and Kioxia were 4.76%, 3.63%, 4.72% and 3.24% of look-through weight, consistent with the prospectus definition that includes NAND, SSDs and hard-disk drives.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
-      "source_title": "Roundhill Memory ETF factsheet as of September 30, 2026",
-      "published_date": "2026-09-30"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "The shareholder report shows costs of $28 per $10,000 invested from inception through June 30, 2026, equal to a 0.63% annualized rate for that stub period, and the adviser has agreed through May 8, 2027 to keep the management fee plus acquired-fund fees and expenses from exceeding 0.66%.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_semi-annual_tsr.pdf",
-      "source_title": "Roundhill Memory ETF semi-annual shareholder report, June 30, 2026",
-      "published_date": "2026-06-30"
-    },
-    {
-      "dimension": "technological",
-      "topic": "supply",
-      "claim": "The factsheet warns that memory companies face pricing volatility, rapid obsolescence, yield and integration problems, and regulatory developments including export controls, and that those securities tend to be more volatile than companies less dependent on technology.",
+      "claim": "The prospectus says memory-company securities are more volatile than the broader market and are exposed to pricing volatility, yield and integration problems, rapid obsolescence, and regulatory developments including export controls.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
-      "source_title": "Roundhill Memory ETF factsheet as of September 30, 2026",
-      "published_date": "2026-09-30"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
+      "source_title": "Roundhill Memory ETF summary prospectus",
+      "published_date": "2026-04-01"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Nomura Micron total-return swap matures and must be rolled, replaced or closed",
+      "event": "Contractual fee waiver that caps the management fee plus acquired-fund fees and expenses at 0.66% ends, unless terminated earlier by the board.",
+      "expected_date": "2027-05-08",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf"
+    },
+    {
+      "event": "Earliest disclosed total-return swap maturity, the Nomura Micron swap, which the June 30, 2026 schedule shows maturing May 4, 2027; the Goldman Sachs Micron, Samsung, and SK hynix swaps mature May 24, 2027.",
       "expected_date": "2027-05-04",
       "date_confidence": "confirmed",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf"
     },
     {
-      "event": "Goldman Sachs total-return swaps on Micron, Samsung Electronics and SK hynix mature",
-      "expected_date": "2027-05-24",
-      "date_confidence": "confirmed",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf"
-    },
-    {
-      "event": "Contractual cap that keeps the management fee plus acquired-fund fees from exceeding 0.66% runs until May 8, 2027, after which Roundhill may end it on 60 days' notice",
-      "expected_date": "2027-05-08",
-      "date_confidence": "confirmed",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_semi-annual_tsr.pdf"
-    },
-    {
-      "event": "Next quarterly rebalance under the adviser's modified-market-cap method, including the general 25% single-company cap",
+      "event": "Next portfolio rebalance, which the prospectus requires at least quarterly but does not date.",
       "expected_date": null,
       "date_confidence": "unknown",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "Regulated investment company diversification tests under the U.S. tax code",
+      "policy": "Export controls on semiconductor memory technologies, cited by the fund as a regulatory risk to the memory companies it holds",
       "stage": "enacted",
-      "industry": "exchange-traded funds",
-      "bottleneck": "Direct ownership limits that the adviser says it meets by holding part of the memory exposure in total-return swaps",
-      "revenue_mechanism": "The rule does not create operating revenue; it determines whether the fund can keep pass-through tax treatment while holding concentrated memory exposure",
-      "evidence_of_company_revenue": false,
-      "source_url": "https://www.roundhillinvestments.com/etf/dram/",
-      "published_date": null
-    },
-    {
-      "country": "United States",
-      "policy": "Semiconductor export controls, cited by the fund as a regulatory risk to memory companies",
-      "stage": "implementation",
       "industry": "semiconductor memory",
-      "bottleneck": "Licensing and end-market limits on advanced memory sold by the fund's holdings",
-      "revenue_mechanism": "Export rules can change revenue and margins of portfolio companies and therefore the ETF's NAV; the factsheet does not tie a control action to a measured change in fund assets",
+      "bottleneck": "Government permission to sell advanced memory products into restricted markets",
+      "revenue_mechanism": "The ETF does not receive government payments. Export controls can change the sales and equity values of the memory companies whose shares and swaps make up the portfolio.",
       "evidence_of_company_revenue": false,
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
-      "published_date": "2026-09-30"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
+      "published_date": "2026-04-01"
     }
   ],
   "key_risks": [
     {
-      "risk": "Three issuers dominate the book: at September 30, 2026 Micron, Samsung and SK hynix were 26.45%, 24.80% and 22.50% on a look-through basis, and South Korea was 47.30%",
+      "risk": "Look-through weights at September 30, 2026 were Micron 26.45%, Samsung 24.80%, and SK hynix 22.50%, so a memory-price downturn hits the fund's core exposure, and the fund is also non-diversified and concentrated in information technology.",
       "severity": "high",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
       "published_date": "2026-09-30"
     },
     {
-      "risk": "A large share of the economic exposure is in over-the-counter total-return swaps with Goldman Sachs and Nomura, financed at spreads up to overnight bank funding rate plus 3.50% and backed by pledged collateral",
+      "risk": "A large part of the Micron, Samsung, and SK hynix exposure is in total-return swaps that embed leverage and counterparty risk, with Samsung and SK hynix financing at OBFR plus 3.50% and a $112,171,448 realized swap loss in the first reporting period.",
       "severity": "high",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/roundhill_trust_semi-annual_financial_statements_other_information.pdf",
       "published_date": "2026-06-30"
     },
     {
-      "risk": "The September 30, 2026 factsheet already shows a since-inception NAV return of 115.41%, not annualized, and warns that memory securities are exposed to pricing volatility and tend to be more volatile than less technology-dependent stocks",
+      "risk": "South Korea was 47.30% of the September 30, 2026 portfolio and China was 6.00%, and the factsheet warns that hostilities between North and South Korea could have a severe adverse effect on the South Korean economy and on the fund.",
       "severity": "high",
       "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_factsheet.pdf",
       "published_date": "2026-09-30"
     },
     {
-      "risk": "China exposure, including a 5.06% CXMT weight at September 30, 2026, adds emerging-market and export-control risk that the June 5, 2026 supplement specifically added to the prospectus",
+      "risk": "The fund launched in April 2026, the 156.29% NAV return through June 30 is explicitly not annualized, and the prospectus says authorized-participant stress could lead to trading halts or delisting. No delisting notice was found.",
       "severity": "medium",
-      "source_url": "https://www.roundhillinvestments.com/assets/pdfs/dram_prospectus.pdf",
-      "published_date": "2026-06-05"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1976517/000139834426005952/fp0098200-2_497k.htm",
+      "published_date": "2026-04-01"
     }
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "DRAM is an ETF, not a memory-chip manufacturer. It is not the 2x daily fund; that is the separate Roundhill ticker RAM. The shareholder report covers April 1, 2026 through June 30, 2026 and gives inception as April 1, 2026, while the factsheet and fund page say shares began trading April 2, 2026. Factsheet weights combine stock with total-return swaps, so they are not additive with the Treasury-bill and money-market collateral shown in the June 30 report. Issuer weights at June 30 also sum above 100% for that reason. The reported Micron weight of 26.45% is compared with the general 25% single-company rebalance cap in the April 1, 2026 prospectus. The shareholder report's stub-period cost ratio is 0.63% annualized versus a 0.65% expense ratio in the financial highlights. Since-inception NAV return was 156.29% through June 30, 2026 and 115.41% at September 30, 2026; those figures are in different issuer documents and are not combined in a single sourced claim. Daily holdings after September 30, 2026 were not used: the issuer webpage holdings table did not render, and third-party snapshots were not treated as primary sources. Share creations of $21.709 billion in the initial period are ETF primary-market creations, not a corporate equity offering, so they are not listed as dilution. No going-concern or liquidation notice was found; the flag is false because that concept does not apply to this fund on the evidence reviewed."
+  "notes": "DRAM is the unlevered Roundhill Memory ETF, not a chip manufacturer and not the daily 2x fund RAM. The semi-annual financial highlights date inception at April 1, 2026; the September 30, 2026 factsheet prints inception as April 2, 2026. That factsheet shows a since-inception NAV return of 115.41%, compared with 156.29% for the period ended June 30, 2026, so part of the early gain reversed. Shares outstanding were 360,890,000 on June 30 and 426,470,000 on the September 30 factsheet. That increase is consistent with ETF creations at NAV, not a corporate ATM or secondary offering, so it is not listed as a dilution event. Micron's 26.45% September 30 look-through weight was above the prospectus's general 25% single-company cap, which is applied at quarterly rebalances and can drift between them. The Goldman Sachs Micron financing rate is printed as OBFR with no spread shown. The shareholder report shows a hypothetical cost of $28 per $10,000 from inception through June 30, annualized at 0.63%. No going-concern language was found."
 }
