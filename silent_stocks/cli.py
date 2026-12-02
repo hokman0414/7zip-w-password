@@ -192,6 +192,21 @@ def cmd_record_executions(a, s):
     print(record_executions(s, results, datetime.now(timezone.utc), a.total_value))
 
 
+def cmd_learn_fills(a, s):
+    from .playbook import load_rules, review_history
+    now = datetime.now(timezone.utc)
+    before = load_rules(s)["fractions"]
+    updated = review_history(s, now)
+    today = now.date().isoformat()
+    new_gaps = [g for g in updated.get("gaps", []) if g.get("as_of") == today]
+    print(json.dumps({
+        "fractions_before": before,
+        "fractions": updated["fractions"],
+        "scored_ref_ids": updated.get("scored_ref_ids", []),
+        "new_gaps": new_gaps,
+    }, indent=2))
+
+
 def cmd_schedule(a, s):
     from .scheduler import serve
     serve(s)
@@ -259,6 +274,8 @@ def main(argv=None):
     x.add_argument("results")
     x.add_argument("--total-value", type=float)
     x.set_defaults(fn=cmd_record_executions)
+    x = sub.add_parser("learn-fills", help="score each new fill once against a later regular-session price")
+    x.set_defaults(fn=cmd_learn_fills)
     x = sub.add_parser("schedule", help="run the 09:00 America/New_York weekday scheduler")
     x.set_defaults(fn=cmd_schedule)
     x = sub.add_parser("api")

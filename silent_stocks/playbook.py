@@ -11,9 +11,12 @@ from __future__ import annotations
 import json
 import re
 from datetime import datetime
+from zoneinfo import ZoneInfo
 
 from .config import Settings
 from .execution import AutotradeConfig
+
+ET = ZoneInfo("America/New_York")
 
 STOPWORDS = {
     "AI", "ALL", "AN", "AND", "AS", "AT", "BE", "BY", "DO", "ET", "FOR", "FROM", "HEAVY",
@@ -214,4 +217,112 @@ def learn_from_fills(rules: dict, fills: list[dict], prices_now: dict[str, float
                 f"Fraction {before:.2f} -> {after:.2f}."
             ),
         })
+    return updated
+
+
+def regular_session(ts: datetime) -> bool:
+    """A regular-session print is 09:30–16:00 America/New_York on a weekday."""
+    et = ts.astimezone(ET)
+    if et.weekday() >= 5:
+        return False
+    minute = et.hour * 60 + et.minute
+    return 9 * 60 + 30 <= minute <= 16 * 60
+
+
+def _stamp(raw) -> datetime | None:
+    if not raw:
+        return None
+    return datetime.fromisoformat(str(raw).replace("Z", "+00:00"))
+
+
+def review_recorded_fills(
+    rules: dict,
+    fills: list[dict],
+    prices: dict[str, float],
+    price_times: dict[str, datetime],
+    now: datetime,
+) -> dict:
+    """Score each placed fill once, against a later regular-session price.
+
+    A print outside 09:30–16:00 ET is a note and leaves the fill unscored, so
+    the next regular snapshot can still teach. A sell that carries a playbook
+    rule other than exit moves that shared fraction through learn_from_fills.
+    A buy, an exit, and a fill with no rule are written as a lesson and do not
+    move a fraction. The lesson does not create an order.
+    """
+    updated = json.loads(json.dumps(rules))
+    scored = set(updated.get("scored_ref_ids") or [])
+    already = " ".join(g.get("gap", "") for g in updated.get("gaps", []))
+    ready: list[dict] = []
+    notes: list[str] = []
+    for fill in fills:
+        ref = fill.get("ref_id")
+        if not ref or ref in scored or fill.get("status") != "placed":
+            continue
+        symbol = fill.get("symbol")
+        entry = float(fill.get("fill_price") or 0)
+        price = prices.get(symbol) if symbol else None
+        when = price_times.get(symbol) if symbol else None
+        filled = _stamp(fill.get("filled_at") or fill.get("recorded_at"))
+        if not price or entry <= 0 or when is None or filled is None or when <= filled:
+            continue
+        move = (float(price) - entry) / entry
+        if not regular_session(when):
+            if ref not in already:
+                notes.append(
+                    f"{symbol} {ref} {fill.get('side')} at {entry:.6g} vs later print {float(price):.6g} ({move:+.1%}). "
+                    "That print is outside the regular session, so the lesson waits."
+                )
+            continue
+        rule = fill.get("rule")
+        if fill.get("side") == "sell" and rule in updated["fractions"] and rule != "exit":
+            ready.append(fill)
+        else:
+            notes.append(
+                f"{symbol} {fill.get('side')} at {entry:.6g} vs regular price {float(price):.6g} ({move:+.1%}). "
+                "No shared trim fraction moves."
+            )
+        scored.add(ref)
+    if ready:
+        updated = learn_from_fills(updated, ready, prices, now)
+    if notes:
+        updated.setdefault("gaps", []).extend(
+            {"as_of": now.date().isoformat(), "source": "historic fill", "gap": note} for note in notes
+        )
+    updated["scored_ref_ids"] = sorted(scored)
+    return updated
+
+
+def review_history(settings: Settings, now: datetime) -> dict:
+    """Read recorded fills and the newest snapshot, then save the lesson."""
+    from .refresh import latest_portfolio_doc
+
+    rules = load_rules(settings)
+    doc, path = latest_portfolio_doc(settings)
+    if doc is None or path is None:
+        return rules
+    prices = {
+        h["symbol"]: float(h["price"])
+        for h in doc.get("positions", {}).get("holdings", [])
+        if h.get("symbol") and h.get("price")
+    }
+    captured = _stamp(doc.get("captured_at"))
+    price_times: dict[str, datetime] = {}
+    market_path = path.parent / "market.json"
+    if market_path.exists():
+        market = json.loads(market_path.read_text())
+        for symbol, sec in (market.get("securities") or {}).items():
+            stamped = _stamp(sec.get("price_time"))
+            if stamped:
+                price_times[symbol] = stamped
+    if captured:
+        for symbol in prices:
+            price_times.setdefault(symbol, captured)
+    fills: list[dict] = []
+    folder = settings.data_dir / "executions"
+    if folder.exists():
+        for file in sorted(folder.glob("*.json")):
+            fills.extend(json.loads(file.read_text()))
+    updated = review_recorded_fills(rules, fills, prices, price_times, now)
+    save_rules(settings, updated)
     return updated
