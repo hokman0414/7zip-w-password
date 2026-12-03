@@ -121,10 +121,17 @@ SEC fundamentals. Data-availability vetoes (ETFs, foreign filers) and vetoes on 
 IPOs) are flagged `veto_needs_review` instead. The account number is read only from the environment; the plan uses the
 placeholder `$ROBINHOOD_AGENTIC_ACCOUNT`, and `record-executions` refuses records that contain an account number.
 
-To run it every weekday, create a Cursor Automation with a scheduled trigger at 09:45 America/New_York on weekdays,
-select this repository and branch, enable the Robinhood MCP, and use the prompt
-`Follow .cursor/skills/silent-stocks-daily/SKILL.md`. Automated trading can lose money; the guardrails limit how fast,
-not whether.
+`silent-stocks schedule` only writes the research brief at 09:00 ET. It cannot call Robinhood, so it is not the host for trading.
+
+To run the whole cycle every weekday, create a Cursor Automation at [cursor.com/automations](https://cursor.com/automations):
+
+1. Trigger: Scheduled, timezone America/New_York, cron `45 9 * * 1-5` (09:45 ET, Monday–Friday). A scheduled run can start late. The order window still closes at 15:30 ET.
+2. Repository: this repo, with the branch that contains the daily skill. A cron trigger does not attach a repo on its own.
+3. Tools: enable the Robinhood MCP.
+4. Secret: set `ROBINHOOD_AGENTIC_ACCOUNT` to the MCP account ending in 0643. Set it in the automation's secret store. The plan stays disarmed until that value is present, and an unset account places nothing.
+5. Prompt: `Follow .cursor/skills/silent-stocks-daily/SKILL.md. This scheduled run is the weekday planning cycle: observe, assess, evaluate historic fills, plan, implement.`
+
+The evaluate step is `silent-stocks learn-fills`. It scores each recorded fill once, against a later regular-session price, writes the lesson into `data/state/playbook_rules.json`, and the next named trim reads the new fraction. A print outside 09:30–16:00 ET waits. The lesson does not create an order. Automated trading can lose money; the guardrails limit how fast, not whether.
 
 ## Statuses and gate
 

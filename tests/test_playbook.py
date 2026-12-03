@@ -1,6 +1,10 @@
 from datetime import datetime, timezone
 
-from silent_stocks.playbook import DEFAULT_RULES, learn_from_fills, parse_request, size_request
+from zoneinfo import ZoneInfo
+
+from silent_stocks.playbook import DEFAULT_RULES, learn_from_fills, parse_request, review_recorded_fills, size_request
+
+ET = ZoneInfo("America/New_York")
 
 FRIDAY = """
 WDC, SNDK, DRAM Review / trim Heavy exposure to memory and storage cycles
@@ -82,3 +86,49 @@ def test_a_drop_after_the_trim_raises_the_next_fraction():
 def json_copy(value):
     import json
     return json.loads(json.dumps(value))
+
+
+def _fill(ref, **kw):
+    base = {
+        "ref_id": ref, "symbol": "NBIS", "side": "sell", "verb": "trim", "rule": "trim_thesis_fails",
+        "status": "placed", "fill_price": 80.0, "filled_at": "2026-11-20T15:00:00Z",
+    }
+    return base | kw
+
+
+def test_an_overnight_print_waits_and_a_later_regular_price_scores_once():
+    rules = json_copy(DEFAULT_RULES)
+    fill = _fill("ref-1")
+    overnight = datetime(2026, 11, 23, 23, 0, tzinfo=ET)
+    waiting = review_recorded_fills(rules, [fill], {"NBIS": 64.0}, {"NBIS": overnight}, overnight)
+    assert waiting["fractions"]["trim_thesis_fails"] == 0.5
+    assert "ref-1" not in waiting.get("scored_ref_ids", [])
+    assert "outside the regular session" in waiting["gaps"][-1]["gap"]
+
+    regular = datetime(2026, 11, 24, 10, 0, tzinfo=ET)
+    scored = review_recorded_fills(waiting, [fill], {"NBIS": 64.0}, {"NBIS": regular}, regular)
+    assert scored["fractions"]["trim_thesis_fails"] == 0.75
+    assert scored["scored_ref_ids"] == ["ref-1"]
+
+    again = review_recorded_fills(scored, [fill], {"NBIS": 40.0}, {"NBIS": regular}, regular)
+    assert again["fractions"]["trim_thesis_fails"] == 0.75
+    assert again["scored_ref_ids"] == ["ref-1"]
+
+
+def test_a_fill_without_a_playbook_rule_is_a_lesson_and_does_not_move_a_fraction():
+    rules = json_copy(DEFAULT_RULES)
+    regular = datetime(2026, 12, 3, 10, 0, tzinfo=ET)
+    buy = _fill("spy", symbol="SPY", side="buy", rule=None, fill_price=730.8, filled_at="2026-11-30T15:12:41Z")
+    updated = review_recorded_fills(rules, [buy], {"SPY": 736.0}, {"SPY": regular}, regular)
+    assert updated["fractions"] == rules["fractions"]
+    assert updated["scored_ref_ids"] == ["spy"]
+    assert "No shared trim fraction moves" in updated["gaps"][-1]["gap"]
+
+
+def test_a_price_from_before_the_fill_does_not_count():
+    rules = json_copy(DEFAULT_RULES)
+    earlier = datetime(2026, 11, 20, 10, 0, tzinfo=ET)
+    fill = _fill("ref-2", filled_at="2026-11-20T17:29:35Z")
+    updated = review_recorded_fills(rules, [fill], {"NBIS": 70.0}, {"NBIS": earlier}, earlier)
+    assert updated["fractions"]["trim_thesis_fails"] == 0.5
+    assert updated.get("scored_ref_ids", []) == []
