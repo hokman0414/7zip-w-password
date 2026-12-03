@@ -1,195 +1,241 @@
 {
   "ticker": "PLPC",
   "company": "Preformed Line Products Company",
-  "researched_at": "2026-11-06T21:50:00Z",
-  "agent_id": "research-agent-A",
+  "researched_at": "2026-12-03T11:49:47Z",
+  "agent_id": "research-agent-b",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q3 2026 net sales were $209.5M, up 18% from $178.1M; gross margin was 33.4% (up 370 bps); net income was $18.0M or $3.56 per diluted share vs $0.53 (EPS up 70% excluding the Q3 2025 pension termination charges).",
+      "claim": "For the quarter ended September 30, 2026, net sales were $209.5 million, up $31.4 million or 18% from $178.1 million, gross profit was $70.0 million or 33.4% of sales versus 29.7%, operating income was $24.9 million versus $13.1 million, and diluted earnings per share were $3.56 versus $0.53.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000034/plpc-10qxexx991x2026q3.htm",
-      "source_title": "Preformed Line Products Announces Third Quarter 2026 Financial Results (Exhibit 99.1)",
-      "published_date": "2026-10-28"
-    },
-    {
-      "dimension": "economic",
-      "topic": "customer",
-      "claim": "PLP-USA delivered over $100M of net sales for the second straight quarter; PLP-USA nine-month sales grew 28%, driven primarily by transmission and distribution energy markets.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000034/plpc-10qxexx991x2026q3.htm",
-      "source_title": "Preformed Line Products Announces Third Quarter 2026 Financial Results (Exhibit 99.1)",
-      "published_date": "2026-10-28"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q3 2026 revenue of $209.5M missed the roughly $215M consensus estimate, while EPS of $3.56 beat the $3.37 consensus.",
+      "claim": "Net sales for the nine months ended September 30, 2026 were $598.5 million, up $102.2 million or 21% from $496.2 million, which the company said were the highest nine-month sales in its history, and diluted earnings per share were $10.18 versus $5.42.",
       "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.marketbeat.com/earnings/reports/2026-10-28-preformed-line-products-stock/",
-      "source_title": "Preformed Line Products Q3 2026 Earnings Results & Report | MarketBeat",
-      "published_date": "2026-10-28"
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
     },
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "Communications revenue declined to $39.8M from $41.0M, reflecting orders that shifted into the first half of 2026; Special Industries revenue fell to $12.6M from $14.2M. Energy revenue rose 28% to $157.1M.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/plpc-stock-declines-16-7-154000402.html",
-      "source_title": "PLPC Stock Declines 16.7% Despite Strong Y/Y Earnings Growth in Q3",
-      "published_date": null
-    },
-    {
-      "dimension": "political",
-      "topic": "policy",
-      "claim": "The 10-Q states that tariffs, especially Section 232 tariffs, continue to create headwinds on imported steel, aluminum and plastic resins, and that further increases may require price adjustments that could hurt demand. It also references a tariff refund process following a February 2026 Supreme Court ruling.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://ebs.publicnow.com/view/AB1C2DA77B5DC026F8EBE77C85BD8161518C2570",
-      "source_title": "Preformed Line Products Form 10-Q for quarter ending September 30, 2026",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "capacity",
-      "claim": "On July 21, 2026, PLP Canada acquired a facility for approximately $16.7M to replace its existing operation and expand capacity (later refinanced with a $10.6M term loan); PLPC is also financing a new manufacturing plant in Poland through a loan facility of up to about $26.7M.",
+      "claim": "PLP-USA net sales were $102.7 million in the third quarter of 2026, up $21.9 million or 27%, and $300.3 million for the nine months, up 28%, primarily from higher energy volumes and, to a lesser extent, communications sales.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/plpc-stock-surges-105-whats-132100564.html",
-      "source_title": "PLPC Stock Surges 105% in a Year: What's Driving the Rally?",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
     },
     {
       "dimension": "economic",
-      "topic": "contract",
-      "claim": "On May 5, 2026, PLP acquired Delta Star Conetores Eletricos Ltda., a Brazil-based maker of high-voltage and extra-high-voltage substation connectors, to expand its global substation platform and support its U.S. substation business.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.prnewswire.com/news-releases/plp-expands-global-substation-portfolio-with-acquisition-of-delta-star-conetores-eletricos-ltda-302762892.html",
-      "source_title": "PLP Expands Global Substation Portfolio With Acquisition of Delta Star Conetores Elétricos Ltda",
-      "published_date": "2026-05-05"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "Bank debt to equity was 10.9% at September 30, 2026, and nine-month operating cash flow was $68.1M (Q3 operating cash flow up 95% year over year).",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://ebs.publicnow.com/view/AB1C2DA77B5DC026F8EBE77C85BD8161518C2570",
-      "source_title": "Preformed Line Products Form 10-Q for quarter ending September 30, 2026",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "Shares fell about 28.9% over 30 days, from $407.20 on September 30 to about $289 in late October, with an 8.3% drop on October 29 after Q3 results; the stock had peaked near $505 in mid-August.",
+      "topic": "product",
+      "claim": "Energy products were 75% of third-quarter 2026 consolidated sales, up from 69% a year earlier, while communications fell to 19% from 23% and special industries fell to 6% from 8%.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://tickeron.com/blogs/preformed-line-products-plpc-stock-drops-28-9-in-30-days-after-q3-results-24567/",
-      "source_title": "Preformed Line Products (PLPC) Stock Drops -28.9% in 30 Days After Q3 Results",
-      "published_date": null
-    },
-    {
-      "dimension": "social",
-      "topic": "governance",
-      "claim": "Insider activity in 2026 consisted of sales: a broad group of executives, including the CEO (7,887 shares) and the CFO, sold on March 10, 2026; further officer and director sales followed in June and August; and 10% owner Randall Ruhlman sold 5,142 shares (about $2.1M) on September 4–8, 2026.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.secform4.com/insider-trading/80035.htm",
-      "source_title": "Preformed Line Products Co (PLPC) - Insider Trading Form 4 Filings",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
     },
     {
       "dimension": "economic",
-      "topic": "backlog",
-      "claim": "Order backlog was $232.8M at the end of 2025, mostly expected to ship in 2026. No Q3 2026 backlog figure was found.",
+      "topic": "customer",
+      "claim": "Excluding currency translation, third-quarter EMEA net sales fell $0.6 million on lower communications volumes and EMEA gross profit fell $0.1 million because of higher material costs, while Asia-Pacific net sales rose $5.0 million or 17% on higher energy volumes.",
       "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.valye.com/news/plpc-company-analysis-2026-10-29-587099",
-      "source_title": "Preformed Line Products: Infrastructure Demand, Margin Volatility, and the Sustainability Edge",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-29"
     },
     {
       "dimension": "political",
-      "topic": "competition",
-      "claim": "PLPC's large U.S. manufacturing footprint likely gives it a cost and lead-time advantage over importers facing U.S. duties on energy hardware, although tariffs on its own imported inputs partly offset that benefit.",
-      "evidence_type": "analyst_judgment",
+      "topic": "policy",
+      "claim": "The company said tariffs, especially Section 232 tariffs, and geopolitical developments continue to raise costs for steel, aluminum, and plastic resins, and that further tariff increases may require price increases that could reduce demand.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "legal",
+      "topic": "policy",
+      "claim": "After a February 2026 U.S. Supreme Court ruling that certain IEEPA tariffs were invalid and a March 2026 Court of International Trade order that Customs refund those duties, the company received IEEPA duty refunds in the three and nine months ended September 30, 2026 that did not have a material financial impact, and it said the timing and size of further refunds remain uncertain.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "capacity",
+      "claim": "On July 21, 2026, PLP Canada acquired a facility and related property for about $16.7 million to replace its existing plant and expand manufacturing capacity, and on July 28, 2026 it borrowed CAD 15.0 million ($10.6 million) from Citibank at CORRA plus 1.25%, maturing July 28, 2029, to refinance part of that cash purchase.",
+      "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000034/plpc-10qxexx991x2026q3.htm",
-      "source_title": "Preformed Line Products Announces Third Quarter 2026 Financial Results (Exhibit 99.1)",
-      "published_date": "2026-10-28"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "On June 30, 2026, PLP Poland amended its Bank Pekao investment loan, sized up to PLN 100.3 million ($26.0 million) and maturing January 31, 2035, to defer the first annual repayment from June 30, 2026 to January 31, 2027, when a PLN 9.0 million ($2.4 million) installment is due.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026, total debt including notes payable was $55.9 million, bank debt was 10.9% of equity, the $60 million PNC facility maturing June 30, 2028 had $6.1 million drawn and $53.9 million available with covenants in compliance, cash, cash equivalents, and restricted cash were $99.3 million with the majority held outside the United States, and customer advance payments for future projects were $11.6 million versus $4.7 million at December 31, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "backlog",
+      "claim": "Order backlog was about $232.8 million at December 31, 2025, up from $191.0 million at the end of 2024, and the company expected substantially all of that year-end backlog to ship in 2026.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "source_title": "Preformed Line Products Company Form 10-K for the year ended December 31, 2025",
+      "published_date": "2026-03-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "One customer accounted for 10.7% of consolidated revenue for the year ended December 31, 2025, with that revenue generated in the PLP-USA, Americas, and Asia-Pacific segments, although the company also said it is not dependent on a single customer or a small group of customers.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "source_title": "Preformed Line Products Company Form 10-K for the year ended December 31, 2025",
+      "published_date": "2026-03-05"
+    },
+    {
+      "dimension": "political",
+      "topic": "governance",
+      "claim": "As of March 5, 2026, Robert G. Ruhlman beneficially owned 1,475,081 shares, or 30.1% of the common shares, and Randall M. Ruhlman beneficially owned 1,147,610 shares, or 23.4%.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000011/plpc-20260320.htm",
+      "source_title": "Preformed Line Products Company definitive proxy statement filed March 20, 2026",
+      "published_date": "2026-03-20"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Cash flow for the nine months ended September 30, 2026 shows $11.373 million spent to buy common shares for treasury from related parties and $1.223 million of other treasury purchases, the quarterly equity rollforward shows purchases of 34,439, 9,111, and 810 shares, and 74,969 shares remained available under the repurchase authorization.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The effective tax rate rose to 30% in the third quarter of 2026 from a tax benefit equal to 11% of pretax income a year earlier, and the nine-month rate was 27% versus 19%, in part because of a first-quarter 2026 valuation allowance on deferred tax assets of the French subsidiary.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "The company said it is not party to pending legal proceedings that it believes would be material individually or in aggregate, recorded no reserves for known global legal matters as of September 30, 2026, and concluded that disclosure controls were effective as of that date.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "source_title": "Preformed Line Products Company Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Q4 / full-year 2026 earnings release (date not yet announced; the company reports on a calendar-year basis)",
-      "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://www.marketbeat.com/earnings/reports/2026-10-28-preformed-line-products-stock/"
+      "event": "PLP Poland begins annual repayments on its Bank Pekao plant loan, with the first installment PLN 9.0 million ($2.4 million).",
+      "expected_date": "2027-01-31",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm"
     },
     {
-      "event": "Construction and start-up of the new Poland manufacturing plant (financed by a loan facility of up to about $26.7M); no completion date found",
+      "event": "PLP Canada term loan requires an annual principal installment of CAD 0.8 million ($0.5 million) in 2027; the filing does not give the day.",
       "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/plpc-stock-surges-105-whats-132100564.html"
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "Section 232 tariffs on steel, aluminum and related imports",
-      "stage": "enforcement",
-      "industry": "Electric utility transmission and distribution hardware",
-      "bottleneck": "Imported raw materials (steel, aluminum, plastic resins) and competing imported hardware",
-      "revenue_mechanism": "Tariffs raise input costs (a headwind) but may favor domestic producers; PLPC raised prices in 2025 and early 2026",
+      "policy": "Section 232 tariffs on imported steel, aluminum, and related inputs",
+      "stage": "enacted",
+      "industry": "Electric transmission and distribution hardware",
+      "bottleneck": "Imported steel, aluminum, and plastic resins",
+      "revenue_mechanism": "Higher input costs can force price increases that protect margin but can also reduce customer demand; the filing attributes recent sales growth to volume, not to the tariffs.",
       "evidence_of_company_revenue": false,
-      "source_url": "https://ebs.publicnow.com/view/AB1C2DA77B5DC026F8EBE77C85BD8161518C2570",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "published_date": "2026-10-29"
     },
     {
       "country": "United States",
-      "policy": "Utility grid modernization and transmission/distribution investment (demand-driven; no specific statute was cited in the sources)",
-      "stage": "implementation",
-      "industry": "Power grid hardware",
-      "bottleneck": "Transmission, distribution and substation hardware capacity",
-      "revenue_mechanism": "Product sales to utilities and EPCs; PLP-USA energy sales rose 46% in Q3 2026",
-      "evidence_of_company_revenue": true,
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/plpc-stock-declines-16-7-154000402.html",
-      "published_date": null
+      "policy": "One Big Beautiful Bill Act, enacted July 4, 2025",
+      "stage": "enacted",
+      "industry": "Manufacturing",
+      "bottleneck": "Cash taxes on U.S. operations",
+      "revenue_mechanism": "The company said implementation produced about $3.0 million of cash tax savings for fiscal 2025 and that management was still evaluating the 2026 effect; the filing does not tie the statute to orders or sales.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "published_date": "2026-10-29"
     }
   ],
   "key_risks": [
     {
-      "risk": "Tariff and commodity cost inflation (Section 232 steel, aluminum and resins) compressing margins or forcing demand-damaging price increases",
-      "severity": "medium",
-      "source_url": "https://ebs.publicnow.com/view/AB1C2DA77B5DC026F8EBE77C85BD8161518C2570",
-      "published_date": null
+      "risk": "Section 232 tariffs and commodity costs for steel, aluminum, and plastic resins can force further price increases that reduce demand.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "published_date": "2026-10-29"
     },
     {
-      "risk": "Communications segment softness after orders were pulled into the first half of 2026, pointing to a possible slowdown in the second half",
+      "risk": "One customer represented 10.7% of 2025 consolidated revenue.",
       "severity": "medium",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/plpc-stock-declines-16-7-154000402.html",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000007/plpc-20251231.htm",
+      "published_date": "2026-03-05"
     },
     {
-      "risk": "Valuation and momentum risk after a large 2026 rally and a roughly 29% one-month drawdown",
+      "risk": "As of March 5, 2026, Robert G. Ruhlman beneficially owned 30.1% of the common shares and Randall M. Ruhlman beneficially owned 23.4%, with overlapping trust holdings, leaving control concentrated in the founding family.",
       "severity": "medium",
-      "source_url": "https://tickeron.com/blogs/preformed-line-products-plpc-stock-drops-28-9-in-30-days-after-q3-results-24567/",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000011/plpc-20260320.htm",
+      "published_date": "2026-03-20"
     },
     {
-      "risk": "Execution and integration risk from multiple acquisitions (Delta Star, JAP Telecom) and capacity projects in Canada and Poland",
-      "severity": "low",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/plpc-stock-surges-105-whats-132100564.html",
-      "published_date": null
+      "risk": "Communications sales mix declined and third-quarter EMEA volume fell, so the earnings gain is concentrated in U.S. energy products.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "published_date": "2026-10-29"
+    },
+    {
+      "risk": "Most of the $99.3 million cash balance is held outside the United States, while foreign subsidiary borrowings rose to $40.8 million from $20.9 million at year-end 2025.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/80035/000008003526000036/plpc-20260930.htm",
+      "published_date": "2026-10-29"
     }
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "No equity offerings or convertible notes were found in the last 12 months. New debt consists of a $10.6M term loan for the Canada facility and a Poland plant loan facility of up to about $26.7M. The company is profitable with a 10.9% bank debt-to-equity ratio, and no going-concern language was found. The Q4 2026 earnings date was not found. The latest backlog figure found ($232.8M) is as of year-end 2025 and comes from a secondary source."
+  "notes": "No September 30, 2026 backlog figure was disclosed; the $232.8 million backlog is as of December 31, 2025 and was expected to ship during 2026, so the September 30 advance-payment balance is the more current forward indicator. The 10.7% customer is not named. The French deferred-tax valuation allowance was not quantified, and IEEPA refunds were described only as not material. No ATM, convertible, public equity offering, material weakness, or going-concern language was found in the fiscal 2025 Form 10-K or the third-quarter 2026 Form 10-Q. The company did not give numeric sales or earnings guidance. The advance-payment figure is from the Form 10-Q; the backlog dollar amounts are from the Form 10-K."
 }

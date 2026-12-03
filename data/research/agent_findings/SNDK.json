@@ -1,0 +1,261 @@
+{
+  "ticker": "SNDK",
+  "company": "Sandisk Corporation",
+  "researched_at": "2026-12-03T11:49:11Z",
+  "agent_id": "research-agent-a",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the quarter ended October 2, 2026 Sandisk reported revenue of $11,031 million, compared with $2,308 million a year earlier, GAAP gross margin of 85.0% versus 29.8%, operating income of $8,780 million, net income of $8,101 million, and diluted EPS of $52.60 versus $0.75, on 146 million basic and 154 million diluted weighted-average shares.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Datacenter revenue was $4,802 million versus $269 million a year earlier, a 1,685% increase that management attributed to higher sales and pricing, with datacenter exabytes up almost 330% and revenue per gigabyte up almost 320%; Edge revenue was $5,832 million, up 320%, with revenue per gigabyte up more than 450% and exabytes down 20%; total exabytes rose almost 10%.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Consumer revenue fell 39%, or $255 million, to $397 million, primarily because products sold declined by more than 70% on an exabyte basis, only partly offset by a more than 110% increase in revenue per gigabyte.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "On October 29, 2026 Sandisk guided fiscal second-quarter 2027 revenue of $12.2 billion to $12.6 billion, non-GAAP gross margin of 84.5% to 85.5%, and non-GAAP diluted EPS of $55.00 to $57.00 on a pre-split basis, with about 151 million diluted shares.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results",
+      "source_title": "Sandisk fiscal first-quarter 2027 earnings press release",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "backlog",
+      "claim": "As of October 2, 2026 remaining performance obligations under long-term customer agreements, which Sandisk calls New Business Models, were $88.9 billion, of which $87.4 billion was unbilled and $1.5 billion was recorded as contract liabilities, and about 20% is expected to be recognized as revenue over the next twelve months.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Two customers each accounted for 12% of net revenue in the quarter ended October 2, 2026, three customers accounted for 16%, 15%, and 11% of accounts receivable, refund liabilities were $1,597 million, and off-balance-sheet customer collateral held by third-party banks was $12.8 billion, which is the maximum Sandisk could access only if a customer defaults or breaches.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash was $5,136 million and operating cash flow was $6,363 million in the quarter; Sandisk repaid the remaining Term Loan Facility on March 4, 2026, and as of October 2, 2026 the $1.5 billion revolving credit facility, whose maturity Amendment No. 1 extended to September 9, 2031, had no outstanding letters of credit and $1.5 billion of available capacity, with the company in compliance with its leverage covenant.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "During the quarter Sandisk repurchased 3,150,369 shares for $5.0 billion, including 1,851,864 shares at an average $1,551.37 from August 1 to August 28, 2026 and 1,298,505 shares at an average $1,638.10 from August 29 to October 2, 2026, and $10.5 billion remained under the $6.0 billion program announced April 30, 2026 and the additional $14.0 billion program announced August 5, 2026, which have no expiration date.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "technological",
+      "topic": "supply",
+      "claim": "Sandisk procures substantially all flash wafers from Flash Ventures with Kioxia, generally takes 50% of output, and must pay half of Flash Ventures' fixed costs regardless of the output it purchases; maximum estimable loss exposure was $2,944 million, lease guarantees were ¥132 billion or $838 million at ¥157.56 per dollar, and known Flash Ventures-related cash commitments were $7,141 million, including $2,481 million in the remaining nine months of fiscal 2027.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "On January 29, 2026 Sandisk extended Flash Alliance and Flash Partners so that all three Flash Ventures joint ventures co-terminate on December 31, 2034, and agreed that Sandisk Technologies will pay Kioxia $1.2 billion over 2026 through 2029 for manufacturing services and continued supply; remaining building-depreciation prepayments were $835 million, with a further $459 million committed through fiscal 2035.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "The cash conversion cycle lengthened to 149 days from 113 days a year earlier, with days in inventory at 166 versus 115 and days sales outstanding at 54 versus 51; accounts receivable rose to $6,585 million from $4,708 million and inventories to $3,016 million from $2,698 million, and inventory charges were $22 million versus $7 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "A $513 million mark-to-market gain on Nanya Technology shares, which are subject to a three-year Taiwan statutory lock-up, was the main reason interest and other income rose $591 million; the shares were valued at $2.3 billion, and Sandisk said a 10% price decline would reduce that value by $229 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Revenue by geography was $7,216 million in Asia, $3,257 million in the Americas, and $558 million in Europe, the Middle East, and Africa; the 48%-owned Unis venture in China accounted for about 0.4% of revenue, and purchases under the five-year SanDisk Semiconductor Shanghai supply agreement were $141 million against a $550 million minimum annual commitment that runs to September 28, 2029.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "political",
+      "topic": "policy",
+      "claim": "Pending U.S. investigations under Section 232 of the Trade Expansion Act of 1962 and Section 301 of the Trade Act of 1974 may change tariff rates; Sandisk said a majority of its products sold in the United States are currently exempt, and that losing those exemptions would raise cost of goods sold and could reduce U.S. demand.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "The effective tax rate was 13% on $9,319 million of pretax income, producing $1,218 million of tax expense; unrecognized tax benefits were $350 million, of which about $333 million could require cash payments, the remaining Western Digital tax-indemnification liability was $132 million, and Malaysian tax holidays that reduce the rate expire on various dates from 2028 through 2031.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "On November 19, 2026 Sandisk filed a Delaware certificate of amendment, effective at 4:01 p.m. Eastern Time, that effected the eight-for-one forward split, increased authorized common shares from 450,000,000 to 3,600,000,000, and said trading was expected to begin on a split-adjusted basis at the market open on November 20, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/sndk-20261119.htm",
+      "source_title": "Sandisk Corporation Form 8-K reporting the November 19, 2026 stock split",
+      "published_date": "2026-11-19"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "Sandisk reported no material legal proceedings other than ordinary routine litigation, concluded that disclosure controls were effective as of October 2, 2026, and reported no material change in internal control over financial reporting during the quarter.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Gross margin of 85.0% was about 5,500 basis points above the 29.8% margin of the year-earlier quarter and was attributed primarily to higher revenue per gigabyte, so a reversal in NAND pricing toward that base would remove most of the quarter's earnings power even if exabyte volumes held up.",
+      "evidence_type": "analyst_judgment",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "source_title": "Sandisk Corporation Form 10-Q for the quarter ended October 2, 2026",
+      "published_date": "2026-10-30"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Fiscal second-quarter 2027 results against guided revenue of $12.2 billion to $12.6 billion and pre-split non-GAAP diluted EPS of $55.00 to $57.00; the earnings release date was not found, and the per-share guide was not reissued after the November 19, 2026 split.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results"
+    },
+    {
+      "event": "Execution of the remaining $10.5 billion share-repurchase authorization, which has no expiration and may be suspended at any time.",
+      "expected_date": null,
+      "date_confidence": "unknown",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+    },
+    {
+      "event": "About 20% of the $88.9 billion of remaining New Business Model performance obligations is expected to be recognized as revenue over the twelve months following October 2, 2026.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "Pending Section 232 of the Trade Expansion Act of 1962 and Section 301 of the Trade Act of 1974 tariff investigations",
+      "stage": "proposed",
+      "industry": "NAND flash memory",
+      "bottleneck": "Most Sandisk products sold in the United States are currently tariff-exempt; losing the exemption would raise cost of goods sold.",
+      "revenue_mechanism": "The filing describes a possible cost and demand effect on U.S. sales, not orders or revenue produced by the investigations.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "published_date": "2026-10-30"
+    },
+    {
+      "country": "United States",
+      "policy": "H.R. 1, the One Big Beautiful Bill Act, signed July 4, 2025",
+      "stage": "enacted",
+      "industry": "Semiconductors with foreign subsidiary income",
+      "bottleneck": "Foreign research-and-development costs remain subject to capitalization, and tax rates on foreign-subsidiary income change beginning in fiscal 2027.",
+      "revenue_mechanism": "The Act can change Sandisk's effective tax rate and operating cash flow; the 10-Q does not tie it to additional product revenue.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "published_date": "2026-10-30"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "NAND pricing produced an 85.0% GAAP gross margin versus 29.8% a year earlier; a reversal in revenue per gigabyte would compress earnings that are now dominated by price rather than the almost-10% increase in total exabytes.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "published_date": "2026-10-30"
+    },
+    {
+      "risk": "Substantially all wafers come from Kioxia joint ventures that Sandisk must fund and whose fixed costs it must half-pay regardless of offtake, with $7,141 million of related commitments and $2,944 million of maximum estimable loss exposure.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "published_date": "2026-10-30"
+    },
+    {
+      "risk": "Two unnamed customers were each 12% of quarterly revenue, refund liabilities were $1,597 million, and $12.8 billion of customer collateral is available only upon default or breach.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "published_date": "2026-10-30"
+    },
+    {
+      "risk": "Consumer exabytes fell more than 70% and consumer revenue fell 39%, and a loss of current U.S. tariff exemptions under the pending Section 232 and Section 301 investigations would raise U.S. product costs.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm",
+      "published_date": "2026-10-30"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "The October 29, 2026 per-share results and the fiscal second-quarter EPS guide are pre-split. The eight-for-one split became effective at 4:01 p.m. Eastern Time on November 19, 2026 and is not an offering; no post-split reissued EPS guidance was found. Pro forma diluted EPS in the 10-Q is $6.58 versus reported $52.60. Non-GAAP diluted EPS of $49.51 was below GAAP $52.60 because the $513 million Nanya gain was excluded from non-GAAP. No equity offering, ATM, convertible, or warrant issuance was found in the last 12 months. The February 21, 2025 Western Digital spin-off is outside that window; WDC had sold or exchanged its remaining Sandisk shares by July 3, 2026. Customer names for the 12% revenue concentrations were not disclosed. No going-concern language, material weakness, or material litigation was reported. Management said cash was sufficient for working capital, capital expenditure, and the repurchase programs. Known cash requirements were $13,066 million, including $3,700 million in the remaining nine months of fiscal 2027, against $5,136 million of cash and $6,363 million of quarterly operating cash flow. The press release also reported free cash flow of $6,309 million and adjusted free cash flow of $5,696 million after Flash Ventures activity and New Business Model prepayments and deposits. Property and equipment was only $705 million because wafer fabrication sits in the Kioxia joint ventures. A director's spouse's trust adopted a Rule 10b5-1 plan on August 27, 2026 to sell up to 4,000 pre-split shares; that is not a company issuance."
+}

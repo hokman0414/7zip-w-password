@@ -1,232 +1,258 @@
 {
   "ticker": "MPTI",
   "company": "M-tron Industries, Inc.",
-  "researched_at": "2026-11-06T21:50:00Z",
-  "agent_id": "research-agent-A",
+  "researched_at": "2026-12-03T11:49:37Z",
+  "agent_id": "research-agent-c",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q2 2026 revenue rose 13.8% to $15.1M and net income rose 19.9% to $1.9M, but diluted EPS fell 18.9% to $0.43 (from $0.53) due to more shares outstanding after the April 2026 rights offering. Adjusted EBITDA was $3.4M vs $2.4M.",
+      "claim": "For the quarter ended September 30, 2026, M-tron reported revenue of $15.741 million, up 11.1% from $14.170 million, gross margin of 44.5% versus 44.3%, net income of $3.049 million versus $1.832 million, and diluted earnings per share of $0.70 versus $0.60.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://ir.mtron.com/news/news-details/2026/M-tron-Industries-Inc--Reports-Second-Quarter-2026-Results/default.aspx",
-      "source_title": "M-tron Industries, Inc. Reports Second Quarter 2026 Results",
-      "published_date": "2026-08-12"
-    },
-    {
-      "dimension": "military",
-      "topic": "backlog",
-      "claim": "Backlog increased 37.2% to $84.0M as of June 30, 2026, from $61.2M a year earlier; Q1 2026 backlog was $76.8M.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://ir.mtron.com/news/news-details/2026/M-tron-Industries-Inc--Reports-Second-Quarter-2026-Results/default.aspx",
-      "source_title": "M-tron Industries, Inc. Reports Second Quarter 2026 Results",
-      "published_date": "2026-08-12"
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "M-tron completed a rights offering on April 27, 2026 that raised approximately $42.1M and issued 713,362 shares, bringing shares outstanding to about 4.3M.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://ir.mtronpti.com/news/news-details/2026/M-tron-Industries-Inc--Announces-Completion-of-Rights-Offering/default.aspx",
-      "source_title": "M-tron Industries, Inc. Announces Completion of Rights Offering",
-      "published_date": "2026-04-27"
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "In January 2026, holders exercised the warrants distributed as a dividend in April 2025: 470,205 shares were issued under basic subscription plus 112,028 shares via over-subscription, for approximately $27.7M in gross proceeds.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926016657/mpti20260512_ars.pdf",
-      "source_title": "M-tron Industries 2025 Annual Report to Stockholders",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "Cash and equivalents were $96.2M at June 30, 2026, with no borrowings under its $20.0M credit facilities.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.stocktitan.net/sec-filings/MPTI/10-q.html",
-      "source_title": "MPTI 10-Q Filings - M-tron Industries, Inc. SEC 10-Q",
-      "published_date": "2026-08-12"
-    },
-    {
-      "dimension": "military",
-      "topic": "contract",
-      "claim": "On June 9, 2026, M-tron received a $6.8M follow-on production order from a U.S. DoD contractor for several C-UAS (counter-drone) radar programs, mainly oven-controlled crystal oscillators, with work in Orlando through 2027.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://ir.mtron.com/news/news-details/2026/M-tron-Industries-Inc--Awarded-6-8-Million-Production-Contract-for-Major-Counter-Drone-Radar-Programs/default.aspx",
-      "source_title": "M-tron Industries, Inc. Awarded $6.8 Million Production Contract for Major Counter Drone Radar Programs",
-      "published_date": "2026-06-09"
-    },
-    {
-      "dimension": "military",
-      "topic": "contract",
-      "claim": "On June 30, 2026, M-tron received $4M in production orders for a next-generation electronic warfare system (high-power spectrum control solutions), with work in Orlando through 2027.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://ir.mtron.com/news/news-details/2026/M-tron-Industries-Inc--Awarded-4-Million-in-Production-Contracts-for-Advanced-Electronic-Warfare-System/default.aspx",
-      "source_title": "M-tron Industries, Inc. Awarded $4 Million in Production Contracts for Advanced Electronic Warfare System",
-      "published_date": "2026-06-30"
-    },
-    {
-      "dimension": "military",
-      "topic": "contract",
-      "claim": "M-tron previously won a $2.7M counter-drone radar order (April 2026), a $20M two-year U.S. air defense program contract (December 2025) and a $5.5M naval weapon system contract (September 2025).",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://thedefensepost.com/2026/04/17/mtron-counter-drone-radar-contract/",
-      "source_title": "M-tron Secures $2.7M Order for Counter-Drone Radar Technologies",
-      "published_date": "2026-04-17"
-    },
-    {
-      "dimension": "military",
-      "topic": "guidance",
-      "claim": "Management said defense primes signed seven-year framework agreements for missile systems and that it expects first purchase orders under the resulting increased volumes around Q1 2027, for 2028 production.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.benzinga.com/news/26/08/61179816/m-tron-industries-reports-q2-2026-results-full-earnings-call-transcript",
-      "source_title": "M-Tron Industries Reports Q2 2026 Results: Full Earnings Call Transcript",
-      "published_date": "2026-08-13"
-    },
-    {
-      "dimension": "economic",
-      "topic": "capacity",
-      "claim": "Management said backlog for the next two quarters exceeds what it is currently producing and that it is focused on increasing manufacturing capacity; it is running a full first shift and only a skeleton second shift.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.benzinga.com/news/26/08/61179816/m-tron-industries-reports-q2-2026-results-full-earnings-call-transcript",
-      "source_title": "M-Tron Industries Reports Q2 2026 Results: Full Earnings Call Transcript",
-      "published_date": "2026-08-13"
-    },
-    {
-      "dimension": "economic",
-      "topic": "guidance",
-      "claim": "The CEO guided second-half 2026 gross margin to roughly 41.5%–43.5% (possibly 44%), citing ramp-up of new programs and continuing tariffs.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.benzinga.com/news/26/08/61179816/m-tron-industries-reports-q2-2026-results-full-earnings-call-transcript",
-      "source_title": "M-Tron Industries Reports Q2 2026 Results: Full Earnings Call Transcript",
-      "published_date": "2026-08-13"
-    },
-    {
-      "dimension": "economic",
-      "topic": "customer",
-      "claim": "Revenue and receivables remain concentrated in a small number of customers, according to the 10-Q summary.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.stocktitan.net/sec-filings/MPTI/10-q.html",
-      "source_title": "MPTI 10-Q Filings - M-tron Industries, Inc. SEC 10-Q",
-      "published_date": "2026-08-12"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q2 2026 EPS of $0.43 missed the $0.53 consensus; Q3 2026 consensus is about $0.585 EPS on $15.3M revenue.",
+      "claim": "Third-quarter operating income fell 4.3% to $2.441 million from $2.550 million as engineering, selling and administrative expense rose 22.3% to $4.561 million, while net income rose 66.4% with interest income of $851,000 versus $143,000 and an effective tax rate of 8.1% versus 33.7%.",
       "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.marketbeat.com/earnings/reports/2026-11-11-m-tron-industries-inc-stock/",
-      "source_title": "M-tron Industries Q3 2026 Earnings Date & Estimates | MarketBeat",
-      "published_date": null
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the nine months ended September 30, 2026, revenue was $45.536 million versus $40.184 million, operating income was $6.770 million versus $6.407 million, net income was $7.307 million versus $5.022 million, and diluted earnings per share were $1.79 versus $1.64.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The third-quarter earnings release reported adjusted EBITDA of $3.587 million versus $3.176 million, and nine-month adjusted EBITDA of $10.160 million versus $8.097 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036398/ex_1005210.htm",
+      "source_title": "M-tron Industries, Inc. third-quarter 2026 earnings release, Exhibit 99.1",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "military",
+      "topic": "backlog",
+      "claim": "Order backlog was $84.861 million at September 30, 2026, up $8.436 million, or 11.0%, from $76.425 million at December 31, 2025, and up $26.063 million, or 44.3%, from $58.798 million at September 30, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "military",
+      "topic": "guidance",
+      "claim": "On the November 12, 2026 call, the CEO said several large aerospace and defense orders originally expected in the third or fourth quarter of 2026 are now expected early in 2027, and that backlog will likely decrease in the fourth quarter before strengthening in the first quarter of 2027.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "source_title": "M-tron Industries (MPTI) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-13"
+    },
+    {
+      "dimension": "military",
+      "topic": "product",
+      "claim": "The CEO said radar and electronic warfare were the key aerospace and defense growth areas and that both grew well over 100%, program business is now the vast majority of aerospace and defense revenue, and the third-quarter book-to-bill ratio was slightly above 1.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "source_title": "M-tron Industries (MPTI) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-13"
+    },
+    {
+      "dimension": "military",
+      "topic": "contract",
+      "claim": "The CEO said that, despite the fiscal 2027 federal defense budget not being signed, he had seen more than $127 billion of multiyear Raytheon and Lockheed awards, mostly five-year agreements, covering PAC-3, Tomahawk, SM-3 IB, Standard Missile-6 and AMRAAM, and that M-tron expects significant increases in its own order quantities for 2028 and beyond on programs it supports.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "source_title": "M-tron Industries (MPTI) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-13"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "The CEO said he expects full-year 2026 growth around the year-to-date rate of about 13%, some acceleration in 2027, 2028 growth in the high teens, and a 2027 gross margin in the 43% to 46% range.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "source_title": "M-tron Industries (MPTI) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-13"
+    },
+    {
+      "dimension": "economic",
+      "topic": "capacity",
+      "claim": "The CEO said backlog exceeds what the company can produce in the quarter and that he expects that constraint to continue next year; 2026 capital spending was over $4 million, about 7% to 8% of revenue, Orlando capacity expansion is underway, and a new facility could be required around 2029 or 2030 if missile purchase orders arrive at the growth rates discussed in the press.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "source_title": "M-tron Industries (MPTI) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-13"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Two customers accounted for $6.055 million, or 38.5%, and $2.273 million, or 14.4%, of third-quarter revenue, and two customers accounted for $5.519 million, or 60.3%, of gross accounts receivable at September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Common shares outstanding rose from 3,405,210 at December 31, 2025 to 4,345,357 at September 30, 2026, and the cover page reported 4,345,407 shares outstanding as of October 30, 2026; diluted weighted-average shares were 4,349,491 versus 3,061,412 a year earlier, so diluted EPS rose 16.7% while net income rose 66.4%.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash and cash equivalents were $97.495 million at September 30, 2026, compared with $20.891 million at December 31, 2025, and there were no outstanding borrowings under the $10 million revolving facility or the $10 million delayed-draw term facility with Fifth Third Bank.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "With about $96M in cash against a company producing roughly $15M of quarterly revenue, the rights offering and warrant capital appear sized for acquisitions; deal timing and accretion are the main swing factors for per-share value.",
-      "evidence_type": "analyst_judgment",
+      "claim": "The CEO said the company is trying to announce, before the end of 2026, one RF-product acquisition that fits its existing products and markets, and that it has hired corporate development staff while also looking at larger RF companies and corporate spinouts.",
+      "evidence_type": "verified",
       "sentiment": "neutral",
-      "source_url": "https://ir.mtron.com/news/news-details/2026/M-tron-Industries-Inc--Announces-Subscription-Rights-Offering-To-Address-Rapid-Changes-in-US-Defense-Sector/default.aspx",
-      "source_title": "M-tron Industries, Inc. Announces Subscription Rights Offering To Address Rapid Changes in US Defense Sector",
-      "published_date": "2026-03-18"
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "source_title": "M-tron Industries (MPTI) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-13"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "M-tron recorded no legal accrual for contingencies at September 30, 2026 or December 31, 2025, and said it was not aware of any material pending legal proceedings other than ordinary routine litigation incidental to the business.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "political",
+      "topic": "policy",
+      "claim": "The 10-Q says that after the Supreme Court's February 2026 decision striking down certain tariffs, the administration announced new tariffs, that tariff duration and levels remain substantially uncertain, and that the company had not seen an impact from tariffs on demand for its products.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "source_title": "M-tron Industries, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Q3 2026 earnings release (before market open) and conference call",
-      "expected_date": "2026-11-12",
-      "date_confidence": "confirmed",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/m-tron-industries-inc-report-211000137.html"
+      "event": "Large aerospace and defense orders that management now expects early in 2027, with backlog expected to dip in the fourth quarter of 2026 and strengthen in the first quarter of 2027",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/"
     },
     {
-      "event": "First purchase orders expected under defense primes' seven-year missile framework agreements, for 2028 production",
+      "event": "Possible announcement of an RF-product acquisition that management was trying to announce before the end of 2026",
       "expected_date": null,
-      "date_confidence": "estimated",
-      "source_url": "https://www.benzinga.com/news/26/08/61179816/m-tron-industries-reports-q2-2026-results-full-earnings-call-transcript"
+      "date_confidence": "company_guided",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/"
     },
     {
-      "event": "Potential acquisition; management said it hoped to complete a deal in 2026",
+      "event": "Higher component order quantities for 2028 and beyond on missile programs M-tron says it supports, after multiyear prime awards",
       "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://www.benzinga.com/news/26/08/61179816/m-tron-industries-reports-q2-2026-results-full-earnings-call-transcript"
+      "date_confidence": "company_guided",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "Department of War / DoD procurement reform to rapidly increase production of critical systems and support more nimble suppliers, as cited by the company",
+      "policy": "Department of War seven-year framework agreements with Raytheon and Lockheed Martin, followed by multiyear missile production awards the company says exceed $127 billion for PAC-3, Tomahawk, SM-3 IB, Standard Missile-6 and AMRAAM",
       "stage": "implementation",
-      "industry": "Defense RF components",
-      "bottleneck": "RF timing and filter components (oscillators, spectrum control) for counter-drone radar, electronic warfare and missiles",
-      "revenue_mechanism": "Production orders from defense contractors and primes; long-term supply agreements",
+      "industry": "Aerospace and defense frequency-control components",
+      "bottleneck": "U.S.-manufactured oscillators, filters and other RF timing and spectrum-control parts for precision-guided munitions, radar and electronic warfare",
+      "revenue_mechanism": "M-tron says it is a supplier on those missile programs and expects its own purchase-order quantities to rise for 2028 production; the $127 billion figure is prime-contract value, not M-tron revenue.",
       "evidence_of_company_revenue": true,
-      "source_url": "https://ir.mtron.com/news/news-details/2026/M-tron-Industries-Inc--Announces-Subscription-Rights-Offering-To-Address-Rapid-Changes-in-US-Defense-Sector/default.aspx",
-      "published_date": "2026-03-18"
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "published_date": "2026-11-13"
     },
     {
       "country": "United States",
-      "policy": "Counter-UAS (counter-drone) radar deployment for military and border control applications",
+      "policy": "U.S. import tariffs and foreign retaliatory tariffs after the Supreme Court's February 2026 decision striking down certain tariffs",
       "stage": "implementation",
-      "industry": "Defense radar",
-      "bottleneck": "High-stability oscillators for phased-array radar",
-      "revenue_mechanism": "Component orders ($2.7M in April 2026 and a $6.8M follow-on in June 2026)",
-      "evidence_of_company_revenue": true,
-      "source_url": "https://ir.mtron.com/news/news-details/2026/M-tron-Industries-Inc--Awarded-6-8-Million-Production-Contract-for-Major-Counter-Drone-Radar-Programs/default.aspx",
-      "published_date": "2026-06-09"
+      "industry": "Electronic components",
+      "bottleneck": "Imported materials and exported products exposed to tariff changes",
+      "revenue_mechanism": "The company says tariffs had not affected demand for its products as of the third-quarter filing.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "published_date": "2026-11-12"
     }
   ],
   "key_risks": [
     {
-      "risk": "Capacity constraints: backlog exceeds current production rates, and a full second shift requires hiring; risk of delayed backlog conversion",
+      "risk": "Large aerospace and defense orders slipped from the second half of 2026 into early 2027, and management expects fourth-quarter backlog to decline before a first-quarter 2027 rebuild.",
       "severity": "medium",
-      "source_url": "https://www.benzinga.com/news/26/08/61179816/m-tron-industries-reports-q2-2026-results-full-earnings-call-transcript",
-      "published_date": "2026-08-13"
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "published_date": "2026-11-13"
     },
     {
-      "risk": "Per-share dilution from roughly $70M of equity raised through the warrant exercise and rights offering, pending deployment of the capital",
+      "risk": "Backlog already exceeds current production, so conversion into revenue depends on hiring and capacity additions, and a new facility may be needed around 2029 or 2030 if missile orders arrive at the rates discussed.",
       "severity": "medium",
-      "source_url": "https://www.investing.com/news/transcripts/mtron-industries-at-17th-annual-midwest-ideas-conference-defense-growth-93CH-4880028",
-      "published_date": null
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/13/m-tron-industries-mpti-q3-2026-earnings-call-transcript/",
+      "published_date": "2026-11-13"
     },
     {
-      "risk": "Customer concentration in a small number of defense customers",
+      "risk": "Two customers represented 38.5% and 14.4% of third-quarter revenue, and two customers represented 60.3% of gross receivables.",
       "severity": "medium",
-      "source_url": "https://www.stocktitan.net/sec-filings/MPTI/10-q.html",
-      "published_date": "2026-08-12"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "published_date": "2026-11-12"
     },
     {
-      "risk": "Gross margin pressure from tariffs and ramp-up of new programs",
+      "risk": "Share count rose from 3.405 million at year-end 2025 to 4.345 million at September 30, 2026 after the rights offering and warrant over-subscription, while about $97.5 million of cash had not yet been deployed into the acquisition management hopes to announce.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Third-quarter net-income growth was helped by higher interest income on the cash raised and by an 8.1% effective tax rate, while operating income declined.",
       "severity": "low",
-      "source_url": "https://www.benzinga.com/news/26/08/61179816/m-tron-industries-reports-q2-2026-results-full-earnings-call-transcript",
-      "published_date": "2026-08-13"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm",
+      "published_date": "2026-11-12"
     }
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Warrant exercise (warrants distributed as a dividend in April 2025) completed; 582,233 total shares issued for about $27.7M gross proceeds",
-      "date": null,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926016657/mpti20260512_ars.pdf"
+      "description": "Transferable subscription rights offering completed April 27, 2026: 713,362 shares issued at $59.00 per share for $42.1 million of gross proceeds and $41.751 million of net cash proceeds.",
+      "date": "2026-04-27",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm"
     },
     {
-      "description": "Transferable subscription rights offering completed; 713,362 shares issued for about $42.1M gross proceeds, bringing shares outstanding to about 4.3M",
-      "date": "2026-04-27",
-      "source_url": "https://ir.mtronpti.com/news/news-details/2026/M-tron-Industries-Inc--Announces-Completion-of-Rights-Offering/default.aspx"
+      "description": "On January 7, 2026 the company issued 112,028 over-subscription shares under the 2025 warrant dividend. The 10-Q reports $27.7 million of gross warrant proceeds in total and $27.656 million of net warrant cash collected in the first nine months of 2026, including collection of a $22.335 million warrant-proceeds receivable outstanding at December 31, 2025.",
+      "date": "2026-01-07",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1902314/000143774926036399/mpti20260930_10q.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "Q3 2026 results had not been released as of 2026-11-06. The company press release confirms a November 12, 2026 pre-market release; MarketBeat's estimated November 11 date conflicts with it and was superseded. The warrant exercise was completed in January 2026, but its exact date was not shown in the source. No convertible notes or debt were found (no borrowings on $20M facilities). The annual report text contains no going-concern language. The Q2 call also mentioned a strategic investment in Skyline Instruments (GPS-denied timing)."
+  "notes": "No going-concern language was found in the third-quarter 2026 Form 10-Q. Nine-month operating income still rose, so the third-quarter operating-income decline is not a year-to-date decline. The more-than-$127 billion missile figure is the CEO's description of Raytheon and Lockheed awards, not M-tron revenue or backlog. The Motley Fool transcript warns that call transcripts can contain errors; figures that also appear in the 10-Q were taken from the filing. No post-November 12, 2026 acquisition announcement was found. The October 30, 2026 cover-page share count of 4,345,407 differs by 50 shares from the September 30, 2026 rollforward of 4,345,357. The company pays no cash dividend. One of three manufacturing sites is in India, per the earnings call."
 }

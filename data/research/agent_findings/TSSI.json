@@ -1,182 +1,236 @@
 {
   "ticker": "TSSI",
   "company": "TSS, Inc.",
-  "researched_at": "2026-11-06T21:50:00Z",
-  "agent_id": "research-agent-A",
+  "researched_at": "2026-12-03T11:48:42Z",
+  "agent_id": "research-agent-d",
   "findings": [
     {
       "dimension": "technological",
       "topic": "earnings",
-      "claim": "Q3 2026 revenue was $50.1M, up 20%; systems integration revenue hit a record $16.1M, up 75%, and was 32% of revenue. Net income was $1.1M ($0.04 diluted) vs a $1.5M loss, and adjusted EBITDA was $4.7M, up 225%.",
+      "claim": "Q3 2026 revenue was $50.060 million, up 20% from $41.883 million. Systems integration revenue was a record $16.112 million, up 75% from $9.191 million and equal to 32% of revenue. Net income was $1.149 million, or $0.04 diluted, versus a $1.497 million loss. Adjusted EBITDA was $4.745 million versus $1.458 million.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367",
-      "source_title": "TSS Reports Third Quarter 2026 Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009565/tssi_ex991.htm",
+      "source_title": "TSS, Inc. Exhibit 99.1, Third Quarter 2026 Financial Results",
       "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "TSS raised its 2026 adjusted EBITDA outlook to $21M–$23M (previously the upper end of $20M–$22M) and anticipates further systems integration growth in Q4.",
+      "claim": "TSS raised its 2026 adjusted EBITDA outlook to $21 million–$23 million and said it anticipates further systems integration growth in the fourth quarter. The company said it cannot reconcile that outlook to GAAP net income without unreasonable effort.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367",
-      "source_title": "TSS Reports Third Quarter 2026 Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009565/tssi_ex991.htm",
+      "source_title": "TSS, Inc. Exhibit 99.1, Third Quarter 2026 Financial Results",
       "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Year-to-date 2026 revenue was $140.5M, down 24%, because procurement revenue fell 41% to $90.6M from a record 2025 comparison.",
+      "claim": "Revenue for the nine months ended September 30, 2026 was $140.547 million, down 24% from $184.812 million, because procurement revenue fell 41% to $90.625 million from $154.280 million. Nine-month systems integration revenue rose 68% to $44.068 million and facilities management revenue rose to $5.132 million from $4.371 million, while third-quarter facilities management revenue fell to $1.119 million from $1.591 million. Nine-month net income was $4.857 million versus $2.965 million.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367",
-      "source_title": "TSS Reports Third Quarter 2026 Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "A single U.S.-based IT OEM accounted for 99% of revenues in the three and six months ended June 30, 2026 and 100% of accounts receivable at June 30, 2026.",
+      "claim": "One U.S.-based IT OEM accounted for 99% of revenue in both the three and nine months ended September 30, 2026 (also 99% in the prior-year periods) and for 97% of trade receivables at September 30, 2026 and 98% at December 31, 2025. The 10-Q states that loss or a significant reduction in orders from this customer would significantly reduce revenue.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426007589/tssi_10q.htm",
-      "source_title": "TSS, Inc. Form 10-Q for the period ended June 30, 2026",
-      "published_date": "2026-08-13"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "technological",
+      "topic": "contract",
+      "claim": "A long-term AI-rack integration agreement signed in October 2024, and amended in 2025 and July 2026, requires monthly amounts for fixed and facility costs and trained staffing to support a specified weekly quantity of AI-enabled racks. A December 2025 amendment increased certain fixed monthly fees. The customer can terminate if TSS materially breaches the agreement, which would leave TSS with the facility and debt-service costs.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "technological",
       "topic": "capacity",
-      "claim": "TSS invested about $17M in power and cooling infrastructure at Georgetown, TX to support NVIDIA's Vera Rubin platform; the build-out was completed shortly after Q3 quarter-end.",
+      "claim": "Through September 30, 2026 TSS had invested approximately $57.1 million in improvements to the Georgetown leased facility. Approximately $13.3 million was placed in service in the third quarter as part of an expected total spend of approximately $17.5 million for additional power and cooling for the next generation of AI racks. Elsewhere in the same 10-Q, management said approximately $15.5 million of an approximately $17 million customer-requested enhancement had already been invested in the year-to-date period.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/20/tss-tssi-q2-2026-earnings-call-transcript/",
-      "source_title": "TSS (TSSI) Q2 2026 Earnings Call Transcript | The Motley Fool",
-      "published_date": "2026-08-20"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "Management said TSS processed 248% more racks in Q3 2026 than in the prior-year quarter and 57% more than in Q2 2026, across both direct-liquid-cooled AI racks and mainstream air-cooled racks, and that it expects further sequential growth in Q4 and into 2027. The CEO said preparation for NVIDIA's Vera Rubin architecture accounted for just over $13 million of an expected $17 million of power-and-cooling spend through quarter-end, with the remainder to be finished shortly after quarter-end.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/tss-tssi-q3-2026-earnings-call-transcript/",
+      "source_title": "TSS (TSSI) Q3 2026 Earnings Call Transcript",
+      "published_date": "2026-11-09"
     },
     {
       "dimension": "economic",
       "topic": "capacity",
-      "claim": "On October 6, 2026, TSS signed a seven-year lease for approximately 380,000 sq ft of warehouse space in Georgetown, Texas, less than a mile from its integration facility.",
+      "claim": "On October 1, 2026 TSS signed a lease for 379,886 square feet in two Georgetown, Texas buildings. The initial term is expected to start on or about December 1, 2026 and expire April 30, 2034, with one five-year renewal option. TSS took possession of 126,722 square feet in October 2026 so it could begin warehousing services for its largest customer.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://ir.tssiusa.com/tss-inc-leases-380000-square-feet-of-warehouse-space-to-support-growing-ai-and-high-performance-computing-demand/",
-      "source_title": "TSS, Inc. Leases 380,000 Square Feet of Warehouse Space to Support Growing AI and High-Performance Computing Demand",
-      "published_date": "2026-10-06"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "Cash fell to $54.0M at September 30, 2026 from $85.5M at December 31, 2025, and deferred revenue (current) dropped to $2.1M from $13.9M; total long-term debt was about $15.1M.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367",
-      "source_title": "TSS Reports Third Quarter 2026 Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "TSS relies heavily on non-recourse factoring of receivables from its main customer ($100.7M factored in the first half of 2026), and first-half 2026 operating cash flow was a $7.3M outflow vs a $37.0M inflow a year earlier.",
+      "claim": "Cash and cash equivalents fell to $53.965 million at September 30, 2026 from $85.510 million at December 31, 2025. Restricted cash was $1.811 million. Current deferred revenue fell to $2.138 million from $13.928 million. Long-term debt was $4.239 million current and $10.859 million non-current. Nine-month operating cash flow was a $10.283 million outflow versus an $18.544 million inflow a year earlier, and investing used $14.254 million.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.stocktitan.net/sec-filings/TSSI/10-q-tss-inc-quarterly-earnings-report-4cc2088caf74.html",
-      "source_title": "TSS, Inc. posts profit on lower 2026 revenue | TSSI Quarterly Report (10-Q)",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
     },
     {
-      "dimension": "social",
-      "topic": "governance",
-      "claim": "Insiders were net sellers in 2026: the CEO sold 50,000 shares three times (April 14, April 22 and May 6) under a 10b5-1 plan, a director sold 300,000 shares at $15.87 on May 29, and the COO, CFO and an SVP also sold. The only recent open-market purchase found was a 5,000-share director buy in November 2025.",
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "TSS sells receivables of its main OEM customer under a non-recourse factoring agreement. Gross amounts factored were $63.504 million in Q3 2026 and $164.182 million for the nine months, with financing fees paid of $0.670 million and $1.797 million. Factored amounts exceed reported revenue because procurement pass-through receivables are factored while only the agent fee is recorded as revenue on some of those deals.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.secform4.com/insider-trading/1320760.htm",
-      "source_title": "TSS Inc. (TSSI) - Insider Trading Form 4 Filings",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "TSS has a $150M universal shelf registration (Form S-3 filed January 2025) covering common stock, preferred stock, debt, warrants and units; no 2026 takedown was found.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495425000153/tssi_s3.htm",
-      "source_title": "TSS, Inc. Form S-3 filed January 7, 2025",
-      "published_date": "2025-01-07"
-    },
-    {
-      "dimension": "economic",
-      "topic": "customer",
-      "claim": "The 10-K states TSS has a long-term AI rack integration agreement with its OEM customer that includes minimum monthly payments.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426002342/tssi_10k.htm",
-      "source_title": "TSS, Inc. Form 10-K for fiscal year 2025",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "Facilities management revenue fell 30% to $1.1M in Q3 2026 due to decommissioned modular data centers and less discrete project work.",
+      "claim": "The 10-Q says TSS could raise an additional $94.3 million under its currently effective shelf registration and that it has no immediate plans to do so. Nine-month financing activities used $5.2 million, including $3.0 million of debt repayment and $2.3 million to repurchase shares on employee net settlement. There was no cash equity issuance in the nine-month period. Shares outstanding were 28,220,220 on October 30, 2026, versus 27.593 million at December 31, 2025.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://finance.biggo.com/quote/TSSI/earnings-call/US_TSSI_2026-08-13",
-      "source_title": "TSSI Q3 FY2026 earnings call",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "As of September 30, 2026 the CEO and CFO concluded disclosure controls were ineffective because a material weakness in internal control over financial reporting, first identified in the fiscal 2024 audit and related to management-review controls, manual close processes, segregation of duties, and IT user access, had not yet been remediated. Management said the financial statements still present fairly in accordance with GAAP, and that remediation steps had not been fully tested.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The CFO said facilities management revenue was approximately $1.1 million in Q3 2026, down a bit less than $0.5 million from the year-ago quarter. Maintenance revenue was $753,000 versus $1 million, with several older modular data centers decommissioned over the past year, and discrete project revenue was $366,000 versus $577,000.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/tss-tssi-q3-2026-earnings-call-transcript/",
+      "source_title": "TSS (TSSI) Q3 2026 Earnings Call Transcript",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "Open purchase-order commitments were approximately $30.1 million at September 30, 2026, of which $26.0 million related to procurement, with most expected to be fulfilled in the next six months. Q3 procurement revenue was $32.396 million, up from $31.101 million, after the nine-month procurement line had fallen 41% against a record prior-year comparison.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "The 10-Q states TSS is not a party to any material litigation and is not aware of any contemplated governmental proceeding against it. The only share repurchases in the quarter were 6,088 shares at $11.78 acquired from employees for tax withholding or option exercise, not open-market purchases, and there is no public buyback program.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "technological",
       "topic": "customer",
-      "claim": "Because nearly all revenue comes from one OEM tied to NVIDIA-based AI rack cycles, TSSI's results are effectively a leveraged bet on that customer's AI server volumes and its choice to keep integration outsourced to TSS.",
+      "claim": "Because 99% of revenue and 97% of receivables come from one OEM, and systems integration is being expanded specifically for that customer's next-generation AI racks, quarterly results are tied to that customer's rack volumes and to its decision to keep integration and warehousing with TSS.",
       "evidence_type": "analyst_judgment",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426002342/tssi_10k.htm",
-      "source_title": "TSS, Inc. Form 10-K for fiscal year 2025",
-      "published_date": null
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "source_title": "TSS, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Q4 / full-year 2026 earnings release (date not announced)",
-      "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367"
+      "event": "Georgetown Berry Creek warehouse lease commencement, expected on or about December 1, 2026, for warehousing services to the largest customer",
+      "expected_date": "2026-12-01",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm"
     },
     {
-      "event": "Revenue ramp from the completed Vera Rubin readiness build-out (systems integration for next-generation NVIDIA racks)",
+      "event": "Expected fourth-quarter amendment of the multi-year AI rack integration agreement after the power-and-cooling investment, which management said should increase integration fees",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/09/tss-tssi-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "event": "Q4 and full-year 2026 earnings release. No company date was found. Management guided to further systems integration growth in Q4 and raised 2026 adjusted EBITDA to $21 million–$23 million.",
       "expected_date": null,
       "date_confidence": "unknown",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009565/tssi_ex991.htm"
     }
   ],
-  "policy_links": [],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "Federal government information-technology buying that TSS says drives a substantial part of its procurement revenue",
+      "stage": "implementation",
+      "industry": "IT procurement and data-center integration",
+      "bottleneck": "Timing of federal and enterprise equipment orders placed through TSS's OEM customer",
+      "revenue_mechanism": "The 10-Q says much of procurement revenue is ultimately related to federal government buying, which makes that lower-margin line variable from quarter to quarter. Q3 procurement revenue was $32.4 million.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "published_date": "2026-11-05"
+    }
+  ],
   "key_risks": [
     {
-      "risk": "Extreme customer concentration: one IT OEM is about 99% of revenue and 100% of receivables; loss or reduction of this customer would be severe",
-      "severity": "critical",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426007589/tssi_10q.htm",
-      "published_date": "2026-08-13"
-    },
-    {
-      "risk": "Possible cancellation of customer contracts on short notice, and rapid technological change in AI infrastructure",
+      "risk": "One U.S. IT OEM is 99% of revenue and 97% of receivables. The filing says loss or a significant reduction in that customer's orders would significantly reduce revenue. The integration agreement can be terminated if TSS materially breaches it, leaving the facility and debt service in place.",
       "severity": "high",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
       "published_date": "2026-11-05"
     },
     {
-      "risk": "Cash burn from capex and lease obligations (new 380,000 sq ft, seven-year lease); cash fell from $85.5M to $54.0M in nine months; the company says it may need to issue debt or equity",
+      "risk": "The November 5, 2026 earnings release lists possible cancellation of customer contracts on short notice, and says the company may not have sufficient resources and may need to issue debt or equity. A $94.3 million shelf remains effective.",
       "severity": "medium",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009565/tssi_ex991.htm",
       "published_date": "2026-11-05"
     },
     {
-      "risk": "Volatile, low-margin procurement revenue causes large swings in reported revenue",
+      "risk": "Cash declined by $31.5 million in nine months, operating cash flow was a $10.3 million outflow, and deferred revenue fell from $13.9 million to $2.1 million while TSS added a seven-year warehouse lease and about $17 million of next-generation facility spend",
       "severity": "medium",
-      "source_url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/tss-reports-third-quarter-2026-financial-results-1246367",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "A material weakness over financial reporting identified in the fiscal 2024 audit was still unremediated at September 30, 2026, and disclosure controls were ineffective",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009564/tssi_10q.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "Procurement revenue is low-margin and swung from a record prior-year comparison, down 41% year to date, so reported revenue will keep moving with order timing even when integration grows",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1320760/000165495426009565/tssi_ex991.htm",
       "published_date": "2026-11-05"
     }
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "Q3 2026 results were released November 5, 2026. One third-party page (biggo) mislabels the August 13 Q2 call as 'Q3', so the Q3 figures here come from the November 5 company release. No equity offerings were found in the last 12 months, though a $150M shelf has been in place since 2025; dilution comes only from routine stock-based compensation (option awards in January 2026). No convertible notes were found. No going-concern language appeared in the Q2 2026 10-Q text. No direct government-policy link was found, and data-center demand here is commercial rather than policy-driven, so policy_links is empty."
+  "notes": "Q3 2026 results and the Form 10-Q were filed November 5, 2026. No completed equity offering, ATM takedown, convertible, or warrant issuance was found inside the twelve months ended December 3, 2026. The 10-Q describes an August 2025 sale of shares that netted $55.3 million; that closing is outside this twelve-month window. The remaining shelf capacity disclosed in the November 5, 2026 10-Q is $94.3 million. Share count rose from 27.593 million at December 31, 2025 to 28,220,220 at October 30, 2026; the period's share repurchases were employee net-settlement withholdings, not an open-market buyback. No going-concern language was found. Customer concentration is severe, but the multi-year integration agreement was still in force and systems integration revenue was growing, so the risk is rated high rather than a present solvency or listing threat. Dollar figures for the Vera Rubin readiness project conflict across company statements: the 10-Q says approximately $13.3 million placed in service in the quarter within an expected approximately $17.5 million project, and separately that about $15.5 million of an approximately $17 million enhancement had been invested year to date; the earnings call said just over $13 million of $17 million (CEO) and about $14 million of $17 million to $18 million (CFO). The November 5 release says the build-out was completed shortly after quarter-end. The 10-Q says much of procurement is related to federal buying but does not name a statute or a dollar amount of federal revenue. The OEM customer is not named in the 10-Q. No material litigation was disclosed."
 }

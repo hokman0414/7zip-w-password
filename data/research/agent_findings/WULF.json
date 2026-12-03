@@ -1,0 +1,307 @@
+{
+  "ticker": "WULF",
+  "company": "TeraWulf Inc.",
+  "researched_at": "2026-12-03T11:49:37Z",
+  "agent_id": "research-agent-c",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Third-quarter 2026 revenue was $76.230 million, of which HPC lease revenue was $62.986 million and digital-asset revenue was $13.244 million, compared with $50.578 million, $7.203 million and $43.375 million in the year-earlier quarter.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Third-quarter operating loss was $88.225 million, operating expenses were $37.742 million versus $2.921 million a year earlier, interest expense was $53.554 million, and the earnings release reported non-GAAP adjusted EBITDA of approximately negative $12.8 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results",
+      "source_title": "TeraWulf Reports Third Quarter 2026 Results",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Net income attributable to TeraWulf was $709.912 million, or $1.42 basic earnings per share, because of a $728.442 million gain on the change in fair value of warrant and derivative liabilities; diluted earnings per share were a loss of $0.03 after reversing that gain and including 73,537,967 dilutive Google-warrant shares.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the nine months ended September 30, 2026, the net loss attributable to TeraWulf was $657.639 million, or $1.40 per share, stock-based compensation was $215.376 million, and impairment of property, plant and equipment was $35.421 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "technological",
+      "topic": "contract",
+      "claim": "In July 2026 TeraWulf agreed to provide Anthropic approximately 401 MW of critical IT load at the Justified campus in Hawesville, Kentucky, under leases that run 20 years after the final phase of each agreement commences, with two five-year extension options; the leases had not commenced as of September 30, 2026, initial delivery is expected in the second half of 2027, and full delivery of the 401 MW is expected in the first half of 2028.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "backlog",
+      "claim": "The November 6, 2026 earnings release said the Anthropic lease represents approximately $19 billion of contracted revenue over the initial term, that a Google credit backstop for project financing and a definitive Fluor Enterprises EPC agreement covering three data-center buildings were announced on November 4, 2026, and that phased ready-for-service completions are expected from late 2027 through the second quarter of 2028.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results",
+      "source_title": "TeraWulf Reports Third Quarter 2026 Results",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "contract",
+      "claim": "Google's credit support for the Anthropic leases becomes effective when the last data hall under the corresponding lease commences, and if Google pays a termination fee it may acquire an equity interest in the landlord subsidiary.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Google holds warrants to purchase 73,580,000 shares at $0.01 per share, expiring August 13, 2030 for 41,011,803 warrants and August 17, 2030 for 32,568,197 warrants, with automatic net exercise if in the money and unexercised; the warrant liability was $1,088.248 million at September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "The earnings-per-share note reports 77,704,450 common-stock warrants outstanding at a weighted-average strike of $0.10 and 32,908,226 RSUs outstanding at September 30, 2026, and common shares outstanding were 501,371,610 versus 420,065,944 at December 31, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "For the three and nine months ended September 30, 2026, all HPC lease revenue was generated from two customers, and a year earlier 100% of HPC lease revenue came from one customer.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026, debt principal included $3.200 billion of 7.75% senior secured notes due October 15, 2030, $500 million of 2.75% convertible notes due 2030 that were convertible at the holder's option at about $8.48 per share, $1.000 billion of 1.00% convertible notes due 2031 that were not then convertible, and $1.025 billion of 0% convertible notes due 2032 with a conversion price of about $19.94; total principal maturities of long-term debt and convertible notes were $5.725 billion.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash, cash equivalents and restricted cash totaled $2.355 billion at September 30, 2026, no revolver borrowings were outstanding, letters of credit were $74.2 million, and in October 2026 revolving commitments were increased from $250 million to $400 million with an uncommitted accordion of up to $150 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "On July 5, 2026 TeraWulf sold its 50.1% Abernathy joint-venture interest for about $530 million, received $250 million in July, is due $150 million on or before December 31, 2026 and about $130 million on or before the earlier of campus commencement and April 30, 2027, and recorded a $95.0 million gain.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "At September 30, 2026 Lake Mariner had 102 MW of revenue-generating critical IT capacity and 145 MW of bitcoin-mining capacity, with an additional 336 MW under construction; the company said CB-4 remains on track for phased delivery and rent commencement in the fourth quarter of 2026, CB-5 is targeted for early 2027, and WULF Compute remains within cost guidance of $8 million to $10 million per critical IT megawatt.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results",
+      "source_title": "TeraWulf Reports Third Quarter 2026 Results",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "Third-quarter impairment was $9.7 million from writing down miners, and the $35.4 million nine-month impairment included $18.6 million for miner write-downs and the shutdown of a miner building to support HPC plus $16.8 million of Justified asset-retirement costs that were not expected to provide future economic benefit.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "political",
+      "topic": "capacity",
+      "claim": "In August 2026 the Kentucky Public Service Commission approved up to 482 MW of retail electric service for the Justified campus, while amended Kentucky Power agreements raising Muskie contracted capacity from 500 MW to 1,000 MW remain subject to Kentucky Public Service Commission approval, with the first 500 MW expected to begin ramping in the fourth quarter of 2028 and the additional 500 MW targeted for 2029. The Muskie discussion does not disclose a signed HPC tenant.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "source_title": "TeraWulf Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "On the earnings call, management said it expects to file for Kentucky PSC approval of a 760 MW combined-cycle plant tied to Muskie's second 500 MW, expects that approval by mid-2027, and described a $100 million residential credit paid over 10 years of the contract.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://stockanalysis.com/stocks/wulf/transcripts/724952-q3-2026/",
+      "source_title": "TeraWulf (WULF) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "Management said Justified project costs are expected to stay in an approximately $10 million to $12 million per critical IT megawatt range, Fluor guaranteed-maximum pricing is being established as engineering and procurement progress, engineering was about 90% complete and expected to reach 100% by December 1, 2026, and long-lead equipment was over 80% procured and expected to reach 100% by year-end.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://stockanalysis.com/stocks/wulf/transcripts/724952-q3-2026/",
+      "source_title": "TeraWulf (WULF) Q3 2026 earnings call transcript",
+      "published_date": "2026-11-06"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Lake Mariner CB-4 phased delivery and rent commencement during the fourth quarter of 2026",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results"
+    },
+    {
+      "event": "Lake Mariner CB-5 phased delivery targeted for early 2027",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results"
+    },
+    {
+      "event": "Abernathy sale installment of $150 million due on or before December 31, 2026",
+      "expected_date": "2026-12-31",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+    },
+    {
+      "event": "Abernathy sale installment of about $130 million due on or before the earlier of campus commencement and April 30, 2027",
+      "expected_date": "2027-04-30",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+    },
+    {
+      "event": "Anthropic Justified capacity, with initial delivery expected in the second half of 2027 and full 401 MW delivery expected in the first half of 2028",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+    },
+    {
+      "event": "Kentucky Public Service Commission decision on the Muskie expansion to 1,000 MW, which management said it expects by mid-2027",
+      "expected_date": null,
+      "date_confidence": "estimated",
+      "source_url": "https://stockanalysis.com/stocks/wulf/transcripts/724952-q3-2026/"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "Kentucky Public Service Commission approval in August 2026 of a retail electric service agreement for up to 482 MW at the Justified campus through Kenergy Corp. and Big Rivers Electric Corporation",
+      "stage": "enacted",
+      "industry": "Data-center power",
+      "bottleneck": "Approved utility power for a large AI campus",
+      "revenue_mechanism": "The approved service supplies the Hawesville campus that is under a 401 MW lease to Anthropic. The leases had not commenced and had not produced recognized revenue as of September 30, 2026.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "country": "United States",
+      "policy": "Pending Kentucky Public Service Commission approval of amended Kentucky Power electric-service agreements increasing Muskie contracted capacity from 500 MW to 1,000 MW",
+      "stage": "proposed",
+      "industry": "Data-center power",
+      "bottleneck": "Regulatory approval and new generation for the second 500 MW",
+      "revenue_mechanism": "Approval would make the additional 500 MW of contracted power effective. The 10-Q does not disclose a signed Muskie HPC tenant.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "published_date": "2026-11-06"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Google warrants on 73.58 million shares at $0.01 remain outstanding, the related liability was $1.088 billion, and the third-quarter profit was the non-cash mark on that liability rather than operations.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "The Anthropic leases had not commenced, Google's credit backstop starts only when the last data hall of each lease commences, and construction, cost and schedule risk sits with TeraWulf until delivery in 2027 and 2028.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "Debt principal maturities were $5.725 billion and third-quarter interest expense was $53.554 million while the quarter produced an $88.225 million operating loss.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "All current HPC lease revenue comes from two customers, so a Fluidstack or Core42 payment problem would hit the business that now supplies most of reported revenue.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "Management said Muskie's second 500 MW depends on Kentucky PSC approval of a 760 MW gas plant, which it expects only by mid-2027, and that the agreement includes a $100 million residential credit paid over 10 years.",
+      "severity": "medium",
+      "source_url": "https://stockanalysis.com/stocks/wulf/transcripts/724952-q3-2026/",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "Bitcoin-mining revenue fell from $43.375 million to $13.244 million and the company impaired miners and shut a miner building as it converted capacity to HPC.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm",
+      "published_date": "2026-11-06"
+    }
+  ],
+  "dilution_events_last_12m": [
+    {
+      "description": "April 2026 common-stock offering of 54,510,000 shares at $19.00 per share, about $1,035.7 million gross and about $1,003.8 million net.",
+      "date": null,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+    },
+    {
+      "description": "At-the-market sales of 10,875,298 shares for $196.0 million of net proceeds during the nine months ended September 30, 2026; no capacity remained under the ATM program at quarter-end.",
+      "date": null,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+    },
+    {
+      "description": "During the nine months ended September 30, 2026, October 2022 warrants were exercised for 3,346,214 shares and $3.7 million of proceeds, and LGSA dollar warrants were exercised for 3,371,570 shares and $3.4 million of proceeds.",
+      "date": null,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/wulf-20260930.htm"
+    }
+  ],
+  "going_concern_warning": false,
+  "notes": "No going-concern or substantial-doubt language was found in the third-quarter 2026 Form 10-Q. A valuation allowance remains against deferred tax assets because of historical U.S. losses. The 73.58 million Google warrants were issued with the 2025 Fluidstack leases, so they are outside the trailing-12-month issuance list, but they were outstanding and in-the-money at September 30, 2026. The $19 billion contracted-revenue figure and the $8 million to $10 million Lake Mariner cost guide are from the November 6, 2026 earnings release; the 10-Q lease note reviewed here states the 401 MW and the delivery window but not the $19 billion. The 10-Q also says full Justified delivery is expected in the first half of 2028, while the earnings release says phased completions continue through the second quarter of 2028. The $100 million residential credit, mid-2027 PSC timing, and $10 million to $12 million Justified cost range are from the earnings-call transcript, not the 10-Q. The $500 million 2030 convertible notes were issued in October 2024 and the $1.025 billion 2032 notes in October 2025, both before this 12-month window, and both remain outstanding. The April 2026 offering date is stated only as April 2026. Ordinary-course litigation was disclosed and the company said it does not believe any current case will be material."
+}

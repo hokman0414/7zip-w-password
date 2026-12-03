@@ -1,232 +1,272 @@
 {
   "ticker": "TWIN",
   "company": "Twin Disc, Incorporated",
-  "researched_at": "2026-11-06T21:50:00Z",
-  "agent_id": "research-agent-A",
+  "researched_at": "2026-12-03T11:48:42Z",
+  "agent_id": "research-agent-d",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Fiscal Q1 2027 (ended September 25, 2026) sales rose 10.9% to $88.7M (organic +11.8%); net income attributable was $3.4M or $0.24 per diluted share vs a loss of $(0.04); EBITDA was $7.7M, up 62.6%.",
+      "claim": "Fiscal Q1 2027 (ended September 25, 2026) net sales were $88.745 million, up 10.9% from $79.996 million. Gross margin was 28.7% on gross profit of $25.426 million. Net income attributable to Twin Disc was $3.445 million, or $0.24 per diluted share, versus a loss of $0.518 million, or $(0.04), a year earlier.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-first-quarter-results-2",
-      "source_title": "Twin Disc Announces First Quarter Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
       "published_date": "2026-11-04"
     },
     {
       "dimension": "economic",
       "topic": "backlog",
-      "claim": "Six-month backlog reached a record $190.6M, up 7% from $178.3M at fiscal year end and from $163.3M a year earlier.",
+      "claim": "Six-month backlog was approximately $190.6 million at September 25, 2026, compared with $178.3 million at June 30, 2026 and $163.3 million at September 26, 2025. Inventory was 94% of six-month backlog, down from 99% at fiscal year-end.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://ir.twindisc.com/static-files/801560a1-0b5d-4bfb-92be-68b5be303adb",
-      "source_title": "Twin Disc Q1 FY2027 Earnings Presentation",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
       "published_date": "2026-11-04"
     },
     {
       "dimension": "military",
       "topic": "backlog",
-      "claim": "Defense backlog was $45.7M, or about 24% of total backlog vs 17% at fiscal year end, and total defense backlog rose about 104% year over year.",
+      "claim": "Management said defense was approximately 24% of total backlog at September 25, 2026 versus approximately 17% at fiscal year-end, and that total defense backlog increased approximately 104% year over year. Katsa booked significant defense orders, and orders tied to the U.S. Navy's initial unmanned vessel program began reaching the order book.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript | The Motley Fool",
+      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript",
       "published_date": "2026-11-04"
     },
     {
       "dimension": "military",
       "topic": "contract",
-      "claim": "Orders tied to the U.S. Navy's initial 30-boat unmanned vessel program began reaching the order book in fiscal Q1 2027, with more expected in fiscal Q2. The Finnish subsidiary Katsa booked significant defense orders from NATO and Middle Eastern customers for military vehicle driveline components.",
+      "claim": "USAspending shows delivery order SPRDL126F0083 to Twin Disc, Incorporated, action date March 18, 2026, obligating $6,638,976 for 27 units (description 'DO TO ADD 27 EA') of PSC 2520 vehicular power transmission components. The order was not competed, is funded by the Army through DLA Land Warren, runs through June 23, 2028, and shows $0 outlayed.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_SPRDL126F0083_9700_SPRDL121D0036_9700",
+      "source_title": "USAspending delivery order SPRDL126F0083 to Twin Disc, Incorporated",
+      "published_date": "2026-03-18"
+    },
+    {
+      "dimension": "military",
+      "topic": "customer",
+      "claim": "The CEO said Katsa should see another order bump in fiscal Q2 from three programs at once: NATO trucks (the largest), a Middle East customer, and a new program in Asia. He said Navy orders for the first 30 unmanned boats should also add a bump in the December quarter and then pause for a few quarters.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript | The Motley Fool",
+      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript",
       "published_date": "2026-11-04"
     },
     {
       "dimension": "economic",
       "topic": "capacity",
-      "claim": "Katsa is building a 54,000 sq ft assembly plant in Finland, expected to be fully operational in May 2027 and to double gearbox assembly capacity by 2028; fiscal 2027 capex is guided to about $25M.",
+      "claim": "Katsa is building a 54,000 square foot assembly plant in Finland that management expects to be fully operational in May 2027 and, by 2028, to double gearbox assembly capacity for defense, industrial power generation, and heavy equipment.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript | The Motley Fool",
-      "published_date": "2026-11-04"
-    },
-    {
-      "dimension": "technological",
-      "topic": "customer",
-      "claim": "Katsa supplies components to major engine manufacturers building backup power systems for data centers; Industrial sales rose 35.3% to $14.0M, partly due to reclassification of $4.7M of Katsa sales from Land-Based Transmissions.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript | The Motley Fool",
-      "published_date": "2026-11-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "Net debt fell to $13.1M from $29.5M a year earlier (net leverage 0.4x trailing EBITDA of $32.9M); free cash flow was $5.6M vs negative $11M a year earlier; the quarterly dividend was raised 25% to $0.05.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript | The Motley Fool",
+      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript",
       "published_date": "2026-11-04"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Gross margin was flat at 28.7% year over year because faster-growing Katsa and Veth carry below-average margins; reported Land-Based Transmissions sales fell 14.7% (mostly due to reclassification).",
+      "claim": "Gross margin stayed at 28.7% because volume gains of about $3.5 million were offset by a less favorable mix of about $1.0 million and tariff dilution. Reported Land-Based Transmissions sales fell 14.7%, which the company tied to reclassifying $4.7 million of Katsa sales into Industrial and to lower ARFF transmission shipments during a move of assembly to Lufkin.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-first-quarter-results-2",
-      "source_title": "Twin Disc Announces First Quarter Results",
-      "published_date": "2026-11-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "earnings",
-      "claim": "Fiscal 2026 (ended June 30, 2026) sales rose 11.9% to $381.3M and net income was $27.1M ($1.86/diluted share), which included a $14.0M tax benefit from reversing the domestic valuation allowance; EBITDA was $29.9M.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-full-year-and-fourth-quarter-2026-results",
-      "source_title": "Twin Disc Announces Full Year and Fourth Quarter 2026 Results",
-      "published_date": "2026-08-20"
-    },
-    {
-      "dimension": "economic",
-      "topic": "earnings",
-      "claim": "Fiscal 2026 net income was boosted by a one-time $14.0M valuation-allowance reversal, so the reported $1.86 EPS overstates recurring earnings power.",
-      "evidence_type": "analyst_judgment",
-      "sentiment": "neutral",
-      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-full-year-and-fourth-quarter-2026-results",
-      "source_title": "Twin Disc Announces Full Year and Fourth Quarter 2026 Results",
-      "published_date": "2026-08-20"
-    },
-    {
-      "dimension": "economic",
-      "topic": "earnings",
-      "claim": "Q1 FY2027 EPS of $0.24 beat estimates (about $0.01 to $0.11 depending on source), but revenue of $88.75M was below the $91.39M estimate.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.fxempire.com/stocks/twin/earnings",
-      "source_title": "Twin Disc, Incorporated (TWIN) Earnings Reports & Dates | FXEmpire",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "guidance",
-      "claim": "Management projected fiscal 2027 free cash flow conversion of 20%–40%, dependent on capex execution, and maintained 2030 targets of $500M revenue and 30% gross margin.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript | The Motley Fool",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
       "published_date": "2026-11-04"
     },
     {
       "dimension": "political",
       "topic": "policy",
-      "claim": "In fiscal Q1 2026, management flagged a temporary tariff impact of about 1–3% of COGS in fiscal Q2 2026, expected to normalize to about 1% in the second half of fiscal 2026.",
+      "claim": "North American revenue decreased $3.1 million, or 11.8%, which the 10-Q says was because the current tariff structure continues to hamper shipments. On February 20, 2026 the U.S. Supreme Court invalidated IEEPA tariffs, and the administration then imposed tariffs under Section 122 of the Trade Act of 1974; refund mechanics for the invalidated tariffs remained uncertain.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://fintool.com/app/research/companies/TWIN/documents/transcripts/q1-2026",
-      "source_title": "TWIN DISC (TWIN) Q1 2026 Earnings Call Transcript | Fintool",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash was $26.728 million and total borrowings were $39.795 million at September 25, 2026, including a new $10.0 million revolver draw (zero at June 30) and a $29.771 million term loan due June 2031. Net debt was $13.1 million versus $13.8 million at June 30. Free cash flow was $5.6 million and Q1 capital spending was $5.5 million, with fiscal 2027 capital investment expected at $20 million to $25 million. The company said it remained in compliance with its credit covenants. The revolver commitment is $60 million through June 30, 2031.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "The CFO said fiscal 2027 free-cash-flow conversion is expected in a 20% to 40% range, versus a long-term goal above 60%, because capital spending is the main variable. Management kept 2030 targets of $500 million in revenue, a 30% gross margin, and free-cash-flow conversion above 60%, and said fiscal 2027 gross margins should be broadly in line with fiscal 2026.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
+      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Fiscal 2026 sales rose 11.9% to $381.3 million and net income attributable to Twin Disc was $27.1 million, or $1.86 per diluted share. The August 20, 2026 release says that result included a $14.0 million income-tax benefit from reversing the domestic valuation allowance.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-full-year-and-fourth-quarter-2026-results",
+      "source_title": "Twin Disc Announces Full Year and Fourth Quarter 2026 Results",
+      "published_date": "2026-08-20"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The fiscal 2026 Form 10-K says the company released $23.9 million of valuation allowance, of which $16.4 million was recognized as an income-tax benefit in the income statement and $7.4 million was recorded to retained earnings with the LIFO-to-FIFO inventory change. The allowance fell to $0.1 million at June 30, 2026 from $16.5 million a year earlier. Reported fiscal 2026 EPS therefore includes a large non-recurring tax benefit.",
+      "evidence_type": "analyst_judgment",
+      "sentiment": "negative",
+      "source_url": "https://ir.twindisc.com/static-files/87b00c8c-12cf-409b-9ed6-3f68e03f3fef",
+      "source_title": "Twin Disc, Incorporated Form 10-K for the year ended June 30, 2026",
+      "published_date": "2026-09-04"
     },
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "The top ten customers accounted for about 36% of fiscal 2026 net sales, and no single customer exceeded 10%; the 10-K notes that six-month backlog orders are subject to cancellation and rescheduling.",
+      "claim": "The top ten customers accounted for approximately 36% of fiscal 2026 consolidated net sales, versus 35% in fiscal 2025, and no customer accounted for 10%. The 10-K says six-month backlog orders are subject to cancellation and rescheduling, although cancellations are generally rescheduling rather than a material change in total backlog.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://ir.twindisc.com/static-files/87b00c8c-12cf-409b-9ed6-3f68e03f3fef",
-      "source_title": "Twin Disc Form 10-K for fiscal year ended June 30, 2026",
+      "source_title": "Twin Disc, Incorporated Form 10-K for the year ended June 30, 2026",
       "published_date": "2026-09-04"
+    },
+    {
+      "dimension": "technological",
+      "topic": "customer",
+      "claim": "Industrial sales increased approximately 35% in fiscal Q1 2027. Management said Katsa supplies components to major engine manufacturers that install backup power systems for data centers, and that the company is advancing electrified and natural-gas solutions, including eFrac units that carry a higher margin than traditional fracking and than the company average.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
+      "source_title": "Twin Disc (TWIN) Q1 2027 Earnings Call Transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Of the $26.7 million cash balance at September 25, 2026, $5.3 million was in Europe and $12.0 million was in Asia-Pacific, leaving about $9.0 million domestically. That domestic balance is described as short-term funds tied to the timing of credit-facility payments, in the same quarter the company drew $10.0 million on the revolver.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "The Q1 10-Q says the company is involved in litigation whose ultimate outcome and liability, if any, are not presently determinable, and that management believes final disposition will not have a material impact on results, financial position, or cash flows. No case name, claim amount, or plaintiff was disclosed.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The board approved a quarterly cash dividend of $0.05 per share, up from $0.04, payable December 1, 2026 to holders of record on November 18, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-approves-quarterly-cash-dividend-10",
+      "source_title": "Twin Disc Approves a Quarterly Cash Dividend",
+      "published_date": "2026-11-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The manufacturing segment's Katsa operation in Finland grew 31.9% on European military demand, while the Italian marine operation's sales fell 6.7% in a difficult European pleasure and commercial marine market. Asia distribution sales rose 32.5%.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "source_title": "Twin Disc, Incorporated Form 10-Q for the quarter ended September 25, 2026",
+      "published_date": "2026-11-04"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Fiscal Q2 2027 earnings release (third-party calendars differ: Feb 2 vs Feb 10, 2027)",
-      "expected_date": "2027-02-02",
-      "date_confidence": "estimated",
-      "source_url": "https://www.fxempire.com/stocks/twin/earnings"
-    },
-    {
-      "event": "Additional U.S. Navy unmanned vessel program orders expected to arrive in fiscal Q2 2027 (quarter ending December 2026)",
+      "event": "Further U.S. Navy unmanned-vessel orders for the initial 30 boats, and additional Katsa defense orders from NATO, a Middle East program, and a new Asia program, expected in fiscal Q2 2027. Management then expects a pause of a few quarters on the Navy program.",
       "expected_date": null,
-      "date_confidence": "estimated",
+      "date_confidence": "company_guided",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/"
     },
     {
-      "event": "Katsa Finland 54,000 sq ft assembly plant expected to be fully operational",
+      "event": "Katsa Finland 54,000 square foot assembly plant expected to be fully operational in May 2027",
       "expected_date": null,
-      "date_confidence": "estimated",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/"
+    },
+    {
+      "event": "Fiscal Q2 2027 earnings call. The CEO said the company would speak with investors in February after that quarter; no day was announced.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "U.S. Navy unmanned / autonomous surface vessel programs (initial 30-boat program)",
+      "policy": "U.S. Navy unmanned and autonomous vessel programs",
       "stage": "implementation",
-      "industry": "Naval shipbuilding / marine propulsion",
-      "bottleneck": "Marine transmissions and propulsion for unmanned vessels",
-      "revenue_mechanism": "Transmission orders from shipbuilders building the Navy vessels",
+      "industry": "Marine propulsion",
+      "bottleneck": "Marine transmissions supplied to shipbuilders on the initial boat program",
+      "revenue_mechanism": "Transmission orders from shipbuilders; management said the first orders for the initial program entered the fiscal Q1 2027 order book, with more expected in fiscal Q2",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
+      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-first-quarter-results-2",
       "published_date": "2026-11-04"
     },
     {
-      "country": "NATO / Europe",
-      "policy": "Elevated European defense budgets and NATO military vehicle programs",
+      "country": "Finland",
+      "policy": "NATO and other military-vehicle driveline demand supplied by Katsa",
       "stage": "implementation",
       "industry": "Military land vehicles",
-      "bottleneck": "Gearbox and driveline component assembly capacity",
-      "revenue_mechanism": "Katsa driveline component sales to NATO vehicle customers; capacity expansion in Finland",
+      "bottleneck": "Gearbox and driveline assembly capacity in Finland",
+      "revenue_mechanism": "Katsa component sales; the Finland manufacturing operation's sales rose 31.9% on European military demand, and a new plant is intended to double gearbox capacity by 2028",
       "evidence_of_company_revenue": true,
-      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-first-quarter-results-2",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
       "published_date": "2026-11-04"
     },
     {
       "country": "United States",
-      "policy": "U.S. import tariffs",
-      "stage": "enforcement",
+      "policy": "Section 122 import surcharges imposed after the February 20, 2026 Supreme Court decision invalidating IEEPA tariffs",
+      "stage": "implementation",
       "industry": "Power transmission equipment",
-      "bottleneck": "Imported components and finished goods from European plants",
-      "revenue_mechanism": "Cost headwind to COGS (about 1–3% at peak per management)",
+      "bottleneck": "Shipments into North America and imported content in cost of goods",
+      "revenue_mechanism": "Cost and shipment headwind: North American revenue fell $3.1 million, or 11.8%, and gross margin absorbed tariff dilution. This is not a revenue program.",
       "evidence_of_company_revenue": false,
-      "source_url": "https://fintool.com/app/research/companies/TWIN/documents/transcripts/q1-2026",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
+      "published_date": "2026-11-04"
     }
   ],
   "key_risks": [
     {
-      "risk": "Margin dilution from growth in lower-margin acquired businesses (Katsa, Veth), with gross margin flat at 28.7%",
+      "risk": "Gross margin is stuck at 28.7% because faster-growing Katsa and Veth carry below-average margins and tariffs diluted margin; management expects fiscal 2027 margins only broadly in line with fiscal 2026, not the 30% 2030 target",
       "severity": "medium",
-      "source_url": "https://ir.twindisc.com/news-releases/news-release-details/twin-disc-announces-first-quarter-results-2",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/100378/000143774926034771/twin20260925_10q.htm",
       "published_date": "2026-11-04"
     },
     {
-      "risk": "Execution risk on about $25M fiscal 2027 capex (Finland plant, Racine) affecting free cash flow conversion",
-      "severity": "medium",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "published_date": "2026-11-04"
-    },
-    {
-      "risk": "Lumpy timing of U.S. Navy unmanned vessel orders beyond the first 30 boats; management does not know when the next increase in orders will come",
+      "risk": "Fiscal 2027 capital spending of $20 million to $25 million is expected to hold free-cash-flow conversion to 20%–40%, below the long-term 60% goal, and the timing of the Finland plant and other projects is a stated variable",
       "severity": "medium",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
       "published_date": "2026-11-04"
     },
     {
-      "risk": "Tariff exposure and FX translation given that about 46% of sales are in Europe",
+      "risk": "After orders for the first 30 U.S. Navy unmanned boats, management said it does not know when the next increase will come and expects a pause of a few quarters",
+      "severity": "medium",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
+      "published_date": "2026-11-04"
+    },
+    {
+      "risk": "Six-month backlog can be cancelled or rescheduled, and North American shipments are being hampered by the tariff structure",
       "severity": "low",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/twin-disc-twin-q1-2027-earnings-call-transcript/",
-      "published_date": "2026-11-04"
+      "source_url": "https://ir.twindisc.com/static-files/87b00c8c-12cf-409b-9ed6-3f68e03f3fef",
+      "published_date": "2026-09-04"
     }
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "Twin Disc's fiscal year ends June 30. The most recent results are fiscal Q1 2027, reported November 4, 2026. No equity offerings or convertible notes were found in the last 12 months; total debt is about $29.8M at fiscal year end and net debt is $13.1M. No going-concern language appeared in the fiscal 2026 10-K text. Third-party calendars disagree on the next earnings date (Feb 2 vs Feb 10, 2027), and the company has not confirmed it. The Finland plant is expected to be operational in May 2027, but no exact day was given, so expected_date is null. Insider Form 4 activity was not researched."
+  "notes": "Fiscal year ends June 30. The latest results are fiscal Q1 2027, filed November 4, 2026. No equity offering, ATM, convertible, or warrant issuance was found in the Q1 10-Q or the fiscal 2026 10-K text reviewed. Basic weighted-average shares were 14.238 million versus 13.961 million a year earlier; the quarter included grants of 47.8 thousand service-based restricted shares. No going-concern language was found. The earnings call said Q1 capital expenditures were $5.8 million; the 10-Q MD&A says capital spending was $5.5 million. Both say free cash flow was $5.6 million. Consolidated net income was $3.487 million including noncontrolling interest, which matches the call's rounded $3.5 million, while attributable net income was $3.445 million, matching the release's $3.4 million. The August 20, 2026 release says fiscal 2026 net income included a $14.0 million valuation-allowance tax benefit; the 10-K says $16.4 million of a $23.9 million allowance release was an income-statement tax benefit and $7.4 million went to retained earnings. The 10-K figure is used as the primary tax disclosure. The Finland plant month is May 2027 with no day given. The December 1, 2026 dividend payment date has passed relative to this research date. USAspending still showed $0 outlayed on the March 18, 2026 delivery order. The 54,000 square foot plant timing is from the earnings call; the $20–$25 million capex range is from the 10-Q."
 }

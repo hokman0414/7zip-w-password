@@ -1,0 +1,218 @@
+{
+  "ticker": "MSFT",
+  "company": "Microsoft Corporation",
+  "researched_at": "2026-12-03T11:49:47Z",
+  "agent_id": "research-agent-b",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the quarter ended September 30, 2026, revenue was $92.279 billion, up 19% from $77.673 billion, operating income was $45.915 billion, up 21%, net income was $36.629 billion, up 32%, and diluted earnings per share were $4.92 versus $3.72.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Microsoft Cloud revenue was $63.9 billion, up 30%, Azure revenue was $33.165 billion versus $22.384 billion, up 48%, and Agents and Infra revenue was $76.795 billion, up 25%, with segment operating income of $40.558 billion, up 24%.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+      "source_title": "Microsoft fiscal 2027 first-quarter earnings press release",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "backlog",
+      "claim": "Commercial remaining performance obligation was $677 billion at September 30, 2026, up 73%, with a weighted-average duration of about 2.3 years, and the company expects to recognize about 30% of that commercial balance over the next 12 months.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "Microsoft 365 commercial cloud revenue increased 17% and commercial seats grew 5%, while Microsoft 365 consumer cloud revenue increased 17% and consumer subscribers grew 7%.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "For the quarter ending December 31, 2026, management guided company revenue to $96 billion to $97.1 billion, or 18% to 19% growth, Agents and Infra revenue to $80.1 billion to $80.7 billion, Azure constant-currency growth to 49% to 50%, and Microsoft Cloud gross margin to roughly 65%, and said customer demand continues to exceed available supply.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "source_title": "Microsoft fiscal 2027 first-quarter earnings conference call",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "Amy Hood said first-quarter capital expenditures were $45.2 billion, including $39.4 billion of cash property and equipment, because some third-party capacity deliveries were delayed, that second-quarter capital expenditures are expected to exceed $50 billion, that calendar-year spending should be about $170 billion because of those delays, and that Foundry revenue more than tripled year over year.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "source_title": "Microsoft fiscal 2027 first-quarter earnings conference call",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "As of September 30, 2026, additional leases that had not yet commenced, primarily for datacenters, totaled $364.6 billion, with commencements between fiscal 2027 and fiscal 2034 and terms of 1 to 20 years.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Microsoft Cloud gross margin percentage decreased to 66%, driven by a sales mix shift toward Azure and offset in part by product-level margin improvement, primarily in Azure.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Revenue from commercial arrangements with OpenAI, including revenue-sharing payments, was $10.0 billion in the quarter, accounts receivable from OpenAI rose to $7.2 billion from $6.0 billion at June 30, 2026, and Microsoft holds an approximate 24% as-converted equity interest with $13.0 billion of funding commitments, of which $12.0 billion had been funded.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "Windows OEM and Devices revenue decreased 22%, Windows OEM revenue was below expectations and fell 27%, or 28% in constant currency, because of the prior-year Windows 10 end-of-support comparison, OEM and channel inventory drawdowns, and weaker PC demand, and management said inventory remains elevated and guided this line to a mid-thirties decline in the December quarter.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "source_title": "Microsoft fiscal 2027 first-quarter earnings conference call",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "product",
+      "claim": "Devices and Consumer revenue fell 3% to $15.484 billion, Xbox content and services revenue decreased 2%, and productivity and server licensing revenue decreased $271 million, or 3%, to $8.407 billion.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash from operations was $58.0 billion, cash and short-term investments fell to $64.509 billion from $76.843 billion, the company repaid $4.850 billion of debt, total debt was $35.481 billion, the estimated fair value of long-term debt including the current portion was $29.3 billion, and long-term unsecured debt was rated AAA.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "The company repurchased 6 million shares for $2.925 billion in the quarter, $37.7 billion remained of the $60 billion repurchase authorization, shares outstanding were 7,427 million at both June 30 and September 30, 2026, and stock-based compensation expense was $3.134 billion.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "Accrued legal liabilities were $582 million at September 30, 2026, with reasonably possible additional adverse outcomes of about $400 million, and LinkedIn's appeal of the Irish Data Protection Commission's October 2024 GDPR decision remained open after the Commission appealed a ruling on the standard of review.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "The Form 10-Q risk factors say cloud and AI investments are being made at significant scale in advance of fully developed revenue streams, that overestimating demand could leave infrastructure underused and lead to asset impairments, and that some components have very few qualified suppliers.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "The chief executive officer and chief financial officer concluded that disclosure controls were effective as of September 30, 2026, and the company said existing cash, short-term investments, operating cash flow, and capital-market access should fund operations and commitments, including material capital expenditures, for at least the next 12 months and the foreseeable future.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "source_title": "Microsoft Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-28"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Quarterly dividend of $0.98 per share, declared September 15, 2026, payable to shareholders of record on November 19, 2026.",
+      "expected_date": "2026-12-10",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+    },
+    {
+      "event": "Fiscal second-quarter results, for which management guided revenue of $96 billion to $97.1 billion and Azure constant-currency growth of 49% to 50%; Microsoft's investor FAQ lists the release date as TBA.",
+      "expected_date": null,
+      "date_confidence": "unknown",
+      "source_url": "https://www.microsoft.com/en-us/investor/faq"
+    }
+  ],
+  "policy_links": [],
+  "key_risks": [
+    {
+      "risk": "Capital spending was $45.2 billion in the September quarter after third-party capacity delays, is guided above $50 billion for the December quarter, and was described as about $170 billion for the calendar year.",
+      "severity": "high",
+      "source_url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "published_date": "2026-10-28"
+    },
+    {
+      "risk": "OpenAI accounted for $10.0 billion of quarterly revenue and $7.2 billion of receivables, so a change in that related-party relationship would hit both reported growth and cash collection.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "published_date": "2026-10-28"
+    },
+    {
+      "risk": "Windows OEM revenue fell 27% and management guided Windows OEM and Devices to a mid-thirties decline next quarter, with channel inventory still elevated.",
+      "severity": "high",
+      "source_url": "https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1",
+      "published_date": "2026-10-28"
+    },
+    {
+      "risk": "Microsoft Cloud gross margin percentage decreased to 66% because the sales mix shifted toward Azure.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "published_date": "2026-10-28"
+    },
+    {
+      "risk": "Accrued legal liabilities are $582 million, with about $400 million of additional adverse outcomes described as reasonably possible, and the LinkedIn GDPR appeal is unresolved.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "published_date": "2026-10-28"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "The fiscal second-quarter earnings date is TBA on Microsoft's investor FAQ; projected dates on unofficial calendars were not used. Amy Hood said calendar-year capital spending should be about $170 billion but did not name the calendar year in that sentence. The $39.367 billion cash property-and-equipment figure is from the Form 10-Q; the $45.2 billion capital-expenditure figure is Hood's, which also includes finance leases she quantified separately at $7.4 billion. The employee voluntary exit offer was included in cost guidance, but its headcount and dollar cost were not disclosed. The filing states $10.0 billion of OpenAI revenue; an analyst's 11% characterization was not used. No ATM, follow-on offering, convertible, or warrant issuance was found. No statute in the reviewed filings was tied to a specific Microsoft order or revenue line, so policy_links is empty. Disclosure controls were reported effective and management said liquidity is sufficient for the next 12 months and the foreseeable future."
+}
