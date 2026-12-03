@@ -1,0 +1,32 @@
+[
+  {
+    "ref_id": "72d13e78-d725-5842-a293-dca851785fb5",
+    "symbol": "MPTI",
+    "side": "sell",
+    "kind": "risk_trim",
+    "status": "placed",
+    "reason": "severe dilution cap, filled 0.083707 at 67.545",
+    "order_id": "6b118867-954d-41b9-a3a6-7aa56826da90",
+    "broker_state": "filled",
+    "usd": 5.65,
+    "fill_price": 67.545,
+    "fill_quantity": 0.083707,
+    "filled_at": "2026-12-03T15:19:03.306Z",
+    "recorded_at": "2026-12-03T15:19:24.965305+00:00"
+  },
+  {
+    "ref_id": "e3f23a4d-b7ca-5fe0-8c9c-4bdd2765ea70",
+    "symbol": "SPY",
+    "side": "buy",
+    "kind": "core_reinvest",
+    "status": "placed",
+    "reason": "core reinvest of idle cash, filled 0.543249 at 736.31",
+    "order_id": "6b118870-96f5-4e9e-9e8a-582267412106",
+    "broker_state": "filled",
+    "usd": 400.0,
+    "fill_price": 736.31,
+    "fill_quantity": 0.543249,
+    "filled_at": "2026-12-03T15:19:12.373Z",
+    "recorded_at": "2026-12-03T15:19:24.965305+00:00"
+  }
+]

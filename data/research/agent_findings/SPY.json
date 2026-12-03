@@ -1,0 +1,234 @@
+{
+  "ticker": "SPY",
+  "company": "State Street SPDR S&P 500 ETF Trust",
+  "researched_at": "2026-12-03T11:49:11Z",
+  "agent_id": "research-agent-a",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "State Street SPDR S&P 500 ETF Trust, formerly the SPDR S&P 500 ETF Trust, is a New York unit investment trust that commenced operations on January 22, 1993, lists on the NYSE under SPY, and seeks results that before expenses correspond generally to the price and yield performance of the S&P 500 Index by holding the index's common stocks in substantially the same weights.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the year ended September 30, 2026 the trust's NAV total return was 15.60%, net investment income was $7,772,916,598, the net increase in net assets from operations was $106,221,009,810, and net assets ended at $815,962,265,440, or $762.27 per unit, on 1,070,432,116 units outstanding, up from $680,289,277,221 and $666.31 per unit a year earlier.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The trust trailed the S&P 500 Index: NAV total return was 15.60% versus 15.74% for the index in the year ended September 30, 2026, and average annual NAV returns were 13.65% versus 13.79% over five years and 15.18% versus 15.33% over ten years.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "As of October 31, 2026, State Street reported a one-year NAV return of 11.98% versus 12.11% for the S&P 500, a year-to-date NAV return of 11.66% versus 11.77%, and an October 2026 NAV return of -0.88% versus -0.87% for the index.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "source_title": "State Street SPDR S&P 500 ETF Trust fund page",
+      "published_date": "2026-10-31"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "In the year ended September 30, 2026 the trust distributed $7,698,887,304, all characterized as ordinary income, equal to $7.58 per unit, and reclassified $150,952,004,842 of non-taxable security gains from in-kind redemptions of Creation Units as an increase to paid-in capital.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The net investment income ratio fell to 1.06% of average net assets in the year ended September 30, 2026 from 1.20% in fiscal 2025, 1.35% in fiscal 2024, and 1.56% in fiscal 2023, while net investment income per unit was $7.53.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "As of December 1, 2026 State Street reported a 30-day SEC yield of 1.00%, an unsubsidized 30-day SEC yield of 1.00%, a fund distribution yield of 1.03%, and an S&P 500 index dividend yield of 1.16%.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "source_title": "State Street SPDR S&P 500 ETF Trust fund page",
+      "published_date": "2026-12-01"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Total expenses were $693,066,451 in the year ended September 30, 2026, including trustee expense of $380,353,041 and an S&P license fee of $220,621,094, versus total expenses of $584,405,656 a year earlier; the financial highlights show a net expense ratio of 0.09%, and the trustee has voluntarily agreed to waive fees as needed so that total operating expenses do not exceed 0.0945% per annum through February 1, 2027, although no amounts were waived in fiscal 2024, 2025, or 2026.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "As of December 2, 2026 State Street reported NAV of $738.67, assets under management of $789,179.61 million, 1,068.38 million shares outstanding, a closing price of $738.86, a 0.02% premium to NAV, a 30-day median bid/ask spread of 0.00%, and 505 holdings.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "source_title": "State Street SPDR S&P 500 ETF Trust fund page",
+      "published_date": "2026-12-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "competition",
+      "claim": "As of December 2, 2026 information technology was 34.93% of the fund, and the largest holdings were Apple at 8.01%, NVIDIA at 5.74%, Microsoft at 5.53%, Amazon at 4.03%, and Alphabet Class A at 2.68%, compared with index weights the prior day of 35.25% information technology, 8.03% Apple, and 5.94% NVIDIA.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "source_title": "State Street SPDR S&P 500 ETF Trust fund page",
+      "published_date": "2026-12-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "At September 30, 2026 semiconductors and semiconductor equipment were 18.6% of net assets, software 9.3%, technology hardware, storage and peripherals 8.9%, and interactive media and services 8.0%, and the three largest positions by market value were NVIDIA at $68,378,384,302, Apple at $60,130,422,555, and Microsoft at $47,119,655,235.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Because the trust is not actively managed, the annual report states that an issuer's adverse financial condition will not cause its elimination from the portfolio unless the issuer is removed from the S&P 500 Index, and there can be no assurance that portfolio companies will pay dividends.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "Portfolio turnover was 3% in the year ended September 30, 2026, excluding in-kind creations and redemptions; 1,968,700,000 units were sold and 1,919,250,000 redeemed, a net increase of 49,450,000 units, and issuance and redemption added $37,286,327,808 of net assets.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026 the trust reported no borrowings; liabilities were $2,170,231,737, of which $1,945,937,449 was a distribution payable, against cash of $2,027,300,747 and total assets of $818,132,497,177, and the unaudited premium/discount table shows zero days in 2022 through 2026 when the bid/ask price was 50 basis points or more away from NAV.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "The trust has qualified as a regulated investment company, the trustee reported no uncertain tax positions and no income-tax returns under examination as of September 30, 2026, and the trust held non-expiring capital-loss carryforwards of $6,223,107,520 short-term and $27,603,958,377 long-term, while tax-basis net unrealized depreciation of investments was $37,233,835,314.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "political",
+      "topic": "policy",
+      "claim": "The annual report warns that armed conflicts between Ukraine and Russia and between Israel and Hamas, and related sanctions, could cause volatility in regional and global markets and negatively affect the trust even if it has no direct exposure to Russian or Israeli issuers.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "The S&P 500 license may be amended without consent of unitholders, is scheduled to terminate on November 29, 2031 unless extended, and costs the trust 0.03% of daily assets based on unit closing price and units outstanding plus an annual license fee of $600,000; PricewaterhouseCoopers issued an unqualified audit opinion dated November 24, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "source_title": "State Street SPDR S&P 500 ETF Trust annual report for the year ended September 30, 2026 (Form N-30D)",
+      "published_date": "2026-11-27"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Scheduled quarterly cash distribution goes ex-dividend on December 18, 2026 and is payable January 29, 2027; the per-unit amount is not stated on the schedule.",
+      "expected_date": "2026-12-18",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf"
+    },
+    {
+      "event": "State Street's 2026 distribution schedule lists a potential year-end excise distribution with an ex-date of December 31, 2026 and a payable date of January 29, 2027, to be paid only if needed to avoid excise tax.",
+      "expected_date": "2026-12-31",
+      "date_confidence": "estimated",
+      "source_url": "https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf"
+    },
+    {
+      "event": "The trustee's voluntary expense waiver, capping total operating expenses at 0.0945% of daily NAV, runs until February 1, 2027 and may be discontinued.",
+      "expected_date": "2027-02-01",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "Internal Revenue Code Subchapter M regulated investment company rules",
+      "stage": "enacted",
+      "industry": "U.S. equity exchange-traded funds",
+      "bottleneck": "The trust must distribute at least 90% of investment-company taxable income to avoid entity-level federal income tax.",
+      "revenue_mechanism": "Qualification lets the trust pass dividend income through to unitholders without entity-level tax on amounts distributed; it does not create the portfolio's dividend income.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "published_date": "2026-11-27"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "The trust is a fully invested, passively managed S&P 500 portfolio, so equity drawdowns pass through to unitholders, and information technology was 34.93% of the fund on December 2, 2026.",
+      "severity": "high",
+      "source_url": "https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy",
+      "published_date": "2026-12-02"
+    },
+    {
+      "risk": "Expenses and the index license cause the trust to trail the S&P 500: the one-year NAV return through September 30, 2026 was 15.60% versus 15.74% for the index, and the income ratio has fallen for three consecutive fiscal years to 1.06%.",
+      "severity": "low",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "published_date": "2026-11-27"
+    },
+    {
+      "risk": "The annual report says war, sanctions, and public-health events can widen premiums or discounts and hurt performance even without direct holdings in the affected countries.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/884394/000119312526480231/d149828dn30d.htm",
+      "published_date": "2026-11-27"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "SPY is a unit investment trust, not an operating company. No equity offering, ATM, convertible, or warrant issuance was found. Creations and redemptions occur in kind in 50,000-unit Creation Units and are not treated here as dilution. The performance overview says results reflect an expense waiver and would have been lower without it, but Note 4 says no amounts were waived in the years ended September 30, 2024, 2025, and 2026; the December 1, 2026 SEC yield and unsubsidized SEC yield were both 1.00%. NAV was $762.27 on September 30, 2026 and $738.67 on December 2, 2026, and assets fell from $815.96 billion to $789.18 billion. At September 30, NVIDIA was the largest holding by value at $68.378 billion; on December 2 Apple was the largest weight at 8.01% and NVIDIA was 5.74%. Tax-basis net unrealized depreciation of $37.234 billion coexists with a positive 15.60% NAV return because in-kind redemptions removed low-basis lots. PricewaterhouseCoopers' opinion is unqualified. No going-concern language was found."
+}

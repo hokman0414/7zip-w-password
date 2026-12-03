@@ -1,0 +1,230 @@
+{
+  "ticker": "SIL",
+  "company": "Global X Silver Miners ETF",
+  "researched_at": "2026-12-03T11:49:47Z",
+  "agent_id": "research-agent-b",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The Global X Silver Miners ETF seeks results that correspond, before fees and expenses, to the Solactive Global Silver Miners Total Return Index, invests at least 80% of assets in that index and in companies tied to silver mining, is classified as non-diversified, and charges a 0.65% total annual operating expense with no 12b-1 fee.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000199/a497ksilverminers.htm",
+      "source_title": "Global X Silver Miners ETF 2026 summary prospectus",
+      "published_date": "2026-03-01"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the calendar year ended December 31, 2025, the fund's total return before taxes was 165.93%, compared with 168.20% for the Solactive Global Silver Miners Total Return Index and 22.34% for the MSCI ACWI Index, and the return after taxes on distributions and sale of fund shares was 98.43%.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000199/a497ksilverminers.htm",
+      "source_title": "Global X Silver Miners ETF 2026 summary prospectus",
+      "published_date": "2026-03-01"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the fiscal year ended October 31, 2025, the fund's net asset value rose from $38.68 to $66.36 and its return was 75.97%, trailing the Solactive index return of 77.61%, while net assets ended at $3,494,534,056 and net investment income was only $2,283,314 after $12,265,756 of advisory fees and $2,462,161 of foreign taxes withheld.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000093041326000079/c114724_ncsr.htm",
+      "source_title": "Global X Funds Form N-CSR for the year ended October 31, 2025",
+      "published_date": "2026-01-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "As of November 30, 2026, the fund's one-year return was -8.37% at NAV and -8.97% at market price, versus -7.80% for its index.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "source_title": "Global X Silver Miners ETF fund page",
+      "published_date": "2026-11-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "At April 30, 2026, the fund had net assets of $5,040,176,914, 47 portfolio holdings, and had paid $17,117,751 of advisory fees over the prior six months.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://assets.globalxetfs.com/funds/documents/sil/prospectus-regulatory/Semi-Annual-Shareholder-Report.pdf",
+      "source_title": "Global X Silver Miners ETF semi-annual shareholder report for the period ended April 30, 2026",
+      "published_date": "2026-04-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "As of December 2, 2026, the sponsor reported net assets of $3.49 billion, 40 holdings, 49,257,318 shares outstanding, and a NAV of $70.77, with Wheaton Precious Metals at 25.84% of net assets, Pan American Silver at 10.61%, and Coeur Mining at 9.59%.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "source_title": "Global X Silver Miners ETF fund page",
+      "published_date": "2026-12-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "As of November 30, 2026, equity country weights were Canada 65.51%, the United States 18.35%, Britain 5.63%, and Mexico 4.19%, and the materials sector was 99.20% of equity exposure.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "source_title": "Global X Silver Miners ETF fund page",
+      "published_date": "2026-11-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The 30-day SEC yield was -0.02% as of December 2, 2026, and the only 2026 distribution posted was $0.11 per share with an ex-date of June 29, 2026 and a payable date of July 7, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "source_title": "Global X Silver Miners ETF fund page",
+      "published_date": "2026-12-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The prospectus states that the underlying index measures silver-mining companies rather than the silver price, that those equities may underperform or outperform the metal, and that the adviser expects correlation with the index before fees to exceed 95% but does not take defensive positions when markets decline.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000199/a497ksilverminers.htm",
+      "source_title": "Global X Silver Miners ETF 2026 summary prospectus",
+      "published_date": "2026-03-01"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "USGS estimated that the 2025 average silver price was $38 per troy ounce, 34% above 2024, with a high of $53.60 on November 13, 2025, while global silver consumption fell to an estimated 35,700 metric tons from 36,100 and industrial use was unchanged because lower photovoltaic loadings offset growth in other industrial uses.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "source_title": "USGS Mineral Commodity Summaries 2026, silver chapter",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "USGS estimated 2025 U.S. silver mine production at about 1,100 metric tons, U.S. net import reliance at 77% of apparent consumption, and 2021-2024 import sources as Mexico 47% and Canada 18%.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf",
+      "source_title": "USGS Mineral Commodity Summaries 2026, silver chapter",
+      "published_date": null
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "At October 31, 2025, the market value of securities on loan was $15,759,231 and net securities-lending income for the fiscal year was $636,894.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000093041326000079/c114724_ncsr.htm",
+      "source_title": "Global X Funds Form N-CSR for the year ended October 31, 2025",
+      "published_date": "2026-01-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Shares outstanding were 52,657,318 at October 31, 2025, and during that fiscal year the fund issued 26,170,000 shares and redeemed 8,730,000 shares.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000093041326000079/c114724_ncsr.htm",
+      "source_title": "Global X Funds Form N-CSR for the year ended October 31, 2025",
+      "published_date": "2026-01-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "In the fourth quarter of 2026 through December 2, the shares traded at a discount on 29 days and at a premium on 15 days, with a greatest discount of -0.467% and a greatest premium of 0.610%; on December 2 the market price was $70.75 and NAV was $70.77.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "source_title": "Global X Silver Miners ETF fund page",
+      "published_date": "2026-12-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "As of October 31, 2026, the sponsor reported a standard deviation of 54.90% and a beta of 2.38 versus the S&P 500.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "source_title": "Global X Silver Miners ETF fund page",
+      "published_date": "2026-10-31"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "The prospectus warns that authorized-participant concentration risk is heightened because the fund holds non-U.S. securities, and that a large shareholder redemption could leave the fund unable to continue and lead the board to liquidate it.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000199/a497ksilverminers.htm",
+      "source_title": "Global X Silver Miners ETF 2026 summary prospectus",
+      "published_date": "2026-03-01"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Semi-annual distribution with ex-date and record date December 30, 2026 and payable date January 7, 2027; the sponsor had not posted the per-share amount.",
+      "expected_date": "2026-12-30",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.globalxetfs.com/funds/sil"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "Final 2025 List of Critical Minerals, 90 FR 50494, which added silver to the 2022 list",
+      "stage": "enacted",
+      "industry": "Silver mining",
+      "bottleneck": "Silver is listed as a byproduct of zinc, lead, copper, and gold, and USGS estimated 2025 U.S. net import reliance at 77%.",
+      "revenue_mechanism": "The list guides federal supply-chain strategy that can affect the miners whose shares the fund holds; no source ties the listing to the fund's assets, creations, or advisory fees.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.federalregister.gov/documents/2025/11/07/2025-19813/final-2025-list-of-critical-minerals",
+      "published_date": "2025-11-07"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "The one-year NAV return was -8.37% through November 30, 2026, and the sponsor reported net assets of $3.49 billion on December 2, 2026.",
+      "severity": "high",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "published_date": "2026-12-02"
+    },
+    {
+      "risk": "The fund is non-diversified and Wheaton Precious Metals alone was 25.84% of assets on December 2, 2026.",
+      "severity": "high",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "published_date": "2026-12-02"
+    },
+    {
+      "risk": "The sponsor reported a 54.90% standard deviation and a beta of 2.38 versus the S&P 500 as of October 31, 2026.",
+      "severity": "high",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "published_date": "2026-10-31"
+    },
+    {
+      "risk": "Canada was 65.51% of equity exposure as of November 30, 2026, so a Canada-specific mining, currency, or trade shock would dominate the fund.",
+      "severity": "medium",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "published_date": "2026-11-30"
+    },
+    {
+      "risk": "The 30-day SEC yield was -0.02% on December 2, 2026, and fiscal 2025 advisory fees of $12.3 million consumed most of the fund's investment income.",
+      "severity": "medium",
+      "source_url": "https://www.globalxetfs.com/funds/sil",
+      "published_date": "2026-12-02"
+    },
+    {
+      "risk": "The prospectus allows securities lending of up to one-third of assets and warns that a large shareholder redemption could lead the board to liquidate the fund.",
+      "severity": "low",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1432353/000143235326000199/a497ksilverminers.htm",
+      "published_date": "2026-03-01"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "SIL is the Global X Silver Miners ETF, an equity index fund, not an operating silver company and not a physical-silver trust. The December 2, 2026 asset figure on the sponsor site is rounded to $3.49 billion, so no precise percentage change from the April 30, 2026 net-asset figure of $5,040,176,914 is stated. Those two asset figures come from different documents and are not combined into one sourced percentage. The December 30, 2026 distribution amount was blank. No 2026 LBMA silver price was verified. The securities-lending balance is as of October 31, 2025. The critical-minerals listing was not tied to this fund's assets or fees. Share creations and redemptions are in-kind ETF activity, not a corporate offering, ATM, convertible, or warrant issuance. The prospectus liquidation language is a structural risk, not an accounting going-concern warning, and assets were still reported at $3.49 billion. USGS Mineral Commodity Summaries 2026 is labeled Version 1.3, May 2026, without a specific day. The April 30, 2026 net-asset figure and the December 2, 2026 sponsor figure are in separate findings and were not combined into a percentage."
+}
