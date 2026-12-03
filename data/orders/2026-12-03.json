@@ -1,29 +1,56 @@
 {
   "date": "2026-12-03",
-  "created_at": "2026-12-03T11:55:08.522380+00:00",
+  "created_at": "2026-12-03T15:18:50.822498+00:00",
   "armed": false,
   "blocked_reasons": [
-    "ROBINHOOD_AGENTIC_ACCOUNT secret not set",
-    "outside execution window 09:45-15:30 ET (now 06:55)"
+    "ROBINHOOD_AGENTIC_ACCOUNT secret not set"
   ],
   "drawdown_from_hwm": 0.0078,
   "high_water_mark": 12451.647455273109,
   "buys_halted": false,
   "orders": [],
-  "would_place_if_armed": [],
-  "rejected": [
+  "would_place_if_armed": [
     {
       "symbol": "MPTI",
       "side": "sell",
       "kind": "risk_trim",
-      "reason": "cooldown: traded sell on 2026-11-30"
+      "est_usd": 5.64,
+      "ref_price": 67.43,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "research critical veto (SEVERE_DILUTION); cap 1%",
+      "ref_id": "72d13e78-d725-5842-a293-dca851785fb5",
+      "params": {
+        "symbol": "MPTI",
+        "side": "sell",
+        "type": "market",
+        "quantity": "0.083707",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": false
     },
     {
       "symbol": "SPY",
       "side": "buy",
       "kind": "core_reinvest",
-      "reason": "cooldown: traded buy on 2026-11-30"
+      "est_usd": 400.0,
+      "ref_price": 732.3213,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "idle cash above the 5% reserve goes to the diversified core fund (beta ~1, capped at 20% weight)",
+      "ref_id": "e3f23a4d-b7ca-5fe0-8c9c-4bdd2765ea70",
+      "params": {
+        "symbol": "SPY",
+        "side": "buy",
+        "type": "market",
+        "dollar_amount": "400.00",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": false
     }
   ],
+  "rejected": [],
   "instructions": "Sells first. For each order: substitute ROBINHOOD_AGENTIC_ACCOUNT, call review_equity_order; skip if order_checks/alerts are non-empty or the quoted price drifts more than max_quote_drift_pct from ref_price; otherwise call place_equity_order with the same params and ref_id. Never place an order that is not in `orders`."
 }
