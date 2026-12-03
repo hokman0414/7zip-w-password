@@ -1,28 +1,7 @@
 {
- "run_id": "daily-20261202T041758Z",
- "created_at": "2026-12-02T04:17:58.371148+00:00",
+ "run_id": "daily-20261202T155838Z",
+ "created_at": "2026-12-02T15:58:38.409173+00:00",
  "proposals": [
-  {
-   "symbol": "MPTI",
-   "side": "sell",
-   "quantity": 0.074877,
-   "est_value": 5.04,
-   "order_type": "market",
-   "from_weight": 0.0104,
-   "to_weight": 0.01,
-   "rationale": "research critical veto (SEVERE_DILUTION); cap 1%",
-   "kind": "risk_trim",
-   "status": "PROPOSED \u2014 requires human approval; not submitted",
-   "review_equity_order": {
-    "account_number": "<set ROBINHOOD_AGENTIC_ACCOUNT>",
-    "symbol": "MPTI",
-    "side": "sell",
-    "type": "market",
-    "time_in_force": "gfd",
-    "market_hours": "regular_hours",
-    "quantity": "0.074877"
-   }
-  },
   {
    "symbol": "-",
    "side": "none",
@@ -33,7 +12,7 @@
   {
    "symbol": "SPY",
    "side": "buy",
-   "dollar_amount": 874.63,
+   "dollar_amount": 881.8,
    "order_type": "market",
    "rationale": "idle cash above the 5% reserve goes to the diversified core fund (beta ~1, capped at 20% weight)",
    "kind": "core_reinvest",
@@ -45,7 +24,7 @@
     "type": "market",
     "time_in_force": "gfd",
     "market_hours": "regular_hours",
-    "dollar_amount": "874.63"
+    "dollar_amount": "881.80"
    }
   }
  ]

@@ -1,20 +1,20 @@
 {
   "source": "robinhood-mcp",
-  "captured_at": "2026-12-02T04:09:45Z",
+  "captured_at": "2026-12-02T15:48:37Z",
   "positions": {
     "account_last4": "0643",
     "account_type": "limited_margin",
     "option_level": null,
     "portfolio": {
-      "total_value": 12401.40215002625,
-      "equity_value": 8928.42138576,
-      "crypto_value": 453.830764266249,
+      "total_value": 12451.647455273109,
+      "equity_value": 8982.2497847304,
+      "crypto_value": 450.24767054270905,
       "cash": 3019.15,
       "buying_power": 3019.15
     },
     "benchmark": {
       "symbol": "SPY",
-      "price": 736.78,
+      "price": 738.1,
       "monthly_closes": [
         681.92,
         691.97,
@@ -35,7 +35,7 @@
         "symbol": "BN",
         "quantity": 9.038334,
         "available": 9.038334,
-        "price": 41.78,
+        "price": 42.72,
         "monthly_closes": [
           45.89,
           45.55,
@@ -55,7 +55,7 @@
         "symbol": "EWY",
         "quantity": 0.477443,
         "available": 0.477443,
-        "price": 147.94,
+        "price": 148.14,
         "monthly_closes": [
           97.22,
           122.41,
@@ -76,7 +76,7 @@
         "symbol": "META",
         "quantity": 0.746026,
         "available": 0.746026,
-        "price": 642.8,
+        "price": 639.53,
         "monthly_closes": [
           660.09,
           716.5,
@@ -96,7 +96,7 @@
         "symbol": "AMZN",
         "quantity": 1.674416,
         "available": 1.674416,
-        "price": 262.3,
+        "price": 262.825,
         "monthly_closes": [
           230.82,
           239.3,
@@ -116,7 +116,7 @@
         "symbol": "AVO",
         "quantity": 25.634877,
         "available": 25.634877,
-        "price": 10.85,
+        "price": 10.855,
         "monthly_closes": [
           11.6,
           13.46,
@@ -136,7 +136,7 @@
         "symbol": "DRAM",
         "quantity": 1.196472,
         "available": 1.196472,
-        "price": 42.16,
+        "price": 42.14,
         "monthly_closes": [
           39.33,
           63.2,
@@ -152,7 +152,7 @@
         "symbol": "ELV",
         "quantity": 0.756755,
         "available": 0.756755,
-        "price": 379.21,
+        "price": 382.63,
         "monthly_closes": [
           350.55,
           345.74,
@@ -172,7 +172,7 @@
         "symbol": "IREN",
         "quantity": 3.979356,
         "available": 3.979356,
-        "price": 15.39,
+        "price": 15.85,
         "monthly_closes": [
           37.77,
           53.74,
@@ -192,7 +192,7 @@
         "symbol": "AMD",
         "quantity": 0.73073,
         "available": 0.73073,
-        "price": 452.23,
+        "price": 458.385,
         "monthly_closes": [
           214.16,
           236.73,
@@ -212,7 +212,7 @@
         "symbol": "GLD",
         "quantity": 1.97016,
         "available": 1.97016,
-        "price": 329.18,
+        "price": 334.08,
         "monthly_closes": [
           396.31,
           444.95,
@@ -233,7 +233,7 @@
         "symbol": "SPCX",
         "quantity": 1.523081,
         "available": 1.523081,
-        "price": 135.41,
+        "price": 137.5199,
         "monthly_closes": [
           170.86,
           108.37,
@@ -247,7 +247,7 @@
         "symbol": "MU",
         "quantity": 0.183313,
         "available": 0.183313,
-        "price": 717.0,
+        "price": 728.525,
         "monthly_closes": [
           285.41,
           414.88,
@@ -267,7 +267,7 @@
         "symbol": "GOOGL",
         "quantity": 1.06135,
         "available": 1.06135,
-        "price": 295.12,
+        "price": 292.23,
         "monthly_closes": [
           313.0,
           338.0,
@@ -287,7 +287,7 @@
         "symbol": "NVDA",
         "quantity": 2.750501,
         "available": 2.750501,
-        "price": 154.02,
+        "price": 150.7862,
         "monthly_closes": [
           186.5,
           191.13,
@@ -307,7 +307,7 @@
         "symbol": "BRK.B",
         "quantity": 0.635061,
         "available": 0.635061,
-        "price": 568.5,
+        "price": 573.2265,
         "monthly_closes": [
           502.65,
           480.53,
@@ -327,7 +327,7 @@
         "symbol": "LLY",
         "quantity": 0.283288,
         "available": 0.283288,
-        "price": 1386.2,
+        "price": 1418.12,
         "monthly_closes": [
           1074.68,
           1037.15,
@@ -347,7 +347,7 @@
         "symbol": "ONDS",
         "quantity": 5.942103,
         "available": 5.942103,
-        "price": 4.21,
+        "price": 4.405,
         "monthly_closes": [
           9.76,
           10.36,
@@ -367,7 +367,7 @@
         "symbol": "STX",
         "quantity": 0.027538,
         "available": 0.027538,
-        "price": 576.71,
+        "price": 590.7399,
         "monthly_closes": [
           275.39,
           407.69,
@@ -387,7 +387,7 @@
         "symbol": "BITU",
         "quantity": 0.020513,
         "available": 0.020513,
-        "price": 7.36,
+        "price": 7.2598,
         "monthly_closes": [
           22.09,
           19.67,
@@ -409,7 +409,7 @@
         "symbol": "PLTR",
         "quantity": 1.326256,
         "available": 1.326256,
-        "price": 179.84,
+        "price": 181.9902,
         "monthly_closes": [
           177.75,
           146.59,
@@ -429,7 +429,7 @@
         "symbol": "NBIS",
         "quantity": 0.617283,
         "available": 0.617283,
-        "price": 99.53,
+        "price": 99.425,
         "monthly_closes": [
           83.705,
           85.19,
@@ -449,7 +449,7 @@
         "symbol": "CIFR",
         "quantity": 17.616352,
         "available": 17.616352,
-        "price": 6.7,
+        "price": 6.9576,
         "monthly_closes": [
           14.76,
           15.96,
@@ -469,7 +469,7 @@
         "symbol": "DUK",
         "quantity": 0.134492,
         "available": 0.134492,
-        "price": 131.25,
+        "price": 131.81,
         "monthly_closes": [
           117.21,
           121.35,
@@ -489,7 +489,7 @@
         "symbol": "NFLX",
         "quantity": 4.881054,
         "available": 4.881054,
-        "price": 61.17,
+        "price": 60.065,
         "monthly_closes": [
           93.76,
           83.49,
@@ -509,7 +509,7 @@
         "symbol": "SPY",
         "quantity": 2.179287,
         "available": 2.179287,
-        "price": 736.78,
+        "price": 738.1,
         "monthly_closes": [
           681.92,
           691.97,
@@ -530,7 +530,7 @@
         "symbol": "SGOV",
         "quantity": 0.476394,
         "available": 0.476394,
-        "price": 100.42,
+        "price": 100.415,
         "monthly_closes": [
           100.38,
           100.67,
@@ -550,7 +550,7 @@
         "symbol": "SNDK",
         "quantity": 0.512024,
         "available": 0.512024,
-        "price": 90.12,
+        "price": 87.186,
         "monthly_closes": [
           29.6725,
           72.03125,
@@ -570,7 +570,7 @@
         "symbol": "PLPC",
         "quantity": 0.2,
         "available": 0.2,
-        "price": 290.27,
+        "price": 288.26,
         "monthly_closes": [
           206.71,
           250.94,
@@ -590,7 +590,7 @@
         "symbol": "SIL",
         "quantity": 0.891301,
         "available": 0.891301,
-        "price": 69.47,
+        "price": 70.7293,
         "monthly_closes": [
           83.52,
           94.3,
@@ -610,7 +610,7 @@
         "symbol": "MSFT",
         "quantity": 0.418795,
         "available": 0.418795,
-        "price": 475.8,
+        "price": 471.47,
         "monthly_closes": [
           483.62,
           430.29,
@@ -630,7 +630,7 @@
         "symbol": "MPTI",
         "quantity": 1.91594,
         "available": 1.91594,
-        "price": 67.36,
+        "price": 67.4,
         "monthly_closes": [
           48.370061,
           59.294679,
@@ -650,7 +650,7 @@
         "symbol": "WULF",
         "quantity": 4.970383,
         "available": 4.970383,
-        "price": 12.44,
+        "price": 13.075,
         "monthly_closes": [
           11.49,
           13.37,
@@ -670,7 +670,7 @@
         "symbol": "WDC",
         "quantity": 2.830883,
         "available": 2.830883,
-        "price": 327.35,
+        "price": 332.615,
         "monthly_closes": [
           172.27,
           250.23,
@@ -690,7 +690,7 @@
         "symbol": "CODA",
         "quantity": 20.0,
         "available": 20.0,
-        "price": 8.28,
+        "price": 8.4,
         "monthly_closes": [
           9.3,
           10.65,

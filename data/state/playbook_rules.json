@@ -42,6 +42,68 @@
       "as_of": "2026-11-24",
       "source": "BITU",
       "gap": "BITU regular price 7.57 versus the 7.285 exit, up 3.9%. The exit fraction stays 1.0."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "GLD sell at 354.13 vs regular price 334.08 (-5.7%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "SPY buy at 749.64 vs regular price 738.1 (-1.5%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "BITU sell at 7.285 vs regular price 7.2598 (-0.3%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "NBIS sell at 84.2158 vs regular price 99.425 (+18.1%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "CIFR sell at 5.505 vs regular price 6.9576 (+26.4%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "IREN sell at 12.405 vs regular price 15.85 (+27.8%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "DRAM sell at 34.3618 vs regular price 42.14 (+22.6%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "SPY buy at 724.487 vs regular price 738.1 (+1.9%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "MPTI sell at 64.245 vs regular price 67.4 (+4.9%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-02",
+      "source": "historic fill",
+      "gap": "SPY buy at 730.8 vs regular price 738.1 (+1.0%). No shared trim fraction moves."
     }
+  ],
+  "scored_ref_ids": [
+    "0058f9db-5f27-54e6-b29f-77c47468e2f7",
+    "1afa2eb3-463b-59bf-b71d-389034bbf8af",
+    "4020b73b-744e-57df-9018-94dd385f7e9b",
+    "501efe14-9a6a-503c-aff6-48fe0c5632d1",
+    "53ff0204-aa8d-54d4-ac67-f7a184e3835b",
+    "86da871a-5605-5df0-b981-575562b334f4",
+    "b6fe14cf-44f1-5085-97ba-0e50a75127d5",
+    "ce842aa4-909c-5044-af55-2b6c9f2bef6e",
+    "e2c07266-dbbe-527b-a0bd-7d047ffbc948",
+    "f8d47bf1-59aa-53be-8b1f-2498ed2f27bf"
   ]
 }

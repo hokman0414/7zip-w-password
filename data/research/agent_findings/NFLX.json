@@ -1,13 +1,13 @@
 {
   "ticker": "NFLX",
   "company": "Netflix, Inc.",
-  "researched_at": "2026-11-13T17:14:02Z",
-  "agent_id": "research-agent-h",
+  "researched_at": "2026-12-02T15:56:05Z",
+  "agent_id": "research-agent-d",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For the quarter ended September 30, 2026, Netflix reported revenue of $12,874,176 thousand, up 12% from $11,510,307 thousand, operating income of $4,458,600 thousand, up 37%, an operating margin of 34.6% versus 28.2%, net income of $3,663,927 thousand, up 44%, and diluted EPS of $0.87 versus $0.59.",
+      "claim": "For the quarter ended September 30, 2026, Netflix reported revenue of $12,874,176 thousand, up 12% from $11,510,307 thousand, operating income of $4,458,600 thousand, compared with $3,248,247 thousand, an operating margin of 34.6% versus 28.2%, net income of $3,663,927 thousand, compared with $2,546,916 thousand, and diluted EPS of $0.87 versus $0.59.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
@@ -17,7 +17,7 @@
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Third-quarter revenue growth came from a $1,057 million increase in subscription revenue, reflecting higher memberships and pricing, and a $256 million increase in advertising revenue; for the nine months, subscription revenue rose $3,472 million and advertising revenue rose $864 million.",
+      "claim": "Third-quarter revenue growth included a $1,057 million increase in subscription revenue and a $256 million increase in advertising revenue, plus a $101 million favorable foreign-exchange impact net of hedging. For the nine months, subscription revenue rose $3,472 million, advertising revenue rose $864 million, and foreign exchange contributed $508 million.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
@@ -27,11 +27,11 @@
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "The October 20, 2026 shareholder letter forecasts fourth-quarter 2026 revenue of $13,442 million, operating income of $3,500 million, an operating margin of 26.0% and diluted EPS of $0.67, and full-year 2026 revenue of $51.1 billion, up 13%, with an operating margin of 31.5% versus 29.5% in 2025 and operating-income growth of more than 20%.",
+      "claim": "The October 20, 2026 shareholder letter's forecast table shows fourth-quarter 2026 revenue of $13,442 million, year-over-year growth of 11.5%, operating income of $3,500 million, an operating margin of 26.0% and diluted EPS of $0.67, and the letter says full-year 2026 revenue is expected at $51.1 billion, up 13%, with an operating margin of 31.5% versus 29.5% in 2025 and operating-income growth of more than 20%.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
-      "source_title": "Netflix Q3 2026 shareholder letter",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "source_title": "Netflix Q3 2026 shareholder letter, Exhibit 99.1 to the Form 8-K filed October 20, 2026",
       "published_date": "2026-10-20"
     },
     {
@@ -40,14 +40,24 @@
       "claim": "Netflix cut its 2026 advertising-revenue expectation to about $2.7 billion from about $3 billion because some ad-product capabilities rolled out more slowly than expected, putting full-year revenue 0.2% below the midpoint of the prior forecast range, and cut 2026 free-cash-flow guidance to about $12.0 billion from $12.5 billion, primarily because of a real-estate transaction expected to close in the fourth quarter.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
-      "source_title": "Netflix Q3 2026 shareholder letter",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "source_title": "Netflix Q3 2026 shareholder letter, Exhibit 99.1 to the Form 8-K filed October 20, 2026",
+      "published_date": "2026-10-20"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The shareholder letter says third-quarter operating income and the 34.6% operating margin were ahead of forecast primarily because of the timing of expenses and a slight revenue upside, and the forecast table shows third-quarter revenue growth of 11.8% versus 17.2% in the year-ago quarter. The company said there is investor concern about view-hours growth, while also saying 2026 price-change retention was consistent with prior changes and that global and U.S. churn improved year over year.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "source_title": "Netflix Q3 2026 shareholder letter, Exhibit 99.1 to the Form 8-K filed October 20, 2026",
       "published_date": "2026-10-20"
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "In the third quarter of 2026 Netflix repurchased 63,917,979 shares for $4.8 billion, and for the nine months it repurchased 130,349,765 shares for $10.7 billion, leaving $22.3 billion of repurchase authorization; the April 2026 board authorization added $25 billion.",
+      "claim": "In the third quarter of 2026 Netflix repurchased 63,917,979 shares for $4.8 billion, and for the nine months it repurchased 130,349,765 shares for $10.7 billion, both figures excluding the 1% excise tax, leaving $22.3 billion of repurchase authorization. The April 2026 board authorization added $25 billion.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
@@ -57,7 +67,7 @@
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "On February 27, 2026, Warner Bros. Discovery terminated the amended merger agreement under which Netflix would have acquired WBD's streaming and studios businesses, and Paramount Skydance paid Netflix a $2.8 billion termination fee that was recorded in interest and other income in the first quarter of 2026; related acquisition financing was terminated with nothing borrowed.",
+      "claim": "On February 27, 2026, Warner Bros. Discovery terminated the amended merger agreement under which Netflix would have acquired Warner Bros. Discovery's streaming and studios businesses, and Paramount Skydance paid Netflix a $2.8 billion termination fee that was recorded in interest and other income in the first quarter of 2026. Nine-month interest and other income was $2,946,833 thousand, compared with $126,986 thousand a year earlier.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
@@ -67,12 +77,22 @@
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "At September 30, 2026, Netflix had $15,132 million of notes outstanding, of which $2,475 million net of issuance costs was classified as short-term debt, long-term debt on the balance sheet was $12,657,598 thousand versus $13,463,971 thousand at December 31, 2025, cash and cash equivalents were $8,194,275 thousand, and debt-issuance proceeds in the quarter were $992,550 thousand.",
+      "claim": "At September 30, 2026, Netflix had $15,132 million of notes outstanding, of which $2,475 million net of issuance costs was classified as short-term debt, long-term debt was $12,657,598 thousand versus $13,463,971 thousand at December 31, 2025, cash and cash equivalents were $8,194,275 thousand, and debt-issuance proceeds in the quarter were $992,550 thousand.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
       "source_title": "Netflix, Inc. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-21"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "The shareholder letter says Netflix ended the third quarter with gross debt of about $15.3 billion and cash of about $8.2 billion, and that gross debt was about $1 billion higher than at the end of the second quarter because of a $1 billion bond deal completed to fund an upcoming $1 billion debt maturity in the fourth quarter.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "source_title": "Netflix Q3 2026 shareholder letter, Exhibit 99.1 to the Form 8-K filed October 20, 2026",
+      "published_date": "2026-10-20"
     },
     {
       "dimension": "economic",
@@ -85,19 +105,9 @@
       "published_date": "2026-10-21"
     },
     {
-      "dimension": "economic",
-      "topic": "earnings",
-      "claim": "Year-over-year revenue growth slowed to 11.8% in the third quarter of 2026 from 17.2% in the third quarter of 2025, and the company said there is investor concern about view-hours growth even though 2026 price-change retention was consistent with prior changes and global and U.S. churn improved year over year.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
-      "source_title": "Netflix Q3 2026 shareholder letter",
-      "published_date": "2026-10-20"
-    },
-    {
       "dimension": "legal",
       "topic": "other",
-      "claim": "Nine-month 2026 operating cash flow included $729 million of non-routine payments for Brazilian non-income tax assessments covering prior periods, and the year-ago third quarter included a $619 million expense for Brazilian non-income tax assessments that did not repeat.",
+      "claim": "Nine-month 2026 operating cash flow included $729 million of non-routine payments for Brazilian non-income tax assessments covering prior periods, and the year-ago quarter included a $619 million expense for Brazilian non-income tax assessments that did not repeat.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
@@ -110,8 +120,8 @@
       "claim": "The fourth-quarter 2026 operating-margin forecast of 26.0% includes about 120 basis points of cost from recently announced headcount reductions, and the full-year 31.5% margin guide includes about 30 basis points from those reductions.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
-      "source_title": "Netflix Q3 2026 shareholder letter",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "source_title": "Netflix Q3 2026 shareholder letter, Exhibit 99.1 to the Form 8-K filed October 20, 2026",
       "published_date": "2026-10-20"
     },
     {
@@ -120,8 +130,8 @@
       "claim": "Netflix said its audience is approaching one billion people, that it secured a new Disney licensing deal covering current and library series and films, and that it will introduce the advertising tier in 15 new countries in 2027, with the first launches in March 2027 covering nine EMEA countries, Colombia, Peru and New Zealand.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
-      "source_title": "Netflix Q3 2026 shareholder letter",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "source_title": "Netflix Q3 2026 shareholder letter, Exhibit 99.1 to the Form 8-K filed October 20, 2026",
       "published_date": "2026-10-20"
     },
     {
@@ -130,14 +140,14 @@
       "claim": "The shareholder letter reports third-quarter free cash flow, defined as operating cash flow minus purchases of property and equipment, of $2,883,513 thousand versus $2,660,455 thousand a year earlier, and nine-month free cash flow of $9,502,756 thousand versus $7,588,746 thousand.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
-      "source_title": "Netflix Q3 2026 shareholder letter",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
+      "source_title": "Netflix Q3 2026 shareholder letter, Exhibit 99.1 to the Form 8-K filed October 20, 2026",
       "published_date": "2026-10-20"
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "Currencies other than the U.S. dollar accounted for 57% of revenue and 30% of operating expenses in the nine months ended September 30, 2026, and third-quarter stock-based compensation was $134 million versus $81 million a year earlier.",
+      "claim": "Currencies other than the U.S. dollar accounted for 57% of revenue and 30% of operating expenses in the nine months ended September 30, 2026, and the company said constant-currency revenue would have been approximately $506 million lower than reported nine-month revenue of $37,684 million. Third-quarter stock-based compensation was $134 million versus $81 million a year earlier.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
@@ -146,8 +156,8 @@
     },
     {
       "dimension": "economic",
-      "topic": "dilution",
-      "claim": "On November 14, 2025 Netflix completed a ten-for-one forward stock split, with the record date of November 10, 2025; per-share figures in the 2026 10-Q are retroactively adjusted, and the split was not a capital raise. Diluted weighted-average shares fell to 4,195,127 thousand in the third quarter of 2026 from 4,340,392 thousand a year earlier.",
+      "topic": "debt",
+      "claim": "Netflix said cash, operating cash flow and access to its revolving credit facility and commercial paper program should be sufficient for the next twelve months and beyond, and it does not consider its unlisted litigation matters material individually or in the aggregate at this time.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
@@ -157,22 +167,28 @@
   ],
   "upcoming_catalysts": [
     {
-      "event": "Fourth-quarter 2026 results against the company forecast of $13,442 million of revenue, $3,500 million of operating income, a 26.0% operating margin and diluted EPS of $0.67.",
+      "event": "Fourth-quarter 2026 results against the forecast table of $13,442 million of revenue, $3,500 million of operating income, a 26.0% operating margin and diluted EPS of $0.67. A company filing announcing the report date was not found.",
       "expected_date": null,
       "date_confidence": "company_guided",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
     },
     {
       "event": "First tranche of advertising-tier launches in March 2027 in nine EMEA countries, Colombia, Peru and New Zealand, part of a 15-country expansion.",
       "expected_date": null,
       "date_confidence": "company_guided",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
     },
     {
       "event": "Approximately $1 billion debt maturity in the fourth quarter of 2026, which the company said the quarter's bond issuance was intended to fund.",
       "expected_date": null,
       "date_confidence": "company_guided",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
+    },
+    {
+      "event": "Real-estate transaction expected to close in the fourth quarter of 2026, cited as the primary reason 2026 free-cash-flow guidance was cut to about $12.0 billion.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm"
     }
   ],
   "policy_links": [
@@ -192,7 +208,7 @@
     {
       "risk": "2026 advertising revenue is now expected at about $2.7 billion, about $300 million below the prior approximately $3 billion outlook, because ad-product capabilities are rolling out more slowly than planned.",
       "severity": "medium",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
       "published_date": "2026-10-20"
     },
     {
@@ -202,9 +218,9 @@
       "published_date": "2026-10-21"
     },
     {
-      "risk": "Revenue growth decelerated to 11.8% from 17.2% a year earlier, and management acknowledged investor concern about view-hours growth.",
+      "risk": "The forecast table shows third-quarter revenue growth of 11.8% versus 17.2% a year earlier, management said the margin beat was primarily expense timing, and management acknowledged investor concern about view-hours growth.",
       "severity": "medium",
-      "source_url": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000290/ex991_q326.htm",
       "published_date": "2026-10-20"
     },
     {
@@ -214,7 +230,7 @@
       "published_date": "2026-10-21"
     },
     {
-      "risk": "Fifty-seven percent of nine-month revenue was denominated in currencies other than the U.S. dollar.",
+      "risk": "Fifty-seven percent of nine-month revenue was denominated in currencies other than the U.S. dollar, and constant-currency revenue would have been about $506 million lower than reported.",
       "severity": "low",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm",
       "published_date": "2026-10-21"
@@ -222,5 +238,5 @@
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "No equity offering, ATM or convertible issuance was found in the Q3 2026 10-Q. The November 14, 2025 ten-for-one split did not raise capital and share counts in the filing are split-adjusted. The shareholder-letter prose says fourth-quarter revenue growth of 12%, while the forecast table shows $13,442 million and 11.5% growth; the table figures are used here. Membership totals are not disclosed. The third-quarter margin beat was attributed to expense timing. The $2.8 billion WBD termination fee inflates nine-month net income and operating cash flow. The letter's approximate $1 billion bond and maturity figures are consistent with the 10-Q proceeds from issuance of debt of $992,550 thousand. No going-concern language was found."
+  "notes": "No equity offering, at-the-market program or convertible issuance was found in the third-quarter 2026 10-Q. The cash-flow statement shows $183.964 million of proceeds from issuance of common stock for the nine months, consistent with employee equity activity rather than a described capital raise, so it is not listed as a dilution event. The November 14, 2025 ten-for-one split falls outside the trailing twelve months ending December 2, 2026; the 10-Q says per-share figures are retroactively adjusted. The shareholder-letter prose says fourth-quarter revenue growth of 12%, while the forecast table shows $13,442 million and 11.5% growth; the table is used here. Membership totals are not disclosed. The nine EMEA advertising countries are not named in the letter. The $2.8 billion Warner Bros. Discovery termination fee is included in nine-month interest and other income and inflates that comparison. The letter's approximate $1 billion bond and maturity figures sit beside the 10-Q's $992,550 thousand of debt-issuance proceeds. No company filing located in this pass announces the fourth-quarter earnings date. No going-concern language was found, and the company said liquidity is sufficient for the next twelve months and beyond."
 }

@@ -1,244 +1,282 @@
 {
   "ticker": "NBIS",
   "company": "Nebius Group N.V.",
-  "researched_at": "2026-11-13T17:08:00Z",
-  "agent_id": "research-agent-g",
+  "researched_at": "2026-12-02T15:58:00Z",
+  "agent_id": "research-agent-c",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Third-quarter 2026 revenue was $980.8 million, up 571% from $146.1 million a year earlier and 68% from the second quarter; Nebius AI cloud revenue was $973.8 million, up 643%, and about 99% of group revenue.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
-      "source_title": "Nebius Group Q3 2026 letter to shareholders (Form 6-K Exhibit 99.2)",
-      "published_date": "2026-11-12"
-    },
-    {
-      "dimension": "economic",
-      "topic": "earnings",
-      "claim": "Income from operations was $50.4 million in the third quarter of 2026, versus a $130.2 million operating loss a year earlier. Group adjusted EBITDA was $465.8 million, and Nebius AI cloud adjusted EBITDA was $518.2 million.",
+      "claim": "Third-quarter 2026 revenue was $980.8 million, up 571% from $146.1 million, and nine-month revenue was $1,962.1 million, up 549% from $302.1 million; Nebius AI cloud revenue was $973.8 million in the quarter, up 643%, and about 99% of group revenue.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d1.htm",
-      "source_title": "Nebius Group operating and financial review for the quarter ended September 30, 2026",
+      "source_title": "Nebius Group Q3 2026 operating and financial review, Exhibit 99.1 to Form 6-K",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Net loss from continuing operations was $37.5 million in the third quarter of 2026, compared with a $119.6 million loss a year earlier; interest expense was $112.5 million and induced conversion expense was $49.5 million.",
+      "claim": "AI cloud revenue included $325.1 million of strategic-partnership revenue in the third quarter and $409.1 million in the nine months, and management said that revenue is non-recurring and that its timing and amount are hard to predict.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d1.htm",
-      "source_title": "Nebius Group operating and financial review for the quarter ended September 30, 2026",
+      "source_title": "Nebius Group Q3 2026 operating and financial review, Exhibit 99.1 to Form 6-K",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Nine-month 2026 net income from continuing operations was $393.3 million and included a $780.6 million gain from revaluation of the ClickHouse equity investment; that gain was zero in the third quarter, so the quarterly result was a loss even though the year-to-date result was a profit.",
+      "claim": "The quarter produced operating income of $50.4 million, but interest expense of $112.5 million and a $49.5 million induced-conversion expense left a net loss of $37.5 million, or $0.13 per share.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Nebius AI cloud revenue in the third quarter included $325.1 million from strategic partnerships, which management says are non-recurring and hard to predict in timing and amount; there was no partnership revenue in the year-earlier quarter.",
+      "claim": "For the nine months, the operating loss was $253.5 million and net income of $393.3 million included a $780.6 million non-cash gain that marked the ClickHouse stake from $737.1 million to $1,517.7 million after ClickHouse's January 16, 2026 Series D.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d1.htm",
-      "source_title": "Nebius Group operating and financial review for the quarter ended September 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Extending server and network useful lives from four years to five years, applied prospectively on January 1, 2026, reduced nine-month depreciation by $129.2 million and increased nine-month net income by $113.6 million, and it lowered third-quarter depreciation by $43.1 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Group adjusted EBITDA was $465.8 million in the quarter, and the AI cloud business generated adjusted EBITDA of $518.2 million at a 53.2% margin; adjusted EBITDA excludes depreciation, share-based pay, interest, the ClickHouse gain, and the induced-conversion expense.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "backlog",
-      "claim": "Remaining performance obligations were $38.7 billion at the end of September 2026, up 3% from $37.5 billion at the end of June, and customers committed more than $12 billion of contract value since the start of the third quarter.",
+      "claim": "Remaining performance obligations were $38.7 billion at the end of September, up from $37.5 billion at the end of June, while reported ARR of $6.4 billion was up 113% from the $3.0 billion reported at the end of June and management said ARR is no longer the right measure because it annualizes one month.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
-      "source_title": "Nebius Group Q3 2026 letter to shareholders (Form 6-K Exhibit 99.2)",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "Nebius cut its 2026 outlook to the low end of the $3.0–$3.4 billion revenue range because some third-party capacity slipped into the first half of 2027, raised expected 2026 capital expenditure to about $27 billion from a prior $20–$25 billion range, and moved the ARR target from $7–$9 billion by December to more than $7 billion in February.",
+      "claim": "Nebius cut 2026 expectations to the low end of its $3.0 billion to $3.4 billion revenue range because some third-party capacity moved into the first half of 2027, left the adjusted EBITDA margin outlook at about 40%, raised capital-expenditure guidance to about $27 billion from a $20 billion to $25 billion range, and moved the $7 billion to $9 billion December ARR target to ARR above $7 billion for the month of February.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
-      "source_title": "Nebius Group Q3 2026 letter to shareholders (Form 6-K Exhibit 99.2)",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "The initial 2027 outlook is revenue of $12–$13 billion, pre-tax breakeven in the fourth quarter of 2027 after financing costs, and capital expenditure of $40–$45 billion, of which prepayments and asset-backed financing of investment-grade contracts are expected to cover 75–85%.",
+      "claim": "The initial 2027 outlook is revenue of $12 billion to $13 billion, pre-tax breakeven in the fourth quarter of 2027 after financing costs and five-year compute depreciation, and capital expenditure of $40 billion to $45 billion, of which management expects prepayments and investment-grade asset-backed financing plus the balance sheet to cover 75% to 85%.",
       "evidence_type": "verified",
-      "sentiment": "positive",
+      "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
-      "source_title": "Nebius Group Q3 2026 letter to shareholders (Form 6-K Exhibit 99.2)",
-      "published_date": "2026-11-12"
-    },
-    {
-      "dimension": "technological",
-      "topic": "contract",
-      "claim": "On September 8, 2025, Nebius Inc. agreed to give Microsoft dedicated GPU infrastructure at a new Vineland, New Jersey data center over five years; subject to deployment and availability, total contract value is about $17.4 billion through 2031, or about $19.4 billion if Microsoft takes additional services or capacity.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465925088312/tm2525580d1_6k.htm",
-      "source_title": "Nebius Group Form 6-K announcing the Microsoft GPU capacity agreement",
-      "published_date": "2025-09-08"
-    },
-    {
-      "dimension": "technological",
-      "topic": "capacity",
-      "claim": "Nebius now expects to have delivered more than half of the New Jersey capacity contracted with Microsoft by year-end 2026, with the remaining tranches reset to the second quarter of 2027 after DataOne began retiring temporary generation ahead of permanent power.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
-      "source_title": "Nebius Group Q3 2026 letter to shareholders (Form 6-K Exhibit 99.2)",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "In the third quarter of 2026, Customer E, Customer D, and Customer C accounted for 33%, 22%, and 15% of revenue, respectively, and at September 30, 2026 Customer D accounted for 75% of accounts receivable, which had risen to $4.040 billion from $720.3 million at December 31, 2025.",
+      "claim": "Three customers accounted for 33%, 22%, and 15% of third-quarter revenue and for 21%, 21%, and 20% of nine-month revenue, and at September 30, 2026 Customer D was 75% of accounts receivable and Customer E was 10%.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "contract",
+      "claim": "Prepayments on agreements signed in the third quarter covered more than 100% of the associated capital expenditure, up from 50% to 60% in the second quarter, payback on comparable one- to three-year deals improved to 1 year and 7 months from 1 year and 10 months, and annual contract value per megawatt exceeded $25 million, with prices up more than 20% per GPU-hour from the prior quarter.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "Nebius said it had more than 4 gigawatts of contracted power and still expects 5 gigawatts by year-end 2026, including a Missouri site now at 1.1 gigawatts after a 300 megawatt expansion, and that owned sites should supply most capacity brought online from 2027.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "In New Jersey, Nebius expects to have delivered more than half of the capacity contracted with Microsoft by year-end 2026, with the remaining tranches moved to the second quarter of 2027 after DataOne began retiring temporary generation ahead of the switch to permanent power and Bloom Energy fuel cells.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026 cash and cash equivalents were $7,425.6 million, current and non-current deferred revenue were $1,445.5 million and $7,963.7 million, and property and equipment, net, was $19,341.9 million, up from $5,553.3 million at December 31, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Debt had a carrying amount of $14,162.8 million and a principal-amount column of $16,478.0 million at September 30, 2026, the fair value of the convertible notes was $19,122.8 million, and the stack includes a $773.3 million secured term loan at one-month SOFR plus 2.50% that was in compliance with a 1.15-to-1 debt-service covenant.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "Under the ATM program for up to 25,000,000 Class A shares, Nebius sold 4,633,800 shares in the third quarter at a $229.14 weighted-average price for $1,048.5 million of net proceeds, and 17,363,293 shares over nine months for $3,859.6 million of net proceeds, leaving 7,636,707 shares available at September 30, 2026.",
+      "claim": "Nebius issued $4.34 billion of convertible notes on March 20, 2026, including $2.59 billion of 1.25% notes due 2031 at a conversion price of about $183.22 and $1.75 billion of 2.625% notes due 2033 at about $180.31, and on August 24, 2026 issued $5.75 billion more, including $3.45 billion of 0.50% notes due February 15, 2030 at about $313.46 and $2.30 billion of 4.50% notes due February 15, 2034 at about $324.65, while exchanging $800 million original principal of the June 2029 and June 2031 notes for 15,770,124 Class A shares and recording a $49.5 million induced-conversion expense.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
-      "published_date": "2026-11-12"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "On August 24, 2026 Nebius completed a $5.75 billion convertible offering, $3.45 billion of 0.50% notes due February 2030 convertible at about $313.46 per share and $2.30 billion of 4.50% notes due February 2034 convertible at about $324.65 per share; total debt principal outstanding at September 30, 2026 was $16.478 billion, with a carrying amount of $14.163 billion.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "In August 2026 Nebius delivered 15,770,124 Class A shares in exchange for $800.0 million of original principal amount of the June 2029 and June 2031 convertible notes, and on March 11, 2026 it issued NVIDIA pre-funded warrants for 21,065,936 Class A shares for $2.0 billion of gross proceeds at a $0.0001 exercise price.",
+      "claim": "Under an ATM program for up to 25,000,000 Class A shares that started selling in May 2026, Nebius sold 17,363,293 shares in the nine months ended September 30, 2026 at a $225.10 weighted-average price for $3,859.6 million of net proceeds, including 4,633,800 shares in the third quarter at $229.14 for $1,048.5 million net, and 7,636,707 shares remained available.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On March 11, 2026 Nebius agreed to issue NVIDIA pre-funded warrants for 21,065,936 Class A shares for $2.0 billion of gross proceeds at an exercise price of $0.0001, and those shares are included in basic earnings per share.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "On October 17, 2026 Nebius, Nebius Inc., and Nebius B.V. entered a bridge facility with Citibank for a $3.5 billion senior secured term loan to finance GPU-infrastructure buildout and general corporate purposes, maturing October 16, 2027, at Term SOFR plus a margin starting at 2.75% and stepping up to 3.50%, secured by substantially all of each borrower's assets and subject to a minimum liquidity covenant.",
+      "claim": "After the quarter, the shareholder letter said Nebius had put in place a $3.5 billion senior secured facility with Citi in October 2026, which is not included in the September 30 debt balance.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm",
-      "source_title": "Nebius Group Form 6-K on the $3.5 billion Citibank bridge facility",
-      "published_date": "2026-10-22"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "Cash and cash equivalents were $7,425.6 million at September 30, 2026. For the nine months, continuing operations provided $4,231.1 million of cash, including a $7,829.0 million increase in deferred revenue; investing activities used $15,924.0 million, including $15,430.7 million of property and equipment purchases; and financing activities provided $16,618.0 million.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
-      "published_date": "2026-11-12"
-    },
-    {
-      "dimension": "legal",
-      "topic": "other",
-      "claim": "Nebius subsidiaries are defendants in, or have received notice of, U.S. proceedings over zoning, permitting, and environmental compliance of data-center sites; management says a loss is reasonably possible but, because the matters are early, cannot estimate the loss or range of loss.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "source_title": "Nebius Group letter to shareholders, Q3 2026, Exhibit 99.2",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "political",
       "topic": "governance",
-      "claim": "At September 30, 2026, 33,305,053 Class B shares with ten votes each were outstanding against 259,597,352 Class A shares with one vote each, so Class B holders control a majority of votes.",
-      "evidence_type": "analyst_judgment",
+      "claim": "Class B shares carry ten votes each and Class A shares carry one; at September 30, 2026, 33,305,053 Class B shares and 259,597,352 Class A shares were outstanding, compared with 219,465,088 Class A shares at December 31, 2025.",
+      "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "source_title": "Nebius Group unaudited condensed consolidated financial statements, September 30, 2026",
+      "source_title": "Nebius Group unaudited condensed consolidated financial statements, Exhibit 99.2 to Form 6-K",
       "published_date": "2026-11-12"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Company now expects ARR to exceed $7 billion for the month of February 2027, about two months later than the prior December target, before New Jersey is at full capacity.",
-      "expected_date": null,
+      "event": "2026 revenue at the low end of the $3.0 billion to $3.4 billion range, adjusted EBITDA margin around 40%, and capital expenditure of about $27 billion",
+      "expected_date": "2026-12-31",
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     {
-      "event": "Remaining Microsoft capacity tranches in New Jersey are scheduled for the second quarter of 2027.",
-      "expected_date": null,
+      "event": "Contracted power of 5 gigawatts by year-end 2026, from more than 4 gigawatts disclosed with the third-quarter results",
+      "expected_date": "2026-12-31",
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     {
-      "event": "Initial 2027 outlook calls for pre-tax breakeven in the fourth quarter of 2027 and $12–$13 billion of revenue.",
-      "expected_date": null,
+      "event": "ARR above $7 billion for the month of February 2027, the revised timing of the prior December 2026 target, before New Jersey is at full capacity",
+      "expected_date": "2027-02-28",
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     {
-      "event": "$3.5 billion Citibank senior secured bridge facility matures.",
-      "expected_date": "2027-10-16",
-      "date_confidence": "confirmed",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm"
+      "event": "Remaining New Jersey capacity contracted with Microsoft, now scheduled for the second quarter of 2027",
+      "expected_date": "2027-06-30",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
+    },
+    {
+      "event": "Initial 2027 outlook of $12 billion to $13 billion of revenue, pre-tax breakeven in the fourth quarter, and $40 billion to $45 billion of capital expenditure",
+      "expected_date": "2027-12-31",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     }
   ],
   "policy_links": [],
   "key_risks": [
     {
-      "risk": "Three customers were 70% of third-quarter revenue and one customer was 75% of $4.040 billion of accounts receivable, so a delay or nonpayment by a large counterparty would hit reported revenue and cash collection.",
+      "risk": "Three customers represented 33%, 22%, and 15% of third-quarter revenue, and one customer was 75% of accounts receivable at September 30, 2026.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
       "published_date": "2026-11-12"
     },
     {
-      "risk": "Debt principal was $16.478 billion at September 30, 2026, and the company then entered a $3.5 billion secured bridge maturing October 16, 2027, while 2027 capital expenditure is guided at $40–$45 billion.",
+      "risk": "Third-party capacity slipped into the first half of 2027, 2026 revenue guidance was taken to the low end of the range, and the remaining Microsoft-contracted New Jersey tranches are now scheduled for the second quarter of 2027.",
       "severity": "high",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm",
-      "published_date": "2026-10-22"
-    },
-    {
-      "risk": "The ATM, the August convertible exchange, and the NVIDIA pre-funded warrants have already issued or committed tens of millions of Class A shares, and 7.6 million ATM shares remained available.",
-      "severity": "high",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
-      "published_date": "2026-11-12"
-    },
-    {
-      "risk": "Part of the Microsoft New Jersey deployment slipped to the second quarter of 2027, and 2026 revenue guidance was moved to the low end of the prior range because other third-party capacity also slipped.",
-      "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
       "published_date": "2026-11-12"
     },
     {
-      "risk": "U.S. zoning, permitting, and environmental claims over data-center sites are reasonably possible losses that management cannot yet quantify.",
+      "risk": "Management guided to about $27 billion of 2026 capital expenditure and $40 billion to $45 billion in 2027, after issuing $5.75 billion of convertible notes in August and adding a $3.5 billion secured Citi facility in October.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Holders were diluted by 17.4 million ATM shares, 21.1 million NVIDIA pre-funded warrants, 15.8 million shares issued in a convertible exchange, and more than $10 billion of new convertible principal in March and August 2026, with 7.6 million ATM shares still available.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Strategic-partnership revenue of $325.1 million in the third quarter is non-recurring, and management said the timing and amount of further partnership revenue are hard to predict.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d1.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Nine-month GAAP net income of $393.3 million included a $780.6 million ClickHouse revaluation, and extending asset lives from four years to five years added $113.6 million to that net income.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Class B shares have ten votes each, and 33,305,053 Class B shares were outstanding against 259,597,352 Class A shares at September 30, 2026.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm",
       "published_date": "2026-11-12"
@@ -246,26 +284,26 @@
   ],
   "dilution_events_last_12m": [
     {
-      "description": "ATM sales of 17,363,293 Class A shares during the nine months ended September 30, 2026, including 4,633,800 shares in the third quarter, for net proceeds of $3,859.6 million and $1,048.5 million, respectively; 7,636,707 shares remained available under the 25,000,000-share program.",
-      "date": "2026-09-30",
+      "description": "NVIDIA pre-funded warrants for 21,065,936 Class A shares issued for $2.0 billion gross proceeds at a $0.0001 exercise price; the shares are included in basic EPS.",
+      "date": "2026-03-11",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     {
-      "description": "August 24, 2026 issuance of $5.75 billion original principal of convertible notes: $3.45 billion 0.50% notes due February 2030 at an initial conversion price of about $313.46 and $2.30 billion 4.50% notes due February 2034 at about $324.65.",
+      "description": "Rule 144A convertible notes with $4.34 billion original principal: $2.59 billion 1.25% notes due 2031, initial conversion price about $183.22, and $1.75 billion 2.625% notes due 2033, initial conversion price about $180.31. Both series accrete to 120% of original principal at maturity.",
+      "date": "2026-03-20",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
+    },
+    {
+      "description": "Rule 144A convertible notes with $5.75 billion original principal and $5,678.1 million net proceeds: $3.45 billion 0.50% notes due February 15, 2030, conversion price about $313.46, accreting to 110% of principal, and $2.30 billion 4.50% notes due February 15, 2034, conversion price about $324.65, accreting to 125%. Concurrently, $400 million original principal of each of the June 2029 and June 2031 notes ($800 million combined) was exchanged for 15,770,124 Class A shares, with a $49.5 million induced-conversion expense.",
       "date": "2026-08-24",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     {
-      "description": "August 2026 exchange of $800.0 million original principal of the June 2029 and June 2031 convertible notes for 15,770,124 Class A shares, with $49.5 million of induced conversion expense.",
+      "description": "ATM program established in November 2025 for up to 25,000,000 Class A shares. In the nine months ended September 30, 2026 the company sold 17,363,293 shares at a $225.10 weighted-average price for $3,859.6 million net, including 4,633,800 third-quarter shares at $229.14 for $1,048.5 million net. Shares were delivered from treasury. 7,636,707 shares remained available on September 30, 2026.",
       "date": null,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
-    },
-    {
-      "description": "March 11, 2026 NVIDIA pre-funded warrants to purchase 21,065,936 Class A shares for $2.0 billion gross proceeds at an exercise price of $0.0001 per share.",
-      "date": "2026-03-11",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "The September 30, 2026 financial statements are prepared on a going-concern basis and do not describe substantial doubt. Cash was $7.4 billion, but nine-month property and equipment purchases of $15.4 billion were funded by convertible notes, the ATM, the NVIDIA warrants, and customer deferred revenue, which rose $7.8 billion. The Citibank 6-K authorizes a $3.5 billion facility; it does not state how much was drawn by November 12, 2026. The debt-table principal of $16.478 billion includes accreted maturity principal on the August 2026 notes, which were issued at $5.75 billion original principal. No government appropriation tying a statute to Nebius revenue was verified. The Microsoft agreement was signed September 8, 2025, outside the trailing twelve months, and is included because the November 2026 letter updates its delivery schedule. Class B voting control is computed from the disclosed share counts and 10-vote right."
+  "notes": "The September 30, 2026 financial statements say they were prepared assuming the group will continue as a going concern. That is the standard basis of presentation; they do not disclose substantial doubt. No material-weakness disclosure was found in the Q3 6-K. Customers A through E are not named, so the 33%, 22%, and 15% revenue shares are not attributed here to Microsoft or Meta. Microsoft is named only for the New Jersey capacity schedule. The debt table's principal column is higher than the stated original principal of the accreting converts; claims use the narrative original principal, the $14,162.8 million carrying amount, and the $19,122.8 million convertible fair value. The note-exchange sentence in the HTML filing ends at '$175.0 million in aggregate' without a clear remainder clause, so remaining June-note principal is not restated beyond the debt table. The October Citi facility appears in the shareholder letter and was not on the September 30 balance sheet. TripleTen revenue fell 44% to $9.0 million and is not material to group revenue. No statute in the filings was found that ties a specific government policy to Nebius revenue. The shareholder letter's reported ClickHouse Series D valuation of about $15 billion is described as reported by others; the verified figure used here is Nebius's $1,517.7 million carrying value."
 }
