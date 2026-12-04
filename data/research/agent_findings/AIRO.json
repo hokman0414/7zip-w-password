@@ -1,0 +1,270 @@
+{
+  "ticker": "AIRO",
+  "company": "AIRO Group Holdings, Inc.",
+  "researched_at": "2026-12-04T13:16:00Z",
+  "agent_id": "research-agent-b",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 revenue was $17.510 million, up 178.6% from $6.284 million, of which Drones contributed $15.338 million versus $3.145 million a year earlier; gross margin was 56.5% versus 44.4%, while the Drones gross margin fell to 61.0% from 66.1%.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 operating loss was $13.133 million and net loss was $11.997 million, or $0.38 per share, compared with a net loss of $7.963 million a year earlier; Adjusted EBITDA was negative $7.518 million versus negative $8.045 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "AIRO reiterated full-year 2026 revenue growth of 15% to 25% and said it now expects growth at the lower end of that range, and it reiterated full-year 2026 Adjusted EBITDA in the negative mid- to high-teens of millions of dollars.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investor.theairogroup.com/news/news-details/2026/AIRO-Reports-Third-Quarter-2026-Results/default.aspx",
+      "source_title": "AIRO Reports Third Quarter 2026 Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "military",
+      "topic": "backlog",
+      "claim": "Drone backlog, including U.S. opportunities, was approximately $200 million as of November 5, 2026, and the company expects the majority to convert to revenue over the next 12 months; the total opportunity pipeline was approximately $1.5 billion.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investor.theairogroup.com/news/news-details/2026/AIRO-Reports-Third-Quarter-2026-Results/default.aspx",
+      "source_title": "AIRO Reports Third Quarter 2026 Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "military",
+      "topic": "backlog",
+      "claim": "AIRO defines drone backlog to include purchase orders, definitive agreements, high-probability conversions, and NATO orders for which funds are allocated but no definitive agreement has been executed, and it said that beginning with Q3 2026 the figure includes U.S. backlog that prior quarters excluded.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investor.theairogroup.com/news/news-details/2026/AIRO-Reports-Third-Quarter-2026-Results/default.aspx",
+      "source_title": "AIRO Reports Third Quarter 2026 Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "military",
+      "topic": "customer",
+      "claim": "For the nine months ended September 30, 2026, Drones revenue was $62.882 million, of which $62.514 million was in Europe and $30,000 was in the United States; consolidated U.S. revenue was $5.231 million of $69.591 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "military",
+      "topic": "customer",
+      "claim": "Q3 Avionics revenue fell to $1.124 million from $1.530 million and Training revenue fell to $1.048 million from $1.609 million; management attributed the declines to lower demand and fewer task orders, and said 2026 IDIQ awards were delayed and some were lost because the Training segment lacked sufficient aircraft.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "military",
+      "topic": "contract",
+      "claim": "On November 2, 2026 AIRO announced a first U.S. government order for RQ-35 and RQ-70 unmanned aircraft, following the July 2026 addition of the RQ-35 to the DCMA Blue UAS list; the release does not state the contract value, quantity, agency, or delivery date.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investor.theairogroup.com/news/news-details/2026/AIRO-Announces-First-U-S--Sale-of-RQ-35-and-RQ-70-Unmanned-Aircraft-Systems/default.aspx",
+      "source_title": "AIRO Announces First U.S. Sale of RQ-35 and RQ-70 Unmanned Aircraft Systems",
+      "published_date": "2026-11-02"
+    },
+    {
+      "dimension": "military",
+      "topic": "contract",
+      "claim": "In September 2026 AIRO was invited to participate in Phase 2.5 of the Department of War Drone Dominance Program as one of 17 companies selected for drone evaluations; the 10-Q describes an evaluation invitation, not a production award.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "Management concluded that disclosure controls were not effective as of September 30, 2026 because material weaknesses in internal control over financial reporting, identified for the years ended December 31, 2025 and 2024 and tied to technical-accounting review and staffing, had not been remediated.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash was $37.818 million at September 30, 2026, down from $74.358 million at December 31, 2025, current debt was $1.166 million with no long-term debt, and management said cash of $37.8 million and working capital of $50.7 million are sufficient for at least the next 12 months.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Net cash used in operating activities was $27.1 million for the nine months ended September 30, 2026, on a net loss of $29.444 million, including a $7.3 million inventory increase.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "Electric Air Mobility revenue was zero in both Q3 and the first nine months of 2026, while goodwill assigned to that segment remained $434.347 million of $567.447 million total goodwill; the company said no interim impairment trigger was identified and that it anticipates certification of a 33% downscaled cargo eVTOL under drone rules as early as 2027, subject to funding.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "legal",
+      "topic": "contract",
+      "claim": "The November 13, 2025 joint-venture agreement with Nord Drone Group, a Ukrainian company, to form a 50/50 munitions-drone venture would terminate, unless revised, if closing did not occur by November 30, 2026; the November 12, 2026 10-Q said closing still required ancillary agreements and regulatory approval and listed Ukraine conflict, export-control, and sanctions risk.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "social",
+      "topic": "governance",
+      "claim": "Director Edvard Per Erik Svehag indirectly owns about 60% of Dangroup, which is paid 20% of Sky-Watch EBITDA under an incentive agreement amended in June 2026; the fiscal 2025 incentive of $6.1 million was paid in June 2026, and the company also agreed to pay Dangroup DKK 1.3 million, about $0.2 million, by December 15, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "The nine-month 2026 equity rollforward shows no common-stock offering, only RSU vesting of 481,000 shares; 0.3 million IPO underwriter warrants at $11.00 and 0.1 million Jaunt warrants at $16.83 remained outstanding, and the 2025 equity plan reserve automatically increased by 0.9 million shares on January 1, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "source_title": "AIRO Group Holdings Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Payment of about $0.2 million (DKK 1.3 million) to Dangroup under the June 2026 incentive-agreement amendment",
+      "expected_date": "2026-12-15",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm"
+    },
+    {
+      "event": "Conversion of the majority of the approximately $200 million drone backlog, including U.S. opportunities, into revenue",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://investor.theairogroup.com/news/news-details/2026/AIRO-Reports-Third-Quarter-2026-Results/default.aspx"
+    },
+    {
+      "event": "Possible certification of the 33% downscaled cargo eVTOL under drone rules",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm"
+    },
+    {
+      "event": "Full-year 2026 results against revenue growth guided to the low end of 15% to 25% and Adjusted EBITDA in the negative mid- to high-teens of millions",
+      "expected_date": null,
+      "date_confidence": "unknown",
+      "source_url": "https://investor.theairogroup.com/news/news-details/2026/AIRO-Reports-Third-Quarter-2026-Results/default.aspx"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "DCMA Blue UAS list clearance for the RQ-35",
+      "stage": "implementation",
+      "industry": "military drones",
+      "bottleneck": "U.S. government cybersecurity and supply-chain clearance required before procurement",
+      "revenue_mechanism": "The July 2026 Blue UAS listing cleared the RQ-35 for U.S. government procurement, and AIRO announced a first U.S. government RQ-35 and RQ-70 order on November 2, 2026",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://investor.theairogroup.com/news/news-details/2026/AIRO-Announces-First-U-S--Sale-of-RQ-35-and-RQ-70-Unmanned-Aircraft-Systems/default.aspx",
+      "published_date": "2026-11-02"
+    },
+    {
+      "country": "United States",
+      "policy": "Department of War Drone Dominance Program Phase 2.5 evaluation",
+      "stage": "implementation",
+      "industry": "military drones",
+      "bottleneck": "Selection is an evaluation slot among 17 companies, not a disclosed production contract",
+      "revenue_mechanism": "Participation could lead to later U.S. procurement; the 10-Q does not tie Phase 2.5 to a booked order or revenue",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "country": "Canada",
+      "policy": "Canada Defense Drone Initiative Marketplace supplier qualification for Jaunt Air Mobility Canada",
+      "stage": "implementation",
+      "industry": "autonomous aircraft",
+      "bottleneck": "Qualification gives a right to compete, not a funded order",
+      "revenue_mechanism": "The 10-Q says the October 2026 selection provides an opportunity to participate in Canadian defense procurement; Electric Air Mobility revenue was zero through September 30, 2026",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Nine-month drone revenue was $62.514 million in Europe and $30,000 in the United States, and sales are generally made on purchase orders without long-term customer commitments",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Unremediated material weaknesses left disclosure controls ineffective as of September 30, 2026",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Cash fell from $74.358 million at year-end 2025 to $37.818 million, and operating cash use was $27.1 million in nine months, while management still says liquidity covers 12 months",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Electric Air Mobility has $434.347 million of goodwill and no revenue, and certification of the scaled cargo aircraft is guided only as early as 2027 and is subject to funding",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "The Nord-Drone munitions joint venture, if not closed or extended by November 30, 2026, terminates, and the disclosed structure carries Ukraine conflict, export-control, and sanctions risk",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Training IDIQ awards were delayed and some were lost in 2026 for lack of aircraft, and Avionics revenue declined on lower demand and pricing concessions",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1927958/000149315226051387/form10-q.htm",
+      "published_date": "2026-11-12"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "No going-concern language was found. The November 12, 2026 Form 10-Q says cash and the current operating plan are sufficient for at least 12 months. The September 2025 follow-on sale of 4.830 million shares for $82.562 million net of $6.793 million of offering costs, and the 2025 IPO, fall outside the trailing 12 months, so dilution_events_last_12m is empty. The 2026 equity rollforward shows RSU vesting only. Underwriter warrants for 0.3 million shares at $11.00 became exercisable December 12, 2025 and remained outstanding. The Nord-Drone outside date of November 30, 2026 had passed by this research date; the last company disclosure, the November 12 10-Q, said the agreement terminates unless revised if closing did not occur by then, and no later company statement that the venture closed or was extended was found, so the outcome is unverified. The November 2, 2026 U.S. order release omits value, quantity, agency, and delivery date. Drone backlog includes high-probability items and uncontracted funded NATO allocations, and Q3 2026 is the first quarter that includes U.S. opportunities. The company said it is not party to any material legal proceeding. Q3 accounts receivable declined $29.6 million per the earnings release, while the nine-month cash-flow statement shows a $4.7 million accounts-receivable increase; both can be true and were not treated as a conflict."
+}

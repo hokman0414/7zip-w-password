@@ -1,0 +1,270 @@
+{
+  "ticker": "CRON",
+  "company": "Cronos Group Inc.",
+  "researched_at": "2026-12-04T13:16:36Z",
+  "agent_id": "research-agent-c",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 net revenue was $63.450 million, up 75% from $36.339 million in Q3 2025, and the company said net revenue rose 73% year over year on an organic, constant-currency basis.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000074/pressreleaseq32026qformat.htm",
+      "source_title": "Cronos Group Inc. Q3 2026 earnings press release (Form 8-K Exhibit 99.1)",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 gross profit was $32.283 million, a 50.9% gross margin, and Adjusted EBITDA was $17.076 million, compared with $5.677 million in Q3 2025.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000074/pressreleaseq32026qformat.htm",
+      "source_title": "Cronos Group Inc. Q3 2026 earnings press release (Form 8-K Exhibit 99.1)",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Q3 2026 net revenue was $35.133 million in Canada, $15.088 million in Israel, and $13.229 million in other countries, versus $23.132 million, $11.353 million, and $1.854 million in Q3 2025.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Cronos Israel posted an eleventh consecutive quarter of record net revenue in Q3 2026, with net revenue up 33% year over year, or 19% on a constant-currency basis, and the company said international net revenue excluding Israel rose 614%, led by Germany.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000074/pressreleaseq32026qformat.htm",
+      "source_title": "Cronos Group Inc. Q3 2026 earnings press release (Form 8-K Exhibit 99.1)",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "product",
+      "claim": "The company said Spinach remained Canada's No. 2 cannabis brand in Q3 2026 with 6.3% national retail dollar share, No. 1 in edibles for a ninth quarter at 21.8% share and No. 1 in vapes for a third quarter at 11.4% share, while Spinach retail sales rose 41% against 1% nationwide cannabis retail growth, citing Hifyre.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000074/pressreleaseq32026qformat.htm",
+      "source_title": "Cronos Group Inc. Q3 2026 earnings press release (Form 8-K Exhibit 99.1)",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "At September 30, 2026, cash and cash equivalents, restricted cash, short-term investments, and non-current interest-bearing deposits totaled $840.629 million, and net cash from operating activities for the first nine months of 2026 was $69.244 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Cronos repurchased 15,457,716 common shares for $42.268 million in the first nine months of 2026, including 3,203,846 shares for $9.410 million in Q3, under a program of up to $50 million that runs from May 14, 2026 to May 13, 2027, and 366,471,299 common shares were outstanding as of November 2, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "On October 15, 2026, Cronos acquired 100% of CanAdelaar B.V., one of ten licensed growers in the Dutch Controlled Cannabis Supply Chain Experiment, for a €57.5 million base price, of which about €42.5 million was paid at closing, plus a cash earnout of 0.5 times CanAdelaar's normalized EBITDA in each of 2026 and 2027.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "environmental",
+      "topic": "other",
+      "claim": "At the CanAdelaar closing, Cronos waived the condition that a final Bibob review by the Dutch Minister of Health, Welfare and Sport be complete, and the parties treated a proposed but not yet imposed €12.5 million DCMR odor-nuisance penalty as indebtedness deducted from the cash paid at closing.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000061/cron-20261015.htm",
+      "source_title": "Cronos Group Inc. Form 8-K reporting the CanAdelaar acquisition",
+      "published_date": "2026-10-15"
+    },
+    {
+      "dimension": "legal",
+      "topic": "policy",
+      "claim": "On August 5, 2026, Israel's Trade Levies Commissioner notified Cronos of a new anti-dumping investigation into medical cannabis imports from Canada, after a June 29, 2026 investigation that cited a prima facie dumping margin of about 125% was terminated on July 28, 2026 on procedural grounds, and the company said it cannot predict whether a duty will be imposed.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 net income was $17.826 million, down from $28.321 million in Q3 2025, when foreign-currency gain was $19.785 million versus a $0.230 million foreign-currency loss in Q3 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Nine-month 2026 net income of $69.200 million included a $33.688 million foreign-currency gain, and Q3 2026 interest income was $9.241 million against operating income of $9.026 million, down from interest income of $11.742 million in Q3 2025.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "Q3 2026 inventory write-downs were $1.642 million, up from $0.506 million in Q3 2025.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "political",
+      "topic": "governance",
+      "claim": "Altria Group, Inc. reported an approximate 42.6% ownership interest in Cronos, about 157 million shares, at September 30, 2026, with a fair value of $517 million versus a $323 million carrying value.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/mo-20260930.htm",
+      "source_title": "Altria Group, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "A proposed U.S. shareholder class settlement of $10 million received preliminary court approval on August 4, 2026, with a final-approval hearing set for November 19, 2026, and the release would not resolve claims of people who bought shares on the TSX; a separate Ontario class action remains certified.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "Because of the SEC's October 24, 2022 settlement order, Cronos remains unable to use the Regulation A and Regulation D private-offering exemptions for five years from that order.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "source_title": "Cronos Group Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "U.S. District Court hearing on final approval of the proposed $10 million shareholder class settlement",
+      "expected_date": "2026-11-19",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm"
+    },
+    {
+      "event": "Authorized share-repurchase program of up to $50 million expires unless ended earlier",
+      "expected_date": "2027-05-13",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm"
+    },
+    {
+      "event": "Cash earnout equal to 0.5 times CanAdelaar normalized EBITDA for 2026 and again for 2027, subject to the purchase agreement",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm"
+    },
+    {
+      "event": "Outcome of the Israeli anti-dumping investigation into medical cannabis flower imports from Canada, including any provisional or final duty",
+      "expected_date": null,
+      "date_confidence": "unknown",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm"
+    },
+    {
+      "event": "Dutch government T2 measurement of the Controlled Cannabis Supply Chain Experiment, shown on the official timeline as summer 2027",
+      "expected_date": null,
+      "date_confidence": "estimated",
+      "source_url": "https://www.government.nl/site/binaries/site-content/collections/documents/2026/09/09/policy-response-to-the-controlled-cannabis-supply-chain-experiment/factsheet-controlled-cannabis-supply-chain-experiment.pdf"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "Canada",
+      "policy": "Legal adult-use and medical cannabis market in which Cronos cultivates, manufactures, and sells cannabis",
+      "stage": "enacted",
+      "industry": "cannabis",
+      "bottleneck": "Sales depend on licensed production and carry Canadian excise taxes, which Israel and Germany sales do not",
+      "revenue_mechanism": "Cronos sells cannabis flower and extracts into the Canadian adult-use and medical market; Canada accounted for $35.133 million of Q3 2026 net revenue.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "country": "Netherlands",
+      "policy": "Controlled Cannabis Supply Chain Experiment (Wietexperiment), with a limited set of licensed growers supplying regulated cannabis",
+      "stage": "implementation",
+      "industry": "adult-use cannabis",
+      "bottleneck": "CanAdelaar is one of only ten licensed growers, and closing still left the Dutch Bibob review unfinished",
+      "revenue_mechanism": "Cronos bought 100% of licensed grower CanAdelaar on October 15, 2026, so the grower's experiment sales become Cronos revenue after closing; Q3 2026 results do not include the business.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "country": "United States",
+      "policy": "DOJ/DEA final rule placing FDA-approved marijuana products and marijuana covered by a state medical-marijuana license in Schedule III, effective April 28, 2026",
+      "stage": "enacted",
+      "industry": "medical cannabis",
+      "bottleneck": "The rule does not move all marijuana to Schedule III, and handling covered product still requires DEA registration",
+      "revenue_mechanism": "Schedule III treatment could eventually allow a registered medical operator to sell in the United States, but the order does not name Cronos, and Cronos describes U.S. re-entry as a future plan rather than current revenue.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.federalregister.gov/documents/2026/04/28/2026-08176/schedules-of-controlled-substances-rescheduling-of-food-and-drug-administration-approved-products",
+      "published_date": "2026-04-28"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "A new Israeli anti-dumping case could put a duty on Canadian medical-cannabis imports, which would hit Cronos Israel's no-excise-tax sales; Israel was $15.088 million of Q3 net revenue and the company cannot predict the outcome.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "CanAdelaar closed with the Bibob background check still outstanding and with a proposed €12.5 million environmental penalty deducted but not finally imposed, so the cash price and permits can still change.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000061/cron-20261015.htm",
+      "published_date": "2026-10-15"
+    },
+    {
+      "risk": "The $10 million U.S. restatement class settlement still needs final approval on November 19, 2026, and it does not resolve the certified Ontario action for TSX purchasers.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "A large share of reported profit is interest on the cash pile and foreign exchange: nine-month net income of $69.200 million included a $33.688 million currency gain, and Q3 interest income of $9.241 million matched operating income of $9.026 million.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000075/cron-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "Altria's 42.6% stake concentrates voting power, and the October 24, 2022 SEC order still blocks Regulation A and Regulation D capital raises for five years.",
+      "severity": "low",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/mo-20260930.htm",
+      "published_date": "2026-10-29"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "No Cronos equity offering, ATM, or convertible issuance was found in the last 12 months; the company retired repurchased shares. Q3 2026 results do not include CanAdelaar, and the 10-Q says the acquisition accounting, including earnout fair value, was incomplete. No quantitative revenue or EBITDA guidance was found. Hifyre market-share figures are cited by the company and were not re-pulled from Hifyre. The Schedule III rule does not name Cronos. The 10-Q does not use going-concern language; cash and operating cash flow are positive. An Israeli consumer class appeal of a dismissed ILS 420 million marketing claim remains pending and was not treated as a separate solvency risk."
+}

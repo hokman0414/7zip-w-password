@@ -1,244 +1,306 @@
 {
   "ticker": "AMPX",
   "company": "Amprius Technologies, Inc.",
-  "researched_at": "2026-11-06T21:55:00Z",
-  "agent_id": "research-agent-B",
+  "researched_at": "2026-12-04T13:18:00Z",
+  "agent_id": "research-agent-a",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q2 2026 revenue was a record $34.0 million, up 126% year over year and 19% sequentially; GAAP gross margin was 27% (vs 20% in Q1 2026); net loss attributable to common stockholders was $5.1 million including a $1.9 million non-cash warrant modification charge.",
+      "claim": "Third-quarter 2026 revenue was a record $39.145 million, up 83% from $21.426 million a year earlier and 15% sequentially, with gross profit of $10.515 million and a GAAP gross margin of 27%, compared with 15% in the third quarter of 2025.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/amprius-technologies-reports-second-quarter-200500604.html",
-      "source_title": "Amprius Technologies Reports Second Quarter 2026 Financial Results and Recent Business Highlights",
-      "published_date": null
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "source_title": "Amprius Technologies Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-10"
     },
     {
       "dimension": "economic",
-      "topic": "guidance",
-      "claim": "Amprius raised 2026 revenue guidance to at least $140 million (from at least $130 million) and gross margin to at least 28% (from 25%); it reiterated adjusted EBITDA of at least $4.0 million and capex under $10 million.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://finance.yahoo.com/markets/stocks/articles/amprius-technologies-reports-second-quarter-200500604.html",
-      "source_title": "Amprius Technologies Reports Second Quarter 2026 Financial Results and Recent Business Highlights",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "guidance",
-      "claim": "Hitting the $140M floor requires ~$77.5M in H2 2026 (~$39M/quarter) vs Q3 consensus of ~$35.8M, and full-year consensus (~$133M per Finviz article) sits below the guidance floor; shares fell >32% since the Q2 report.",
+      "topic": "earnings",
+      "claim": "Third-quarter 2026 net loss attributable to common stockholders was $3.499 million, and non-GAAP adjusted EBITDA was a loss of $1.028 million, compared with positive adjusted EBITDA of $177 thousand in the third quarter of 2025; nine-month adjusted EBITDA was a loss of $3.140 million.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://finviz.com/news/414386/amprius-must-prove-its-second-half-ramp-as-stock-lags-its-raised-140-million-outlook",
-      "source_title": "Amprius Must Prove Its Second-Half Ramp As Stock Lags Its Raised $140 Million Outlook",
-      "published_date": null
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "source_title": "Amprius Technologies Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-10"
     },
     {
-      "dimension": "military",
-      "topic": "customer",
-      "claim": "Amprius received a $24 million order from a new European drone manufacturer for SiCore cylindrical cells, with deliveries starting Q2 2026 and running through Q1 2027.",
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "Amprius raised its 2026 revenue outlook to $145 million from at least $140 million, and said it expects gross margin of at least 28%, a net loss of less than $10 million including the $1.9 million warrant-exchange charge, adjusted EBITDA of at least $2.5 million, and capital expenditure under $10 million.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/amprius-ampx-q2-2026-earnings-call-transcript/",
-      "source_title": "Amprius (AMPX) Q2 2026 Earnings Call Transcript",
-      "published_date": "2026-08-11"
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "source_title": "Amprius Technologies Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-10"
     },
     {
-      "dimension": "military",
-      "topic": "customer",
-      "claim": "Management said about half of the 19 drone makers invited to the Drone Dominance Gauntlet II event used Amprius cells; Redwire (customer for Stalker Block 30) announced >$40M of U.S. Marine Corps purchase orders.",
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "On the November 11, 2026 call, CFO Ricardo Rodriguez said the company was updating its 2026 adjusted EBITDA outlook to at least $2.5 million from more than $4 million in August, because about $2.9 million of additional operating-expense investment more than offset the gross profit from a $5 million revenue raise.",
       "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/amprius-ampx-q2-2026-earnings-call-transcript/",
-      "source_title": "Amprius (AMPX) Q2 2026 Earnings Call Transcript",
-      "published_date": "2026-08-11"
+      "sentiment": "negative",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/11/amprius-ampx-q3-2026-earnings-call-transcript/",
+      "source_title": "Amprius (AMPX) Q3 2026 Earnings Call Transcript",
+      "published_date": "2026-11-11"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "The CFO said freight was 11% of third-quarter revenue, that the 2026 guide implies fourth-quarter revenue of about $43.3 million, and that the guide in essence implies gross margins getting to almost 35%.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/11/amprius-ampx-q3-2026-earnings-call-transcript/",
+      "source_title": "Amprius (AMPX) Q3 2026 Earnings Call Transcript",
+      "published_date": "2026-11-11"
     },
     {
       "dimension": "military",
       "topic": "contract",
-      "claim": "The Defense Innovation Unit contract to develop and scale NDAA-compliant silicon anode cells was increased a third time to $18.1 million, funding a Fremont pilot line with production expected to begin December 2026.",
+      "claim": "Amprius said it secured a $75 million U.S. Department of War contract, of which $22.3 million is obligated, to convert an existing battery production line with planned output of up to 12 million NDAA-compliant cells annually in 2028.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/amprius-ampx-q2-2026-earnings-call-transcript/",
-      "source_title": "Amprius (AMPX) Q2 2026 Earnings Call Transcript",
-      "published_date": "2026-08-11"
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "source_title": "Amprius Technologies Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-10"
     },
     {
-      "dimension": "political",
-      "topic": "policy",
-      "claim": "The FY2026 NDAA includes new battery sourcing restrictions for U.S. government suppliers; Amprius uses South Korean contract manufacturers (Libest, JR Energy, Top Material) for NDAA-compliant supply today and Nanotech Energy for U.S. capacity, and says it will be fully NDAA compliant in 2027-2028.",
+      "dimension": "military",
+      "topic": "contract",
+      "claim": "The September 28, 2026 award announcement describes a Department of War IBAS grant of up to $75 million to reconfigure a U.S. electric-vehicle battery line operated by a major South Korean manufacturer, with completion planned for early 2028 and a project cost of about $100 million including in-kind investment, and the company stated that a majority of the total award remains unfunded and subject to future appropriations.",
       "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
-      "source_title": "Amprius Technologies Form 10-Q for quarter ended June 30, 2026",
-      "published_date": null
+      "sentiment": "negative",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/175/amprius-secures-75-million-grant-for-american-high-energy-density-battery-production",
+      "source_title": "Amprius Secures $75 Million Grant for American High-Energy Density Battery Production",
+      "published_date": "2026-09-28"
     },
     {
-      "dimension": "political",
-      "topic": "policy",
-      "claim": "Amprius has historically relied on China-based contract manufacturing partners and formed a China sales subsidiary in January 2025; its 10-Q flags tariff and China regulatory risk. Transition costs to a U.S./allied supply chain could pressure margins.",
-      "evidence_type": "analyst_judgment",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
-      "source_title": "Amprius Technologies Form 10-Q for quarter ended June 30, 2026",
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "On September 2, 2026 Amprius introduced SiCore 500, a cell it says delivers 500 Wh/kg at a 1C continuous discharge rate on conventional lithium-ion equipment, with commercial availability expected in the fourth quarter of 2026, initial production in Fremont, and volume production through contract manufacturers.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/174/amprius-introduces-sicore500-high-energy-density-cells-for-unmanned-aviation",
+      "source_title": "Amprius Introduces SiCore 500 – High Energy Density Cells for Unmanned Aviation",
+      "published_date": "2026-09-02"
+    },
+    {
+      "dimension": "military",
+      "topic": "customer",
+      "claim": "In the second-quarter 2026 release, Amprius said it had a $24.0 million order from a major European drone developer for SiCore cylindrical cells and a multi-year supply agreement with Stark Future starting in 2027 representing a total revenue opportunity exceeding $100 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/172/amprius-technologies-reports-second-quarter-2026-financial-results-and-recent-business-highlights",
+      "source_title": "Amprius Technologies Reports Second Quarter 2026 Financial Results",
+      "published_date": "2026-08-04"
+    },
+    {
+      "dimension": "military",
+      "topic": "customer",
+      "claim": "Third-quarter 2026 revenue by delivery location was $12.200 million in North America, $23.262 million in EMEA and $3.683 million in Asia Pacific, and shipments to customers based in Ukraine were $8.7 million in the quarter and $29.1 million for the nine months.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "source_title": "Amprius Technologies Form 10-Q for the quarter ended September 30, 2026",
       "published_date": null
     },
     {
       "dimension": "economic",
-      "topic": "dilution",
-      "claim": "Amprius completed its $100 million ATM program, issuing 25.5 million shares in aggregate for ~$97.5 million net; ~$19.6 million was sold in Q4 2025 at an average $11.17/share. The company stated it has no ATM program currently.",
+      "topic": "customer",
+      "claim": "Three customers together represented 49% of third-quarter 2026 revenue, two customers together represented 30% of nine-month revenue, and three customers represented about 64% of accounts receivable at September 30, 2026.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000003/ampx-20260112.htm",
-      "source_title": "Amprius Technologies, Inc. Form 8-K filed January 12, 2026",
-      "published_date": "2026-01-12"
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "In Q2 2026 Amprius exchanged 7,128,458 public warrants ($11.50 strike) for 2,726,631 common shares, which management framed as cutting dilution vs. full warrant exercise; remaining warrants expire September 14, 2027.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
-      "source_title": "Amprius Technologies Form 10-Q for quarter ended June 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "source_title": "Amprius Technologies Form 10-Q for the quarter ended September 30, 2026",
       "published_date": null
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "Cash and equivalents were $74.5 million at June 30, 2026, which management believes is sufficient for 12 months; receivables rose to $40.7 million on back-end-loaded shipments.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
-      "source_title": "Amprius Technologies Form 10-Q for quarter ended June 30, 2026",
-      "published_date": null
-    },
-    {
-      "dimension": "social",
-      "topic": "governance",
-      "claim": "Insiders sold 123,311 shares worth about $1.27 million over the 90 days before Nov 3, 2026; shares traded ~$8.86 vs a 12-month high of $24.23.",
+      "claim": "Cash and cash equivalents were $60.685 million at September 30, 2026, down from $90.465 million at December 31, 2025, while accounts receivable rose to $45.859 million from $23.737 million, and net cash used in operating activities for the nine months was $47.964 million.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.marketbeat.com/instant-alerts/upcoming-amprius-technologies-ampx-projected-to-announce-quarterly-earnings-on-tuesday-2026-11-03/",
-      "source_title": "Amprius Technologies (AMPX) Projected to Announce Quarterly Earnings on Tuesday",
-      "published_date": "2026-11-03"
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "source_title": "Amprius Technologies Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-10"
     },
     {
-      "dimension": "technological",
-      "topic": "product",
-      "claim": "Amprius states its silicon anode cells deliver up to twice the energy density of conventional graphite-based batteries, targeting aviation, drones and HAPS; customers include AeroVironment, BAE Systems, Teledyne FLIR and the U.S. Army.",
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The company said cash of $60.7 million should fund obligations for twelve months from issuance of the financial statements, while the nine-month net loss was $11.7 million, the accumulated deficit was $230.1 million, and further equity financing could dilute stockholders.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "source_title": "Amprius Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "political",
+      "topic": "supply",
+      "claim": "Amprius depends on Berzelius (Nanjing) Co., Ltd. and global contract manufacturers, including the Amprius Korea Battery Alliance, for SiCore production exceeding 2.0 GWh a year, formed a China sales subsidiary in January 2025, and said Chinese export controls on certain lithium-ion batteries, materials, equipment and technologies have been suspended until at least January 2027.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "source_title": "Amprius Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "military",
+      "topic": "capacity",
+      "claim": "The Defense Innovation Unit contract initially awarded in July 2025 was amended to $18.1 million and is accelerating expansion of the Fremont pilot line, begun in December 2025, to 10 MWh of SiCore capacity for customer prototypes.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
-      "source_title": "Amprius Technologies Form 10-Q for quarter ended June 30, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "source_title": "Amprius Technologies Form 10-Q for the quarter ended September 30, 2026",
       "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "In the second quarter of 2026 Amprius issued 2,726,631 shares for 7,128,458 public warrants, recording a $1.9 million non-cash fair-value charge, and at September 30, 2026 10,474,559 warrants remained outstanding, with public and private warrants exercisable at $11.50 and PIPE warrants at $12.50, all expiring September 14, 2027.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "source_title": "Amprius Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "capacity",
+      "claim": "On January 30, 2026 Amprius terminated the lease for about 774,000 square feet in Brighton, Colorado in exchange for a one-time $20.0 million payment, after recording $19.1 million of impairment in 2025, and recorded a net loss on lease termination of about $0.2 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "source_title": "Amprius Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "military",
+      "topic": "customer",
+      "claim": "In the third quarter Amprius said it expanded cell deployment with Quantum Systems on the Vector and Twister ISR platforms, began supplying SiCore cells to a U.S. aerospace company for a solar-powered stratospheric platform, and secured a design win for an autonomous deep-sea underwater vehicle.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "source_title": "Amprius Technologies Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-10"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Q3 2026 results press release (after close Nov 10 per MarketBeat) and conference call Nov 11, 8:30 a.m. ET",
-      "expected_date": "2026-11-11",
+      "event": "Invite-only ribbon cutting at Fremont headquarters highlighting the expanded 10 MWh SiCore pilot line funded in part by the $18.1 million DIU contract",
+      "expected_date": "2026-12-15",
       "date_confidence": "confirmed",
-      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/176/amprius-technologies-announces-date-for-third-quarter-2026-results-and-business-updates"
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/178/amprius-sets-december-2026-events-schedule"
     },
     {
-      "event": "Start of production on DIU-funded NDAA-compliant pilot line in Fremont",
-      "expected_date": "2026-12-01",
-      "date_confidence": "estimated",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/amprius-ampx-q2-2026-earnings-call-transcript/"
+      "event": "Commercial availability of SiCore 500, expected in the fourth quarter of 2026",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/174/amprius-introduces-sicore500-high-energy-density-cells-for-unmanned-aviation"
     },
     {
-      "event": "Completion of $24M European drone customer deliveries",
-      "expected_date": "2027-03-31",
-      "date_confidence": "estimated",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/amprius-ampx-q2-2026-earnings-call-transcript/"
+      "event": "Start of the multi-year Stark Future supply agreement",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/172/amprius-technologies-reports-second-quarter-2026-financial-results-and-recent-business-highlights"
     },
     {
-      "event": "Expiry of remaining public/private warrants ($11.50 strike)",
+      "event": "Planned early-2028 completion of the Department of War-funded U.S. line for up to 12 million NDAA-compliant cells a year",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/175/amprius-secures-75-million-grant-for-american-high-energy-density-battery-production"
+    },
+    {
+      "event": "Expiration of outstanding public, private and PIPE warrants",
       "expected_date": "2027-09-14",
       "date_confidence": "confirmed",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "FY2026 National Defense Authorization Act battery sourcing restrictions for U.S. government suppliers",
+      "policy": "Fiscal 2026 National Defense Authorization Act battery-sourcing restrictions for U.S. government suppliers",
       "stage": "enacted",
-      "industry": "lithium-ion batteries for defense/drones",
-      "bottleneck": "Non-Chinese (NDAA-compliant) cell and materials supply; U.S. cell production required from 2028 per management",
-      "revenue_mechanism": "Defense drone OEMs need compliant cells; Amprius supplies via Korean CMs and is building U.S. capacity",
+      "industry": "lithium-ion batteries for defense drones",
+      "bottleneck": "Non-Chinese cell and materials supply, and U.S. cell production",
+      "revenue_mechanism": "Defense customers and the DIU and Department of War awards require NDAA-compliant cells, which Amprius is being funded to produce",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
       "published_date": null
     },
     {
       "country": "United States",
-      "policy": "Defense Innovation Unit contract for NDAA-compliant silicon anode cells ($18.1M)",
-      "stage": "implementation",
-      "industry": "batteries",
-      "bottleneck": "Domestic high-energy-density cell manufacturing",
-      "revenue_mechanism": "Government funding of pilot line capex",
+      "policy": "Department of War Industrial Base Analysis and Sustainment grant of up to $75 million, Project acCELLerate",
+      "stage": "funded",
+      "industry": "domestic drone battery manufacturing",
+      "bottleneck": "U.S. high-volume production of high-energy-density cells for Group 1, 2 and 3 drones",
+      "revenue_mechanism": "Government funding to convert a domestic line, with $22.3 million obligated and the remainder subject to appropriations and milestones",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/amprius-ampx-q2-2026-earnings-call-transcript/",
-      "published_date": "2026-08-11"
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/177/amprius-technologies-reports-third-quarter-2026-financial-results-and-recent-business-highlights",
+      "published_date": "2026-11-10"
     },
     {
-      "country": "United States",
-      "policy": "Department of War Drone Dominance Program (orders for ~60,000 drones from Gauntlet II vendors)",
-      "stage": "implementation",
-      "industry": "small drones",
-      "bottleneck": "Battery supply to selected drone OEMs",
-      "revenue_mechanism": "Indirect: cell sales to drone makers that win program orders",
+      "country": "China",
+      "policy": "Export controls on certain lithium-ion batteries, production materials, manufacturing equipment and technologies, with enforcement suspended until at least January 2027",
+      "stage": "proposed",
+      "industry": "lithium-ion battery supply chain",
+      "bottleneck": "Access to Chinese battery materials, equipment and contract manufacturing if the controls are enforced",
+      "revenue_mechanism": "A supply disruption would raise cost or delay shipments rather than create a new revenue stream",
       "evidence_of_company_revenue": false,
-      "source_url": "https://defensescoop.com/2026/09/18/drone-dominance-program-gauntlet-2-results/",
-      "published_date": "2026-09-18"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
+      "published_date": null
     }
   ],
   "key_risks": [
     {
-      "risk": "Steep second-half 2026 revenue ramp needed to meet ≥$140M guidance; consensus below guidance floor",
+      "risk": "Full-year adjusted EBITDA guidance was cut to at least $2.5 million from more than $4 million, and the guide implies a fourth-quarter gross margin near 35% after freight consumed 11% of third-quarter revenue",
       "severity": "medium",
-      "source_url": "https://finviz.com/news/414386/amprius-must-prove-its-second-half-ramp-as-stock-lags-its-raised-140-million-outlook",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/11/amprius-ampx-q3-2026-earnings-call-transcript/",
+      "published_date": "2026-11-11"
+    },
+    {
+      "risk": "A majority of the $75 million Department of War award remains unfunded and subject to appropriations and milestone acceptance, while the conversion project is expected to cost about $100 million",
+      "severity": "medium",
+      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/175/amprius-secures-75-million-grant-for-american-high-energy-density-battery-production",
+      "published_date": "2026-09-28"
+    },
+    {
+      "risk": "SiCore production depends on Berzelius in Nanjing and other contract manufacturers, and suspended Chinese lithium-ion export controls could be enforced after January 2027",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
       "published_date": null
     },
     {
-      "risk": "Margin pressure from building a higher-cost U.S. supply chain for NDAA compliance",
+      "risk": "Three customers were 49% of quarterly revenue and about 64% of receivables, and Ukraine shipments were $29.1 million over nine months, so conflict or a customer loss would hit sales",
       "severity": "medium",
-      "source_url": "https://finviz.com/news/414386/amprius-must-prove-its-second-half-ramp-as-stock-lags-its-raised-140-million-outlook",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
       "published_date": null
     },
     {
-      "risk": "Tariffs, China regulatory changes and reliance on contract manufacturers",
+      "risk": "Cash fell to $60.7 million, the accumulated deficit was $230.1 million, and management said additional equity financing may be required and would dilute stockholders",
       "severity": "medium",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
-      "published_date": null
-    },
-    {
-      "risk": "Continued net losses (accumulated deficit $226.6M) may require future equity/debt financing",
-      "severity": "medium",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000059/ampx-20260630.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm",
       "published_date": null
     }
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Final ATM sales in Q4 2025 (~$19.6M net at avg $11.17/share), concluding $100M ATM program (25.5M shares total)",
+      "description": "ATM program completed: 25.5 million shares sold for about $97.5 million net, including about $19.6 million net in the quarter ended December 31, 2025 at an average $11.17 per share; the company said the program is concluded",
       "date": "2026-01-12",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000003/ampx-20260112.htm"
+      "source_url": "https://ir.amprius.com/sec-filings/all-sec-filings/content/0001899287-26-000003/0001899287-26-000003.pdf"
     },
     {
-      "description": "Cashless exchange of 7,128,458 public warrants for 2,726,631 common shares (closing expected May 18, 2026)",
+      "description": "Cashless exchange of 7,128,458 public warrants for 2,726,631 common shares, closed May 18 and May 19, 2026, with a $1.9 million non-cash fair-value charge",
       "date": "2026-05-18",
-      "source_url": "https://ir.amprius.com/news-events/press-releases/detail/166/amprius-technologies-to-simplify-capital-structure-through-exchange-of-public-warrants-for-common-stock"
+      "source_url": "https://ir.amprius.com/sec-filings/all-sec-filings/content/0001899287-26-000051/ampx-20260506.htm"
     },
     {
-      "description": "Q2 2026 financing inflows of $12.3M from warrant exercises and $4.5M from option exercises",
+      "description": "Cash exercises of warrants brought in $14.2 million during the nine months ended September 30, 2026; 10,474,559 warrants remained outstanding",
       "date": null,
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/amprius-ampx-q2-2026-earnings-call-transcript/"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1899287/000189928726000071/ampx-20260930.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "Q2 2026 10-Q states cash is sufficient to fund obligations for twelve months; no going-concern language found. Q3 2026 results not yet released as of research date. Some 10-Q/press release publication dates not shown in sources and left null. Pilot line date is 'December 2026' per management; day set to first of month as estimate."
+  "notes": "The September 30, 2026 Form 10-Q says cash is expected to fund obligations for twelve months and does not use going-concern or substantial-doubt language. The 10-Q filing date was not printed on the filing text used here, so those published dates are null. The August 4, 2026 outlook of at least $4 million of adjusted EBITDA is the baseline the CFO said was reduced on November 11. No news release after the December 1, 2026 events schedule was found. The $445 million defense-demand figure on the call is the company's own estimate and is not included as a finding."
 }
