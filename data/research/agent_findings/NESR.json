@@ -1,0 +1,287 @@
+{
+  "ticker": "NESR",
+  "company": "National Energy Services Reunited Corp.",
+  "researched_at": "2026-12-04T13:17:00Z",
+  "agent_id": "research-agent-d",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Third-quarter 2026 revenue was $504.7 million, up 70.9% year over year and down 3.1% from $520.8 million in the second quarter; net income was $34.3 million, up 93.5%, diluted EPS was $0.33, and Adjusted EBITDA was $95.9 million, up 49.9%, at a 19% margin.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050598/ex99-1.htm",
+      "source_title": "NESR Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Third-quarter gross profit was 13.7% of revenue, up from 12.0% a year earlier, and cost of services was 86.3% of revenue; Production Services growth was primarily more hydraulic-fracturing stages in Saudi Arabia, Drilling and Evaluation growth was primarily more Saudi well-testing and wireline work; MENA accounted for $501.6 million of $504.7 million of revenue, and the filing says the U.S.-Israel-Iran conflict had not had a material adverse impact on results or financial condition through September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "Management said first-half performance beat its original expectations and that it now views approximately $2 billion, plus or minus, as the full-year 2026 revenue goal, with Adjusted EBITDA margins of about 20%, capital expenditures of about $220 million to $225 million, net interest expense of about $28 million, an effective tax rate of about 22.5%, a net-income margin of about 8%, and free-cash-flow conversion of about 30% to 35% of Adjusted EBITDA.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://stockanalysis.com/stocks/nesr/transcripts/729145-q3-2026/",
+      "source_title": "National Energy Services Reunited Q3 2026 earnings call transcript",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "contract",
+      "claim": "On October 29, 2025 NESR announced it had won a position in Saudi Aramco's tender for completion services in the Jafurah field and other unconventional plays over a five-year term, which the company described as a multi-billion-dollar award tied to Vision 2030; the release did not state a specific contract dollar amount.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/saudi-aramco-awards-multi-billion-dollar-unconventional-contract-to-nesr-1093075",
+      "source_title": "Saudi Aramco Awards Multi-Billion Dollar Unconventional Contract to NESR",
+      "published_date": "2025-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "contract",
+      "claim": "In the third quarter NESR kept four hydraulic-fracturing fleets active at Jafurah, and the CEO said a fifth fleet had arrived in Saudi Arabia and that he expected Aramco might call it toward the end of the fourth quarter, with the start decision left to Aramco.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://stockanalysis.com/stocks/nesr/transcripts/729145-q3-2026/",
+      "source_title": "National Energy Services Reunited Q3 2026 earnings call transcript",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "environmental",
+      "topic": "contract",
+      "claim": "On October 8, 2026 NESR's NEDA segment agreed with Aramco to execute the Aramco 2027 Lithium Demonstration Project, described as an up-to-five-year contract of approximately $200 million to produce 2,000 tons per year of battery-grade lithium carbonate, with commissioning and production planned for late 2027.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.prnewswire.com/news-releases/nesr-and-aramco-sign-agreement-to-deliver-the-regions-first-direct-lithium-extraction-project-302901751.html",
+      "source_title": "NESR and Aramco Sign Agreement to Deliver the Region's First Direct Lithium Extraction Project",
+      "published_date": "2026-10-08"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "On November 6, 2026 the board declared NESR's first quarterly cash dividend of $0.10 per ordinary share, payable December 10, 2026 to holders of record on December 3, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "In October 2026 NESR entered a syndicated secured facilities agreement led by HSBC providing about $298.1 million of term loans, a $5.0 million committed revolver, and $444.0 million of uncommitted working-capital facilities (about $747.1 million in aggregate), plus up to $152.9 million of incremental facilities, for a three-year term with term-loan principal repayments starting in April 2027.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "A $55.0 million HSBC term facility signed September 30, 2026 was funded on October 5, 2026, matures March 31, 2027, carries a 9.5% original-issue discount of $5.2 million and 0% stated interest until maturity (9% if extended), and was described as near-term liquidity while longer-term refinancing was pursued.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash was $106.8 million at September 30, 2026 versus $124.8 million at year-end 2025, outstanding borrowings were $267.3 million versus $310.1 million, nine-month operating cash flow was $201.5 million, and capital expenditures were $152.8 million; available borrowing capacity had fallen to $39.5 million from $146.9 million before the October refinancing.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Four customers accounted for 49%, 9%, 8%, and 7% of consolidated 2025 revenue; the 10-K does not name them, and the company says most customers are national oil companies in the MENA region.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226009139/form10-k.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-K for the year ended December 31, 2025",
+      "published_date": "2026-03-06"
+    },
+    {
+      "dimension": "political",
+      "topic": "supply",
+      "claim": "The CFO said September Gulf geopolitical and security developments and ongoing Iraq disruptions explained the 3.1% sequential revenue decline, that Iraq remained a principal offset to year-over-year growth, and that incremental freight and logistics costs were about $5.5 million, or about 110 basis points of margin.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://stockanalysis.com/stocks/nesr/transcripts/729145-q3-2026/",
+      "source_title": "National Energy Services Reunited Q3 2026 earnings call transcript",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "From December 31, 2025 to September 30, 2026, accounts receivable rose from $178.0 million to $262.7 million, unbilled revenue from $121.2 million to $221.3 million, and service inventories from $94.8 million to $148.2 million, while accounts payable and accrued expenses rose from $421.1 million to $666.6 million and supplied $224.9 million of operating cash.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "After losing control of a Qatar subsidiary in the first quarter of 2024, NESR faces related claims in Qatar and the UAE and estimates a possible loss of $1.2 million to $11.8 million for which it is jointly and severally liable with a co-defendant.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "governance",
+      "claim": "The previously disclosed material weakness in tone at the top was fully remediated as of June 30, 2025, and management concluded internal control over financial reporting was effective as of December 31, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226009139/form10-k.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-K for the year ended December 31, 2025",
+      "published_date": "2026-03-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On August 14, 2026 NESR issued 1,245,091 equity-classified restricted shares, and ordinary shares outstanding were 102,123,175 at September 30, 2026 versus 100,787,173 at December 31, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Baker Hughes rig-count data cited in the 10-Q showed the MENA rig count at 508 on September 30, 2026 versus 565 on December 31, 2025, while EIA Brent was $115.91 per barrel versus $61.35.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "source_title": "National Energy Services Reunited Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-09"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "First quarterly cash dividend of $0.10 per share",
+      "expected_date": "2026-12-10",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm"
+    },
+    {
+      "event": "Possible startup of the fifth Saudi fracturing fleet, which management said had arrived and might be called toward the end of the fourth quarter of 2026 if Aramco requests it",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://stockanalysis.com/stocks/nesr/transcripts/729145-q3-2026/"
+    },
+    {
+      "event": "Full-year 2026 results against the company's stated revenue goal of approximately $2 billion, plus or minus",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://stockanalysis.com/stocks/nesr/transcripts/729145-q3-2026/"
+    },
+    {
+      "event": "Maturity of the $55.0 million HSBC term facility",
+      "expected_date": "2027-03-31",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm"
+    },
+    {
+      "event": "Start of scheduled principal repayments on the October 2026 secured term loans",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm"
+    },
+    {
+      "event": "Commissioning and start of production at the Aramco 2027 lithium demonstration project, planned for 2,000 tons per year",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.prnewswire.com/news-releases/nesr-and-aramco-sign-agreement-to-deliver-the-regions-first-direct-lithium-extraction-project-302901751.html"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "Saudi Arabia",
+      "policy": "Vision 2030 unconventional gas development, including the Jafurah field, implemented through Aramco completion-services tenders",
+      "stage": "implementation",
+      "industry": "oilfield services",
+      "bottleneck": "Hydraulic-fracturing and completion capacity for unconventional gas wells",
+      "revenue_mechanism": "NESR won a five-year position on Aramco's Jafurah and other unconventional completion tender and is billing fracturing, well-testing, and wireline work; third-quarter Production Services growth was attributed primarily to more Saudi fracturing stages.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.accessnewswire.com/newsroom/en/oil-gas-and-energy/saudi-aramco-awards-multi-billion-dollar-unconventional-contract-to-nesr-1093075",
+      "published_date": "2025-10-29"
+    },
+    {
+      "country": "Saudi Arabia",
+      "policy": "Aramco 2027 Lithium Demonstration Project for domestic battery-grade lithium carbonate",
+      "stage": "funded",
+      "industry": "critical minerals",
+      "bottleneck": "Direct lithium extraction and carbonation of oilfield and subsurface brines",
+      "revenue_mechanism": "NESR's NEDA segment holds an agreement with Aramco valued at up to about $200 million over up to five years, with production targeted for late 2027, so recognized revenue from the project is still ahead of the third-quarter 2026 results.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.prnewswire.com/news-releases/nesr-and-aramco-sign-agreement-to-deliver-the-regions-first-direct-lithium-extraction-project-302901751.html",
+      "published_date": "2026-10-08"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Four customers accounted for 49%, 9%, 8%, and 7% of 2025 revenue, and the 10-K says loss of a major national-oil-company customer could reduce revenue and cash flow.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226009139/form10-k.htm",
+      "published_date": "2026-03-06"
+    },
+    {
+      "risk": "Nearly all revenue is in MENA. September 2026 Gulf security disruptions and Iraq stoppages reduced sequential revenue and added about $5.5 million of freight cost, and a wider conflict could hit customer spending.",
+      "severity": "high",
+      "source_url": "https://stockanalysis.com/stocks/nesr/transcripts/729145-q3-2026/",
+      "published_date": "2026-11-09"
+    },
+    {
+      "risk": "Working capital absorbed cash as receivables, unbilled revenue, and inventories rose by roughly $239 million combined in nine months, partly offset by a $225 million increase in payables.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "published_date": "2026-11-09"
+    },
+    {
+      "risk": "Qatar and UAE proceedings related to a former subsidiary could produce a loss of $1.2 million to $11.8 million on a joint-and-several basis.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "published_date": "2026-11-09"
+    },
+    {
+      "risk": "Goodwill was $645.1 million at September 30, 2026, with no impairment recorded in the periods presented; a future write-down would reduce equity and earnings.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226009139/form10-k.htm",
+      "published_date": "2026-03-06"
+    },
+    {
+      "risk": "The $55 million bridge facility matures March 31, 2027 and was issued at a 9.5% discount, and the new credit agreement restricts dividends and additional debt subject to exceptions.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm",
+      "published_date": "2026-11-09"
+    }
+  ],
+  "dilution_events_last_12m": [
+    {
+      "description": "Issuance of 1,245,091 equity-classified restricted shares on August 14, 2026. No public offering, ATM, or convertible issuance was disclosed in the 2026 cash-flow statement. Legacy warrants were already extinguished before December 31, 2025.",
+      "date": "2026-08-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1698514/000149315226050599/form10-q.htm"
+    }
+  ],
+  "going_concern_warning": false,
+  "notes": "No going-concern language was found, and management said cash, operating cash flow, and credit facilities were sufficient. The 49% 2025 customer is not named in the 10-K, so it is not identified here as Aramco even though 2026 growth is attributed to Saudi fracturing and the Jafurah contract. The October 29, 2025 release calls the unconventional award multi-billion-dollar in the headline but does not give a contract value in the body. The Q3 EPS footnote still prints a line for 35,540,380 historical warrants with zero dilutive shares; the 10-K states no warrants were outstanding at December 31, 2025. The lithium contract's approximately $200 million value is the company's description of up to five years, not revenue recognized in 2026. Earnings-call figures for the $2 billion goal, freight, and the fifth fleet are from the November 9, 2026 call as republished by StockAnalysis; they were checked against the fetched transcript text and are not in the 8-K financial tables."
+}

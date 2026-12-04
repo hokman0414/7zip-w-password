@@ -1,23 +1,23 @@
 {
   "ticker": "EOSE",
   "company": "Eos Energy Enterprises, Inc.",
-  "researched_at": "2026-11-06T21:55:00Z",
-  "agent_id": "research-agent-B",
+  "researched_at": "2026-12-04T13:18:00Z",
+  "agent_id": "research-agent-a",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q3 2026 revenue was a record $82.7 million, up 171% year over year and 20% sequentially, on a 216% YoY increase in cube shipments across 10 projects.",
+      "claim": "Third-quarter 2026 revenue was a record $82.731 million, up 171% from $30.512 million a year earlier and 20% sequentially, on deliveries to 10 projects and a 216% year-over-year increase in cube shipments.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827/",
-      "source_title": "Eos Energy Enterprises Reports Third Quarter 2026 Revenue of $82.7 Million, Up 171% Year Over Year",
+      "source_title": "Eos Energy Enterprises Reports Third Quarter 2026 Revenue of $82.7 Million",
       "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q3 2026 gross margin remained deeply negative at -53% (gross loss $44.2M) and adjusted EBITDA loss was $63.8M (-77% margin); reported net income of $125.0M was primarily non-cash mark-to-market gains on warrants and debt.",
+      "claim": "Third-quarter 2026 gross margin was negative 53%, a gross loss of $44.203 million, adjusted gross margin was negative 44%, and adjusted EBITDA was a loss of $63.820 million, a negative 77% margin.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827/",
@@ -26,52 +26,132 @@
     },
     {
       "dimension": "economic",
-      "topic": "guidance",
-      "claim": "Eos expects full-year 2026 revenue in the lower half of its $300-$350 million range ($300-$325M), implying Q4 revenue of $92-$117M, and guides Q4 adjusted gross margin to -25% to -20%.",
+      "topic": "earnings",
+      "claim": "Net income attributable to shareholders was $125.043 million in the third quarter, which the company said primarily reflected non-cash mark-to-market gains on warrants and debt; the income statement shows a $77.746 million gain on warrant fair value and a $129.551 million gain on related-party derivative fair value.",
       "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
-      "source_title": "Eos Energy (EOSE) Q3 2026 Earnings Call Transcript",
+      "sentiment": "negative",
+      "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827/",
+      "source_title": "Eos Energy Enterprises Reports Third Quarter 2026 Revenue of $82.7 Million",
       "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "backlog",
-      "claim": "Backlog was $765 million (3.2 GWh) at Sept 30, 2026, up 19% YoY but down 5% from $807M in Q2 as shipments exceeded bookings; commercial pipeline was $24.9 billion with 3.5 GWh of late-stage opportunities.",
+      "claim": "Backlog at September 30, 2026 was $765 million, or 3.2 GWh, up 19% year over year and down 5% from the prior quarter because shipments exceeded new bookings.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827/",
+      "source_title": "Eos Energy Enterprises Reports Third Quarter 2026 Revenue of $82.7 Million",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "backlog",
+      "claim": "On the November 5, 2026 call, management said Frontier Power USA was about 43% of backlog, that late-stage opportunities were 3.5 GWh with more than half waiting on financing, and that orders were closed with six customers, four of them new.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
+      "source_title": "Eos Energy (EOSE) Q3 2026 Earnings Call Transcript",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Related-party revenue was $68.447 million of $82.731 million in the third quarter and $123.481 million of $208.469 million for the nine months; one customer accounted for about 76.8% of third-quarter revenue, and four customers together accounted for about 85.2% of nine-month revenue.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Because Eos recognized $68.447 million of related-party revenue in the quarter after contributing $112.6 million of cash to the Frontier Power USA joint venture, most of the reported revenue growth is not independent third-party demand.",
+      "evidence_type": "analyst_judgment",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "On August 4, 2026 Eos acquired a 36% interest in Frontier Power USA Parent, LLC for total consideration of $297.642 million, including $112.6 million of cash contributions, accounts for it as an unconsolidated variable-interest entity, and recognized no equity-method income or loss for the quarter because of a one-quarter reporting lag.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "On the earnings call the company reaffirmed 2026 revenue of $300 million to $325 million, the lower half of its prior $300 million to $350 million range, and guided fourth-quarter adjusted gross margin to negative 25% to negative 20%, while saying the Line 1 battery line is targeted to return to production near the end of the first quarter of 2027.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
       "source_title": "Eos Energy (EOSE) Q3 2026 Earnings Call Transcript",
       "published_date": "2026-11-05"
-    },
-    {
-      "dimension": "economic",
-      "topic": "customer",
-      "claim": "Related-party revenue represented 83% of Q3 2026 quarterly volume, including projects acquired by Frontier Power USA (FPUSA), a JV in which Eos holds ~36%; management expects this share to decline in Q4.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
-      "source_title": "Eos Energy (EOSE) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-05"
-    },
-    {
-      "dimension": "economic",
-      "topic": "customer",
-      "claim": "Heavy reliance on a JV that Eos itself funded ($112.6M contribution) for most quarterly volume raises questions about the independence and quality of demand until third-party mix normalizes.",
-      "evidence_type": "analyst_judgment",
-      "sentiment": "negative",
-      "source_url": "https://investors.eose.com/static-files/f61819ed-1b4a-479f-a8aa-389d74ac071d",
-      "source_title": "Form 8-K for EOS Energy Enterprises INC filed 08/06/2026",
-      "published_date": "2026-08-06"
     },
     {
       "dimension": "technological",
       "topic": "capacity",
-      "claim": "Line 2 reached first-pass yield parity with Line 1 within three months; Thorn Hill moved to 24-hour operations in October. Eos is consolidating manufacturing into Thorn Hill, temporarily reducing Q4 capacity, with Line 1 targeted to return to production near end of Q1 2027.",
+      "claim": "Line 2 reached first-pass yield parity with Line 1 within three months, Thorn Hill moved to 24-hour operations in October, and consolidating manufacturing into Thorn Hill, including relocation and upgrade of Line 1, is expected to reduce fourth-quarter capacity and shift some shipments.",
       "evidence_type": "verified",
       "sentiment": "neutral",
-      "source_url": "https://quartr.com/companies/eos-energy-enterprises-inc_11169",
-      "source_title": "Eos Energy Enterprises (EOSE) Investor Relations, Earnings Summary & Outlook",
+      "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827/",
+      "source_title": "Eos Energy Enterprises Reports Third Quarter 2026 Revenue of $82.7 Million",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "political",
+      "topic": "debt",
+      "claim": "On September 10, 2026 the Federal Financing Bank funded $87.0 million under the DOE loan, bringing draws to about $178.0 million through September 30, 2026, with about $99.5 million still available; the company said that if funding conditions are missed and DOE stops funding, alternative capital may not be available.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026 principal outstanding included $600 million of November 2025 convertible notes due December 2031 with a conversion price adjusted to $16.16, $50 million of May 2025 convertible notes due June 2030 with a conversion price adjusted to $5.06, $185.120 million on the DOE loan, and $205.017 million of related-party notes, for total principal of $1.040 billion.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Eos issued 13,683,634 shares and 6,004,378 warrants at a $5.481 exercise price to Hudson Bay for about $74.9 million net on July 1, 2026, and 6,885,218 shares and 3,019,242 warrants at the same exercise price in the August 3, 2026 rights offering for about $37.7 million gross; those issuances increased common shares issuable on Series B-1, B-2, B-3 and B-4 preferred conversion by 4,127,183, 3,722,271, 4,943,806 and 2,289,962 shares, respectively.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Unrestricted cash was $271.2 million and restricted cash was $72.9 million at September 30, 2026, nine-month operating cash outflow was $261.591 million, the accumulated deficit was $2,193.7 million, and the company was in compliance with its $15 million minimum-liquidity covenant while saying it expects to keep relying on outside capital until it reaches profitability.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": null
+    },
+    {
+      "dimension": "political",
+      "topic": "policy",
+      "claim": "Eos sold its remaining 2025 production tax credits for $10.997 million in the third quarter of 2026; the Form 10-Q says the One Big Beautiful Bill Act kept cumulative credits of $35 per kWh for eligible cells, $10 per kWh for eligible modules and 10% of qualified electrode-active-material costs through 2029, phasing down through 2032, with prohibited-foreign-entity limits starting after December 31, 2025, and that management's evaluation of the Act had no impact on the financial statements.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "source_title": "Eos Energy Enterprises Form 10-Q for the quarter ended September 30, 2026",
       "published_date": null
     },
     {
@@ -86,70 +166,36 @@
     },
     {
       "dimension": "political",
-      "topic": "debt",
-      "claim": "Eos received an $87 million first advance under the second tranche of its DOE Loan Programs Office loan; through Sept 30, 2026 it had drawn ~$178.0 million under the DOE facility.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
-      "source_title": "Eos Energy Enterprises Form 10-Q for quarter ended September 30, 2026",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "In November 2025 Eos issued $600 million of 1.75% convertible senior notes due 2031 (initial conversion price ~$16.29/share); it also has May 2025 convertible notes with an initial conversion price of ~$5.10/share.",
+      "topic": "customer",
+      "claim": "CEO Joe Mastrangelo said no Eos projects were selected in the first round of the NYSERDA bulk storage program, which awarded less than one-third of the program's 3 gigawatt target, and that the next round was expected by the end of 2026.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
-      "source_title": "Eos Energy Enterprises Form 10-Q for quarter ended September 30, 2026",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "To fund its FPUSA contribution, Eos sold 13,683,634 shares plus 6,004,378 warrants ($5.481 strike) to Hudson Bay for ~$75M (June 30, 2026) and closed a rights offering of 6,885,218 shares and 3,019,242 warrants for ~$37.7M gross (Aug 3, 2026); these triggered anti-dilution adjustments increasing shares issuable on Series B preferred conversion by ~15.1 million.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
-      "source_title": "Eos Energy Enterprises Form 10-Q for quarter ended September 30, 2026",
-      "published_date": null
-    },
-    {
-      "dimension": "political",
-      "topic": "policy",
-      "claim": "The One Big Beautiful Bill Act preserved Section 45X manufacturing credits for battery components through 2029 (then phasing down to 2032) and storage ITCs while adding prohibited-foreign-entity restrictions; Eos claims >90% domestic content and a FEOC-compliant supply chain.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026011961/eose-20251231.htm",
-      "source_title": "Eos Energy Enterprises Form 10-K for fiscal year 2025",
-      "published_date": null
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "Total cash including restricted cash was $344.1 million ($271.1M unrestricted) at Sept 30, 2026; the company was in compliance with its $15M minimum-liquidity covenant.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
-      "source_title": "Eos Energy Enterprises Form 10-Q for quarter ended September 30, 2026",
-      "published_date": null
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
+      "source_title": "Eos Energy (EOSE) Q3 2026 Earnings Call Transcript",
+      "published_date": "2026-11-05"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Q4 2026 results vs. guidance of $92-$117M revenue and -25% to -20% adjusted gross margin",
+      "event": "Fourth-quarter 2026 results against the reaffirmed $300 million to $325 million full-year revenue range and guided adjusted gross margin of negative 25% to negative 20%",
       "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://quartr.com/companies/eos-energy-enterprises-inc_11169"
+      "date_confidence": "company_guided",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/"
     },
     {
-      "event": "Relocated/upgraded Line 1 returns to production at Thorn Hill",
-      "expected_date": "2027-03-31",
+      "event": "Relocated and upgraded Line 1 battery line targeted to return to production near the end of the first quarter of 2027",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/"
+    },
+    {
+      "event": "NYSERDA bulk-storage next round, which management said it understood was expected by year-end 2026",
+      "expected_date": null,
       "date_confidence": "estimated",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/"
     },
     {
-      "event": "Conversion of 3.5 GWh late-stage pipeline (financing/contract negotiations) into backlog",
+      "event": "Conversion of 3.5 GWh of late-stage opportunities, more than half of which management said were waiting on financing",
       "expected_date": null,
       "date_confidence": "unknown",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/"
@@ -158,65 +204,65 @@
   "policy_links": [
     {
       "country": "United States",
-      "policy": "IRC Section 45X advanced manufacturing production tax credit (preserved by OBBBA, $35/kWh cells + $10/kWh modules + 10% electrode active materials through 2029)",
+      "policy": "IRC Section 45X advanced manufacturing production credit as maintained by the One Big Beautiful Bill Act, including $35 per kWh for cells, $10 per kWh for modules and 10% for electrode active materials through 2029",
       "stage": "implementation",
-      "industry": "grid battery storage manufacturing",
-      "bottleneck": "Domestic, non-PFE battery manufacturing capacity",
-      "revenue_mechanism": "Transferable production tax credits monetized for cash",
+      "industry": "U.S. battery manufacturing",
+      "bottleneck": "Domestic battery-component production eligible for the credit, with prohibited-foreign-entity limits after December 31, 2025",
+      "revenue_mechanism": "Refundable production credits monetized for cash; Eos sold remaining 2025 credits for $10.997 million in the third quarter",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026011961/eose-20251231.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
       "published_date": null
     },
     {
       "country": "United States",
-      "policy": "OBBBA prohibited foreign entity (FEOC) restrictions on storage ITC (48E) and 45X credits",
-      "stage": "implementation",
-      "industry": "energy storage",
-      "bottleneck": "Chinese-dominated battery supply chain becomes ineligible for credits",
-      "revenue_mechanism": "Customers seeking ITC eligibility favor FEOC-compliant domestic suppliers like Eos",
-      "evidence_of_company_revenue": false,
-      "source_url": "https://www.morganlewis.com/pubs/2026/03/how-feoc-rules-are-reshaping-energy-storage-tax-credit-eligibility",
-      "published_date": null
-    },
-    {
-      "country": "United States",
-      "policy": "DOE Loan Programs Office loan facility (multi-tranche, ~$178M drawn through Q3 2026)",
+      "policy": "Department of Energy Loan Programs Office / Federal Financing Bank loan facility, up to the tranche commitments described in the Form 10-Q, with about $178 million drawn",
       "stage": "implementation",
       "industry": "battery manufacturing",
-      "bottleneck": "Capital for automated production lines",
-      "revenue_mechanism": "Low-cost debt funding capacity expansion",
+      "bottleneck": "Capital for automated production lines at the eligible project",
+      "revenue_mechanism": "Low-cost debt for factory investment, not product revenue",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
       "published_date": null
+    },
+    {
+      "country": "United States",
+      "policy": "NYSERDA bulk storage program, first-round awards of less than one-third of a 3 gigawatt target",
+      "stage": "implementation",
+      "industry": "grid energy storage",
+      "bottleneck": "State selection of storage projects; no Eos project was selected in round one",
+      "revenue_mechanism": "Selected projects would buy long-duration storage systems",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
+      "published_date": "2026-11-05"
     }
   ],
   "key_risks": [
     {
-      "risk": "Persistently negative gross margins and large adjusted EBITDA losses ($63.8M in Q3 2026)",
+      "risk": "Gross margin was negative 53% and adjusted EBITDA loss was $63.8 million in the third quarter, so volume growth is not yet covering manufacturing cost",
       "severity": "high",
       "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827/",
       "published_date": "2026-11-05"
     },
     {
-      "risk": "Revenue concentration in related party (FPUSA JV): 83% of Q3 volume",
-      "severity": "high",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
-      "published_date": "2026-11-05"
-    },
-    {
-      "risk": "Manufacturing consolidation reduces Q4 capacity and may shift shipment timing; guidance already cut to lower half of range",
-      "severity": "medium",
-      "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-energy-enterprises-reports-third-quarter-2026-revenue-827/",
-      "published_date": "2026-11-05"
-    },
-    {
-      "risk": "Significant convertible debt, warrants and preferred conversion shares create dilution overhang and fair-value earnings volatility",
+      "risk": "Related-party revenue was $68.447 million of $82.731 million in the quarter and one customer was about 76.8% of revenue, tied to the Frontier Power USA venture Eos funded",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
       "published_date": null
     },
     {
-      "risk": "Backlog declined sequentially (5%) as bookings lagged shipments; late-stage pipeline depends on project financing",
+      "risk": "Principal debt was $1.040 billion, including $650 million of convertible notes, and the July and August 2026 equity and warrant issuances plus preferred anti-dilution added a large share overhang",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "published_date": null
+    },
+    {
+      "risk": "Operating cash use was $261.6 million over nine months and the company says it will keep relying on outside capital until profitability; DOE may stop funding if conditions are missed",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm",
+      "published_date": null
+    },
+    {
+      "risk": "Backlog fell 5% sequentially, more than half of 3.5 GWh of late-stage opportunities depends on financing, and no Eos project was selected in the first NYSERDA round",
       "severity": "medium",
       "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/05/eos-energy-eose-q3-2026-earnings-call-transcript/",
       "published_date": "2026-11-05"
@@ -224,26 +270,26 @@
   ],
   "dilution_events_last_12m": [
     {
-      "description": "$600M 1.75% convertible senior notes due 2031 (initial conversion ~$16.29/share)",
-      "date": "2025-11-24",
-      "source_url": "https://investors.eose.com/static-files/3cb95526-03ba-453b-ad60-aff26f0871d6"
+      "description": "Registered direct offering closed July 1, 2026: 13,683,634 shares plus 6,004,378 warrants exercisable at $5.481, about $74.9 million net proceeds to Hudson Bay Master Fund",
+      "date": "2026-07-01",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm"
     },
     {
-      "description": "Registered direct offering to Hudson Bay: 13,683,634 shares + 6,004,378 warrants (exercise $5.481), ~$75M",
-      "date": "2026-06-30",
-      "source_url": "https://investors.eose.com/news-releases/news-release-details/eos-announces-pricing-registered-direct-offering-common-stock/"
-    },
-    {
-      "description": "Rights offering closed: 6,885,218 shares + 3,019,242 warrants ($5.481), ~$37.7M gross",
+      "description": "Rights offering closed August 3, 2026: 6,885,218 shares plus 3,019,242 warrants exercisable at $5.481, about $37.7 million gross proceeds",
       "date": "2026-08-03",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm"
     },
     {
-      "description": "Anti-dilution adjustments increased common shares issuable on Series B-1 to B-4 preferred conversion by ~15.1M shares",
+      "description": "Anti-dilution from those offerings increased common shares issuable on Series B-1, B-2, B-3 and B-4 preferred conversion by 4,127,183, 3,722,271, 4,943,806 and 2,289,962 shares respectively, and a down-round deemed dividend of about $13.802 million was recorded",
       "date": null,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm"
+    },
+    {
+      "description": "On August 4, 2026 the Cerberus SPA warrant increased by 1,159,110 shares to 44,435,304 shares issuable at $0.01",
+      "date": "2026-08-04",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/eose-20260930.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "FY2025 10-K states management concluded there is no longer substantial doubt about going concern after 2025 capital raises; no going-concern language found in the Q3 2026 10-Q. The Nov 2025 convertible note 8-K date is from the investor-site filename ('filed 11/24/2025'). Q4 2026 earnings date not yet announced."
+  "notes": "The September 30, 2026 Form 10-Q discloses continued reliance on outside capital, a $2.1937 billion accumulated deficit and $261.6 million of operating cash use, but the text reviewed does not state substantial doubt about the ability to continue as a going concern. The November 2025 $600 million convertible issuance is outside a strict twelve-month window from December 4, 2026 and is reported as outstanding debt rather than as a dilution event. The earnings release balance sheet shows shareholders' deficit of $460.012 million and mezzanine preferred stock of $463.746 million. No company announcement after the November 5, 2026 earnings release was found. The 10-Q filing date is not printed in the filing body used here, so those published dates are null. Warranty reserve ended the quarter at $15.156 million versus $5.669 million in the comparative period."
 }
