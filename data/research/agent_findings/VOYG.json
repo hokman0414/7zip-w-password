@@ -1,0 +1,272 @@
+{
+  "ticker": "VOYG",
+  "company": "Voyager Technologies, Inc.",
+  "researched_at": "2026-12-07T18:39:50Z",
+  "agent_id": "research-agent-a",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the quarter ended September 30, 2026, Voyager reported net sales of $88.715 million, up 124.1% from $39.587 million, and nine-month net sales of $176.707 million, up 47.5% from $119.768 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 gross profit was $10.231 million and the operating loss was $61.903 million, versus gross profit of $6.090 million and an operating loss of $24.043 million a year earlier, and net loss attributable to Voyager was $55.680 million, or $0.91 per share, versus $16.273 million, or $0.28 per share.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Voyager said Q3 2026 gross margin was 11.5%, down from 15.4% in Q3 2025, primarily because of investments in manufacturing capacity and strategic programs.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm",
+      "source_title": "Voyager Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The nine-month gross-profit decline is in the Form 10-Q: gross profit was $13.142 million for the nine months ended September 30, 2026, versus $19.885 million a year earlier, a 33.9% decrease, while cost of sales rose 63.8% to $163.565 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "military",
+      "topic": "backlog",
+      "claim": "Voyager ended Q3 2026 with a record $742 million backlog, up from $336 million at June 30, 2026 and $266 million at December 31, 2025, including $347 million added with the Astrobotic acquisition, and reported quarterly bookings of $116 million, a 1.3x book-to-bill ratio, and trailing-twelve-month bookings of $329 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm",
+      "source_title": "Voyager Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "Voyager raised the low end of full-year 2026 revenue guidance by $10 million to $285 million–$305 million, which it said represents expected year-over-year growth of approximately 72%–84%.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm",
+      "source_title": "Voyager Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Cash used in operating activities was $113.731 million for the nine months ended September 30, 2026, versus $45.964 million a year earlier, and capital expenditures were $114.839 million, of which $62.140 million was in the Starlab Space Stations segment.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "Starlab Space Stations recorded no net sales in Q3 2026 or in the first nine months of 2026, with segment Adjusted EBITDA of negative $7.468 million and negative $19.512 million in those periods, while Defense and Space Technologies had Q3 net sales of $88.790 million and Adjusted EBITDA of negative $9.820 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "As of September 30, 2026, Starlab had achieved 39 milestones and generated $212.5 million of cumulative milestone cash receipts since inception, including $1.5 million in the third quarter, and the company said signed commercial reservations were approximately $700 million, up from approximately $500 million the prior quarter.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm",
+      "source_title": "Voyager Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-02"
+    },
+    {
+      "dimension": "military",
+      "topic": "contract",
+      "claim": "On June 30, 2026, NASA awarded Astrobotic $297.9 million under the Commercial Lunar Payload Services initiative for two Moon Base deliveries, each scheduled to launch in late 2028 and to carry three NASA payloads to a site near the Gruithuisen Domes.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/",
+      "source_title": "NASA Awards More Moon Base Science, Previews New Opportunities",
+      "published_date": "2026-06-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "On July 10, 2026, Voyager acquired Astrobotic Technology, Inc. for $275.4 million, consisting of $96.1 million in cash, $63.1 million in equity, and $116.2 million of contingent consideration; $69.5 million of that contingent consideration was later settled with $38.2 million of cash and $31.3 million of equity, and up to $59.3 million of contingent consideration remained at September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "contract",
+      "claim": "After the July 10, 2026 closing, Astrobotic contributed $31.204 million of net sales and a $1.783 million net loss to Voyager's Q3 results, and the current accrued contract-loss provision rose to $23.1 million from $0.589 million, which the company said was primarily from firm-fixed-price contracts assumed in the Astrobotic acquisition.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Unaudited pro forma results presented as if Astrobotic had been acquired on January 1, 2025 show an Astrobotic column net loss of $77.669 million on $12.343 million of net sales for the nine months ended September 30, 2026, and a pro forma combined net loss of $223.822 million versus the $146.153 million Voyager column in that table.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On September 28, 2026, Voyager issued $402.5 million principal of 0% convertible senior notes due October 15, 2032, at an initial conversion price of about $40.82 per share, initially convertible into about 9.9 million Class A shares and up to 12,818,457 shares at the maximum conversion rate, and it spent about $52.5 million of the proceeds on capped calls with a cap price of $78.50.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026, the 0.75% convertible senior notes due November 15, 2030 had $460.0 million principal outstanding, an initial conversion price of about $30.98, a maximum of 19,303,394 Class A shares potentially issuable, and a fair value of $567.0 million versus a net carrying amount of $449.537 million, and the company said conversion conditions had not been met.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026, cash and cash equivalents were $553.613 million, convertible notes net were $841.070 million, and the accumulated deficit was $532.080 million; the $250 million revolving credit facility, increased by $50 million on July 6, 2026, was undrawn, and management said existing cash and cash from operations should fund operations for at least one year from the November 3, 2026 issuance date while also saying the company will need to raise additional funds for its long-term plans.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "source_title": "Voyager Technologies Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Management said nine-month sales growth reflected defense and national-security demand and recent acquisitions, partially offset by the wind-down of lower-margin space service contracts.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm",
+      "source_title": "Voyager Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-02"
+    },
+    {
+      "dimension": "political",
+      "topic": "policy",
+      "claim": "NASA's Commercial LEO Destination Contract schedule lists a final RFP release on October 9, 2026, industry proposals due on December 14, 2026, and a planned contract award in spring 2027.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.nasa.gov/johnson/jsc-procurement/cldc/",
+      "source_title": "NASA Commercial Low Earth Orbit Destination Contract acquisition page",
+      "published_date": "2026-11-30"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "NASA Commercial LEO Destination Contract industry proposals due",
+      "expected_date": "2026-12-14",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.nasa.gov/johnson/jsc-procurement/cldc/"
+    },
+    {
+      "event": "NASA Commercial LEO Destination Contract award, planned for spring 2027",
+      "expected_date": null,
+      "date_confidence": "estimated",
+      "source_url": "https://www.nasa.gov/johnson/jsc-procurement/cldc/"
+    },
+    {
+      "event": "Griffin-1 lunar mission launch, which Voyager said it was preparing for late 2026 after completing acceptance testing",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "NASA Commercial Low Earth Orbit Destination Contract, the follow-on procurement for commercial space stations after the International Space Station",
+      "stage": "implementation",
+      "industry": "Commercial space stations",
+      "bottleneck": "NASA is procuring commercial low-Earth-orbit destinations to replace ISS capability, and Phase 2 proposals are due December 14, 2026 with an award planned for spring 2027.",
+      "revenue_mechanism": "Starlab milestone payments from NASA during station development, and a potential Phase 2 services award if Voyager's Starlab team is selected.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm",
+      "published_date": "2026-11-02"
+    },
+    {
+      "country": "United States",
+      "policy": "NASA lunar delivery award secured through Astrobotic, which Voyager said expanded lunar backlog",
+      "stage": "funded",
+      "industry": "Lunar landers",
+      "bottleneck": "NASA is contracting commercial providers for lunar payload deliveries rather than flying every cargo mission itself.",
+      "revenue_mechanism": "Voyager said it secured a $298 million NASA award through Astrobotic and that the award expanded lunar backlog.",
+      "evidence_of_company_revenue": true,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm",
+      "published_date": "2026-11-02"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Voyager is still loss-making at scale: Q3 operating loss was $61.9 million, nine-month operating cash use was $113.7 million, and management said additional equity or debt will be needed for long-term plans even though it believes current cash covers at least the next year.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "published_date": "2026-11-03"
+    },
+    {
+      "risk": "Convertible notes create a large dilution overhang: $402.5 million of 2032 notes can convert into as many as 12.8 million shares and $460 million of 2030 notes can convert into as many as 19.3 million shares, against 56.3 million Class A shares outstanding at September 30, 2026.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "published_date": "2026-11-03"
+    },
+    {
+      "risk": "Starlab has produced no reported segment revenue, continues to consume cash and R&D, and the $20 million Starlab revolving credit facility matures on denial of a NASA contract as well as on its three-year term; the Phase 2 award is not yet made.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "published_date": "2026-11-03"
+    },
+    {
+      "risk": "Astrobotic brought a $23.1 million current contract-loss provision on firm-fixed-price contracts and a pro forma column loss of $77.7 million for the pre-close portion of 2026, and up to $59.3 million of contingent consideration remains.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm",
+      "published_date": "2026-11-03"
+    }
+  ],
+  "dilution_events_last_12m": [
+    {
+      "description": "Private placement of $402.5 million principal of 0% convertible senior notes due October 15, 2032, initially convertible into about 9.9 million Class A shares and up to 12,818,457 shares at the maximum rate; about $52.5 million of proceeds were used for capped calls with a $78.50 cap.",
+      "date": "2026-09-28",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm"
+    },
+    {
+      "description": "Astrobotic acquisition consideration included $63.1 million of equity at closing, and a further $31.3 million of equity was issued in Q3 2026 to settle contingent consideration.",
+      "date": "2026-07-10",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm"
+    }
+  ],
+  "going_concern_warning": false,
+  "notes": "Disclosure controls were reported effective as of September 30, 2026, and the 10-Q does not use substantial-doubt or going-concern language; management says cash covers at least one year from November 3, 2026. The November 2, 2026 earnings release cites $815.7 million of total liquidity and $262.1 million of available revolver capacity, which does not match the 10-Q description of a $250 million undrawn revolving facility plus an uncommitted accordion of up to $150 million, so liquidity findings use the 10-Q. NASA states the Astrobotic Moon Base award as $297.9 million; Voyager's earnings release rounds it to $298 million. The $460 million 0.75% notes were issued on November 12, 2025 with a $25 million greenshoe on November 24, 2025, just outside a strict trailing-twelve-month window from December 7, 2026, so they are disclosed as outstanding dilution but not listed as a last-12-month issuance. No customer-concentration percentage, material weakness, delisting notice, or short-seller report was found. Griffin-1 timing is unresolved: the November 2 earnings release says preparations for a late-2026 launch, while a December 4, 2026 Aerospace America article reported a January launch target. The 2030 convertible issuance date and Class B voting ratio were not re-verified beyond the 10-Q statement that Class B rights differ on voting, conversion, and transfer."
+}

@@ -102,6 +102,11 @@
       "as_of": "2026-12-04",
       "source": "historic fill",
       "gap": "SPY e3f23a4d-b7ca-5fe0-8c9c-4bdd2765ea70 buy at 736.31 vs later print 735.01 (-0.2%). That print is outside the regular session, so the lesson waits."
+    },
+    {
+      "as_of": "2026-12-07",
+      "source": "historic fill",
+      "gap": "SPY buy at 736.31 vs regular price 721.3 (-2.0%). No shared trim fraction moves."
     }
   ],
   "scored_ref_ids": [
@@ -115,6 +120,7 @@
     "b6fe14cf-44f1-5085-97ba-0e50a75127d5",
     "ce842aa4-909c-5044-af55-2b6c9f2bef6e",
     "e2c07266-dbbe-527b-a0bd-7d047ffbc948",
+    "e3f23a4d-b7ca-5fe0-8c9c-4bdd2765ea70",
     "f8d47bf1-59aa-53be-8b1f-2498ed2f27bf"
   ]
 }

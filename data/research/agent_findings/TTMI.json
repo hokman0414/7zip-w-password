@@ -1,0 +1,232 @@
+{
+  "ticker": "TTMI",
+  "company": "TTM Technologies, Inc.",
+  "researched_at": "2026-12-07T18:39:50Z",
+  "agent_id": "research-agent-a",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the quarter ended September 28, 2026, TTM reported net sales of $1,203.855 million, up 59.9% from $752.736 million, gross margin of 24.2% versus 20.8%, operating income of $162.253 million versus $71.906 million, and GAAP net income of $84.803 million, or $0.79 diluted, versus $0.50 diluted.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Nine-month 2026 net sales were $3,053.885 million versus $2,132.025 million, operating margin was 11.3% versus 8.6%, and diluted GAAP EPS was $2.03 versus $1.21.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "technological",
+      "topic": "customer",
+      "claim": "Commercial segment sales rose 92.7% to $787.882 million in Q3 2026 from $408.920 million, and commercial segment operating margin rose to 21.1% from 14.7%, which the company attributed to AI data-center buildout and medical, industrial, and instrumentation demand.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "military",
+      "topic": "customer",
+      "claim": "Aerospace and Defense segment sales rose 20.9% to $416.540 million in Q3 2026 from $344.482 million, and segment operating margin rose to 18.5% from 16.3%, which the company attributed to defense budget spending, missiles and munitions, mission systems, and specialty assemblies.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Q3 2026 Data Center and Networking sales were $498.015 million, which the company reported as 41% of net sales, versus $231.408 million and 30% a year earlier, while Aerospace and Defense was 34% versus 45%, Medical, Industrial, and Instrumentation was 18% versus 14%, and Automotive was 7% versus 11%.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "military",
+      "topic": "backlog",
+      "claim": "TTM reported a Q3 2026 book-to-bill of 2.13, Aerospace and Defense program backlog of $2.0 billion, adjusted EBITDA of $242.3 million or 20.1% of net sales, and non-GAAP net income of $1.46 per diluted share versus GAAP diluted EPS of $0.79.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investors.ttm.com/news-events/press-releases/detail/420/ttm-technologies-inc-reports-third-quarter-2026-results",
+      "source_title": "TTM Technologies reports third quarter 2026 results",
+      "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "TTM guided Q4 2026 net sales of $1.42 billion to $1.44 billion and non-GAAP EPS of $1.77 to $1.83, full-year 2026 net sales of $4.47 billion to $4.49 billion and non-GAAP EPS of $4.97 to $5.03, and a preliminary 2027 outlook of $6.5 billion to $6.75 billion of net sales and non-GAAP EPS of $8.10 to $8.90, excluding acquisitions that had not closed.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investors.ttm.com/news-events/press-releases/detail/420/ttm-technologies-inc-reports-third-quarter-2026-results",
+      "source_title": "TTM Technologies reports third quarter 2026 results",
+      "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "TTM said it could not provide a GAAP reconciliation for the non-GAAP EPS outlook because restructuring, impairments, unusual gains and losses, foreign-exchange translation, and tax adjustments are too variable to predict without unreasonable effort.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investors.ttm.com/news-events/press-releases/detail/420/ttm-technologies-inc-reports-third-quarter-2026-results",
+      "source_title": "TTM Technologies reports third quarter 2026 results",
+      "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "On September 24, 2026, TTM issued $500 million of 6.750% senior notes due October 1, 2034, and on September 30, 2026, after the quarter ended, it closed the Epiq acquisition for $1.1 billion in cash funded with those notes and new incremental term loans of $300 million due May 30, 2031 and $800 million due September 30, 2033; Epiq's results are not in the Q3 financial statements.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Management said net leverage as of September 30, 2026, after the Epiq closing, was 2.8x pro-forma adjusted EBITDA, and that it expects leverage to be within a 1.5x to 2.0x target by the expected closing of the Ophir Optics acquisition.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investors.ttm.com/news-events/press-releases/detail/420/ttm-technologies-inc-reports-third-quarter-2026-results",
+      "source_title": "TTM Technologies reports third quarter 2026 results",
+      "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "On October 19, 2026, TTM agreed to buy the Ophir Optics business from MKS Inc. for $650 million in cash, or 10.3x expected fiscal 2027 adjusted EBITDA, and said the proposed acquisition is not included in current guidance.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://investors.ttm.com/news-events/press-releases/detail/420/ttm-technologies-inc-reports-third-quarter-2026-results",
+      "source_title": "TTM Technologies reports third quarter 2026 results",
+      "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "TTM closed the Swiss Technology Group acquisition on September 16, 2026 for $401.2 million of cash, using $369.1 million net of cash acquired, and recorded derivative losses of $6.103 million in Q3 and $20.097 million for the nine months on instruments tied to the Swiss-franc purchase price, with the cross-currency swap a $10.1 million net fair-value liability at September 28, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Sales to TTM's five largest OEM customers were 42% of Q3 2026 net sales and 44% of nine-month net sales, compared with 45% and 44% in the year-earlier periods.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "political",
+      "topic": "supply",
+      "claim": "About 63% of Q3 2026 net sales and 59% of nine-month net sales came from non-U.S. operations; $241.1 million of $876.3 million of cash was held by foreign subsidiaries, primarily in China; both the U.S. and Chinese governments have put printed circuit boards on tariff lists; and China controls conversion of renminbi into foreign currencies.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "TTM expects 2026 capital expenditures of $410 million to $430 million and said the range was increased primarily because of a plan to invest an additional $400 million in capacity expansion to support AI-infrastructure demand; nine-month purchases of property, plant, and equipment and other assets were $251.6 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 stock-based compensation was $24.090 million versus $11.611 million a year earlier, nine-month stock-based compensation was $61.738 million versus $29.586 million, and Q3 acquisition-related and other charges were $13.564 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 28, 2026, debt net of discount and issuance costs was $1,643.9 million, including $498.0 million of senior notes due 2029, $491.0 million of the new senior notes due 2034, $394.9 million on the amended term loan, and $260.0 million on the revolver; the company later repaid $180 million of revolver borrowings, was in compliance with a revolver leverage cap of 4.50 to 1, and said cash from operations, cash on hand, and available debt should cover anticipated capital spending, acquisitions, debt service, and working capital for the next 12 months.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "source_title": "TTM Technologies Form 10-Q for the quarter ended September 28, 2026",
+      "published_date": "2026-10-28"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Q3 2026 cash from operations was $154.711 million and free cash flow was $74.790 million, and nine-month operating cash flow was $272.883 million versus $228.952 million a year earlier.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investors.ttm.com/news-events/press-releases/detail/420/ttm-technologies-inc-reports-third-quarter-2026-results",
+      "source_title": "TTM Technologies reports third quarter 2026 results",
+      "published_date": "2026-10-22"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Expected closing of the Merlin Circuit Technology, Merlin Flex, and ILFA GmbH acquisitions, which the company said are immaterial and excluded from guidance",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm"
+    },
+    {
+      "event": "Expected closing of the $650 million Ophir Optics acquisition",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm"
+    }
+  ],
+  "policy_links": [],
+  "key_risks": [
+    {
+      "risk": "Debt-funded acquisitions jumped the balance sheet: a $1.1 billion cash purchase of Epiq closed September 30, 2026 using $500 million of 6.75% notes plus $1.1 billion of incremental term loans, pro forma net leverage was 2.8x, and a further $650 million cash deal for Ophir is signed for a second-quarter 2027 close.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "published_date": "2026-10-28"
+    },
+    {
+      "risk": "Five OEM customers accounted for 42% of Q3 net sales, and Data Center and Networking is now 41% of sales, so an AI-infrastructure pause would hit the segment that drove the 92.7% commercial sales increase.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "published_date": "2026-10-28"
+    },
+    {
+      "risk": "About 63% of Q3 sales were from non-U.S. operations, a large share of cash sits in China, printed circuit boards are on U.S. and Chinese tariff lists, and China restricts renminbi convertibility.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "published_date": "2026-10-28"
+    },
+    {
+      "risk": "Currency hedges around the Swiss Technology Group deal produced $20.1 million of realized and unrealized derivative losses in the first three quarters, and the cross-currency swap was a $10.1 million liability at quarter end.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1116942/000119312526435875/ttmi-20260928.htm",
+      "published_date": "2026-10-28"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "No equity offering, ATM, convertible, or warrant issuance was found in the last 12 months. The September 2026 financing was straight debt. Issued common shares stayed at 115.197 million; shares outstanding rose to 105.375 million from 103.379 million at December 29, 2025 as treasury shares were used, consistent with stock compensation rather than a public offering. On October 26-27, 2026, after quarter end, TTM spent about $100 million to repurchase 1.2 million shares, exhausting the 2025 authorization, and the board authorized a new $100 million program through October 27, 2027. Disclosure controls were reported effective as of September 28, 2026, with no material weakness identified in the 10-Q, and known litigation was described as not reasonably expected to be material. The 2.8x leverage figure and the 10.3x Ophir multiple come from the October 22, 2026 earnings release; the 10-Q confirms the $650 million price and a second-quarter 2027 expected close but does not repeat the multiple. No named statute was found that ties a specific appropriation to TTM orders, so policy_links is empty even though the 10-Q cites defense budget spending and PCB tariffs. Q4 earnings date was not found, so it is not listed as a catalyst. The nine-month operating-cash-flow figure of $272.9 million is in the 10-Q; the quarterly $154.7 million operating cash flow and $74.8 million free cash flow are in the earnings release."
+}

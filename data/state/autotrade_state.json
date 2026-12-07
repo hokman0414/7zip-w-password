@@ -1,5 +1,5 @@
 {
-  "executions": 14,
+  "executions": 15,
   "high_water_mark": 12451.647455273109,
   "last_trades": {
     "AMD": {
@@ -43,8 +43,8 @@
       "side": "sell"
     },
     "SPY": {
-      "at": "2026-12-03T15:19:24.965305+00:00",
-      "ref_id": "e3f23a4d-b7ca-5fe0-8c9c-4bdd2765ea70",
+      "at": "2026-12-07T18:50:18.650122+00:00",
+      "ref_id": "7279ed3c-3575-5826-aee4-276abcdcae18",
       "side": "buy"
     }
   }

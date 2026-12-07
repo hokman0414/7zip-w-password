@@ -1,0 +1,222 @@
+{
+  "ticker": "IMAX",
+  "company": "IMAX Corporation",
+  "researched_at": "2026-12-07T18:39:50Z",
+  "agent_id": "research-agent-a",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the quarter ended September 30, 2026, IMAX reported revenue of $174.552 million, up from $106.654 million, gross margin of $126.302 million, operating income of $74.876 million versus $29.045 million, and net income attributable to common shareholders of $113.805 million, or $1.96 diluted, versus $20.657 million, or $0.37 diluted.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Nine-month 2026 revenue was $358.773 million versus $285.005 million, operating income was $105.601 million versus $60.125 million, and diluted earnings per share attributable to common shareholders were $2.35 versus $0.62.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "IMAX generated quarterly global box office of $712.1 million, its highest-grossing quarter, led by The Odyssey at $538 million, which the company said was the first theatrical release shot entirely with IMAX film cameras and its highest-grossing film.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The Odyssey accounted for $538 million of IMAX's $712.1 million quarterly global box office, while local-language films contributed $36.5 million in the quarter, led by the Chinese title All Wishes Come True.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 net income attributable to common shareholders includes a $36.7 million, or $0.63 per diluted share, valuation-allowance release related to Canadian deferred tax assets expected to be used in future years, and the quarter's total income-tax recovery was $43.302 million versus a $5.205 million expense a year earlier; the company released $59.0 million of valuation allowance in the quarter.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070630/imax-q32026epr.htm",
+      "source_title": "IMAX Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "IMAX recorded a $6.788 million goodwill impairment equal to the entire remaining goodwill of the Streaming and Consumer Technology reporting unit, which it attributed to a third-quarter shift in product and service offerings, the cash flows those offerings are projected to generate, and organizational changes.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "product",
+      "claim": "In Q3 2026, Content Solutions revenue was $94.0 million and gross margin was $71.7 million, or 76%, versus $44.8 million and $31.9 million, Technology Products and Services revenue was $77.3 million and gross margin was $53.4 million versus $60.4 million and $34.8 million, and IMAX said it delivered 6.7% of third-quarter industry global box office on less than 1% of worldwide screens.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070630/imax-q32026epr.htm",
+      "source_title": "IMAX Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "backlog",
+      "claim": "IMAX system backlog was 409 systems at September 30, 2026, down from 478 a year earlier, and Greater China backlog was 188 versus 227, with the company stating that Greater China backlog changes included cancellation of 17 system locations no longer considered beneficial to IMAX and its exhibition customers.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "capacity",
+      "claim": "The commercial multiplex network grew to 1,820 systems at September 30, 2026 from 1,759 a year earlier, and total systems were 1,887 in 91 countries, of which 808 commercial multiplexes were in Greater China; the company estimates a 4,466-location addressable multiplex market and 41% penetration.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "IMAX installed 32 systems in Q3 2026 versus 38 a year earlier and 89 in the first nine months versus 95, while system signings were 20 versus 19 in the quarter and 79 versus 142 year to date, with the 2025 year-to-date total including 70 traditional joint-revenue-sharing signings with AMC Entertainment.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Greater China revenue was $28.394 million in Q3 2026 versus $20.270 million a year earlier, but nine-month Greater China revenue fell to $62.843 million from $78.072 million, which the company tied in part to a weaker 2026 Chinese New Year compared with Ne Zha 2 in 2025.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "political",
+      "topic": "other",
+      "claim": "Of $207.9 million of cash and cash equivalents at September 30, 2026, $171.6 million was held outside Canada and $121.8 million was held in the People's Republic of China, up from $97.2 million in the PRC at December 31, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026, IMAX reported $208 million of cash, $641 million of available liquidity, including $375 million of revolving capacity and $58 million under IMAX China revolvers, and $251 million of total debt excluding deferred financing costs; the 2025 issuance of $250 million of 0.750% convertible senior notes due 2030 remains outstanding, with capped calls struck at a $57.10 cap.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070630/imax-q32026epr.htm",
+      "source_title": "IMAX Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Q3 2026 diluted weighted-average shares were 58.0 million versus 55.0 million basic because the average market price exceeded the conversion price of the convertible notes and the notes were dilutive; the company did not repurchase shares in the quarter, and about $237 million remained of a $500 million repurchase authorization extended through June 30, 2027.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070630/imax-q32026epr.htm",
+      "source_title": "IMAX Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "competition",
+      "claim": "IMAX said its trailing-twelve-month box-office market share at September 30, 2026 was 6.2% domestic and 4.5% global.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "An ICC award of $11.3 million plus daily interest against E-City was recognized by the Commercial Appellate Division of the Bombay High Court on December 30, 2025, the E-City parties have appealed to the Supreme Court of India, and IMAX has recognized no amounts related to the award.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "The 10-Q says the 2027 IMAX film slate was more than 65% full and was expected to include more than 12 Filmed For IMAX releases, including Star Wars: Starfighter and the Superman sequel Man of Tomorrow.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "source_title": "IMAX Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Dune: Part Three theatrical release in theaters and IMAX across North America",
+      "expected_date": "2026-12-18",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.warnerbros.com/movies/dune-part-three"
+    },
+    {
+      "event": "2027 IMAX slate, which the company said was more than 65% full and expected to include more than 12 Filmed For IMAX releases, including Star Wars: Starfighter and Man of Tomorrow",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm"
+    }
+  ],
+  "policy_links": [],
+  "key_risks": [
+    {
+      "risk": "Greater China is 808 of 1,820 commercial multiplexes, held $121.8 million of the company's cash, and produced a nine-month revenue decline to $62.8 million from $78.1 million, while 17 Greater China backlog locations were cancelled.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "Quarterly results were highly concentrated in one title: The Odyssey contributed $538 million of $712.1 million of IMAX box office, so a thinner 2027 slate or a miss on Dune: Part Three would hit both box-office rent and Content Solutions revenue.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070652/imax-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "About $0.63 of the $1.96 Q3 diluted EPS was a non-cash Canadian valuation-allowance release tied to tax assets expected to be used in future years, and the company wrote off the remaining $6.8 million of Streaming and Consumer Technology goodwill.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070630/imax-q32026epr.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "The $250 million 0.750% convertible notes due 2030 were dilutive in Q3 2026 because the share price was above the conversion price, lifting diluted shares to 58.0 million from 55.0 million basic.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921582/000162828026070630/imax-q32026epr.htm",
+      "published_date": "2026-11-05"
+    }
+  ],
+  "dilution_events_last_12m": [],
+  "going_concern_warning": false,
+  "notes": "No going-concern language or material weakness was found. Management concluded disclosure controls were effective as of September 30, 2026. The Q3 earnings release says year-to-date system signings were over 100, while the 10-Q table reports 79 signings for the nine months ended September 30, 2026; findings use the 10-Q count and note that 2025 included 70 AMC joint-revenue-sharing signings. The $250 million convertible notes are described as issued in 2025 without a date inside the trailing twelve months, so they are not listed as a last-12-month dilution event. The $59.0 million valuation-allowance release is in the 10-Q; the $0.63 per-share portion is in the earnings release. No enacted government policy was found that the sources tie directly to IMAX revenue. The E-City arbitration award remains unrecognized and on appeal in India. Cash-flow repurchase of $13.737 million appears in the nine-month cash-flow statement, consistent with no repurchases during the third quarter itself."
+}
