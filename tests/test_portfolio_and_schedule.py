@@ -43,6 +43,37 @@ def test_no_buys_without_qualified_research():
     assert any(p["kind"] == "no_buy" for p in props)
 
 
+def test_research_buy_budget_ignores_names_already_held():
+    from types import SimpleNamespace
+    from silent_stocks.models import Status
+    from silent_stocks.portfolio_risk import Holding
+
+    def name(ticker, score, price):
+        return SimpleNamespace(ticker=ticker, status=Status.QUALIFIED, price=price,
+                               tally=SimpleNamespace(independent_yes=score, threshold=80))
+
+    held = Holding("HELD", 1, 100.0, [], value=100.0, weight=0.01)
+    risk = {"total_value": 10000.0, "cash": 700.0, "cash_spendable": 700.0, "portfolio_beta": 1.0,
+            "option_level": None, "holdings": [held]}
+    props = propose(risk, {"HELD": name("HELD", 90, 100.0), "NEW": name("NEW", 85, 10.0)})
+    buys = [p for p in props if p["kind"] == "research_buy"]
+    assert [p["symbol"] for p in buys] == ["NEW"]
+    assert buys[0]["dollar_amount"] == 200.0
+    assert buys[0]["ref_price"] == 10.0
+
+
+def test_no_buy_names_the_best_score():
+    from types import SimpleNamespace
+    from silent_stocks.models import Status
+
+    report = SimpleNamespace(ticker="TWIN", status=Status.DISQUALIFIED, price=23.0,
+                             tally=SimpleNamespace(independent_yes=39, threshold=80), vetoes=[])
+    held = snapshot()
+    props = propose(assess(held), reports={"TWIN": report})
+    line = next(p["rationale"] for p in props if p["kind"] == "no_buy")
+    assert "TWIN 39/100" in line and "The gate is 80" in line
+
+
 def _report(vetoes: list[str]):
     from types import SimpleNamespace
     return SimpleNamespace(status=SimpleNamespace(value="DISQUALIFIED"),

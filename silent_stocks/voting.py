@@ -139,7 +139,9 @@ def decide_status(tally_: VoteTally, vetoes: list[RiskVeto], bull_meets_double: 
     if not has_research:
         return Status.DISCOVERY, "screened on filings/market data only; research assignments pending"
     if tally_.passes_gate and bull_meets_double and red_team_survives:
-        return Status.QUALIFIED, "passed 80/100 independent-evidence gate, bull case >= 2x, survived red team"
+        return Status.QUALIFIED, (
+            f"passed {tally_.threshold}/100 independent-evidence gate, bull case >= 2x, survived red team"
+        )
     if tally_.passes_gate:
         why = "bull case below 2x" if not bull_meets_double else "red-team challenge not survived"
         return Status.UNDER_REVIEW, f"passed vote gate but {why}"

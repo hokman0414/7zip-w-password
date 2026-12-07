@@ -117,6 +117,24 @@ def test_cooldown_and_record_roundtrip(settings, armed_env):
     assert plan["orders"] == [] and "cooldown" in plan["rejected"][0]["reason"]
 
 
+def test_cooldown_counts_new_york_dates(settings, armed_env):
+    monday_afternoon = datetime(2026, 11, 9, 13, 50, tzinfo=ET).astimezone(timezone.utc)
+    wednesday_open = datetime(2026, 11, 11, 9, 45, tzinfo=ET).astimezone(timezone.utc)
+    thursday_open = datetime(2026, 11, 12, 9, 45, tzinfo=ET).astimezone(timezone.utc)
+    st = {"high_water_mark": None, "last_trades": {"AAA": {"side": "sell", "at": monday_afternoon.isoformat()}}}
+    blocked = plan_orders(cfg(), settings, [SELL], doc(captured=wednesday_open), [], wednesday_open, st)
+    assert blocked["orders"] == [] and "cooldown" in blocked["rejected"][0]["reason"]
+    opened = plan_orders(cfg(), settings, [SELL], doc(captured=thursday_open), [], thursday_open, st)
+    assert [o["symbol"] for o in opened["orders"]] == ["AAA"]
+
+
+def test_new_buy_keeps_the_proposal_price_for_drift(settings, armed_env):
+    buy = {"symbol": "NEW", "side": "buy", "dollar_amount": 100.0, "kind": "research_buy",
+           "rationale": "r", "ref_price": 22.5}
+    plan = plan_orders(cfg(), settings, [buy], doc(cash=500), [], MONDAY_10, load_state(settings))
+    assert plan["orders"][0]["ref_price"] == 22.5
+
+
 def test_record_refuses_account_number(settings):
     with pytest.raises(ValueError):
         record_executions(settings, [{"ref_id": "x", "symbol": "A", "side": "sell", "status": "placed", "account_number": "1"}], MONDAY_10)

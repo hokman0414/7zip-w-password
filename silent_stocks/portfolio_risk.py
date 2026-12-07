@@ -250,16 +250,28 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
 
     qualified = [r for r in (reports or {}).values() if r.status == Status.QUALIFIED and r.price]
     held = {h.symbol for h in risk["holdings"] if h.value >= lim.dust_usd}
-    if not qualified:
-        out.append({"symbol": "-", "side": "none", "kind": "no_buy",
-                    "rationale": "No candidate passed the 80/100 independent-evidence gate with bull case >= 2x and no critical veto; "
-                                 "no research buys.", "status": "INFORMATIONAL"})
+    fresh = [r for r in qualified if r.ticker not in held]
+    if not fresh:
+        if qualified:
+            rationale = "Qualified names are already held. No new research buy."
+        else:
+            scored = [r for r in (reports or {}).values() if getattr(getattr(r, "tally", None), "independent_yes", None) is not None]
+            if scored:
+                best = max(scored, key=lambda r: r.tally.independent_yes)
+                gate = getattr(best.tally, "threshold", 80)
+                ceiling = f" Best independent YES this run is {best.ticker} {best.tally.independent_yes}/100. The gate is {gate}."
+            else:
+                ceiling = ""
+            rationale = ("No candidate passed the independent-evidence gate with bull case >= 2x and no critical veto; "
+                         "no research buys." + ceiling)
+        out.append({"symbol": "-", "side": "none", "kind": "no_buy", "rationale": rationale, "status": "INFORMATIONAL"})
     else:
-        per = min(lim.max_new_position_weight * total, available / max(len(qualified), 1))
-        for r in sorted(qualified, key=lambda r: r.tally.independent_yes, reverse=True):
-            if r.ticker in held or per < lim.min_trade_usd:
+        per = min(lim.max_new_position_weight * total, available / max(len(fresh), 1))
+        for r in sorted(fresh, key=lambda r: r.tally.independent_yes, reverse=True):
+            if per < lim.min_trade_usd:
                 continue
             out.append({"symbol": r.ticker, "side": "buy", "dollar_amount": round(per, 2), "order_type": "market",
+                        "ref_price": r.price,
                         "rationale": f"QUALIFIED ({r.tally.independent_yes}/100 independent YES); starter position capped at {lim.max_new_position_weight:.0%}",
                         "kind": "research_buy", "status": APPROVAL,
                         "review_equity_order": _order(r.ticker, "buy", dollar_amount=per)})
