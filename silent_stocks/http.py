@@ -51,10 +51,13 @@ class CachedHttp:
     def get_json(self, url: str, ttl_hours: float = 24.0, params: dict | None = None) -> tuple[Any, dict]:
         return self._request("GET", url, ttl_hours, params=params)
 
+    def get_text(self, url: str, ttl_hours: float = 24.0) -> tuple[str, dict]:
+        return self._request("GET", url, ttl_hours, as_text=True)
+
     def post_json(self, url: str, body: dict, ttl_hours: float = 24.0) -> tuple[Any, dict]:
         return self._request("POST", url, ttl_hours, body=body)
 
-    def _request(self, method: str, url: str, ttl_hours: float, params: dict | None = None, body: Any = None):
+    def _request(self, method: str, url: str, ttl_hours: float, params: dict | None = None, body: Any = None, as_text: bool = False):
         full_key = url + ("?" + json.dumps(params, sort_keys=True) if params else "")
         path = self._cache_path(method, full_key, body)
         if path.exists():
@@ -75,7 +78,7 @@ class CachedHttp:
                 if resp.status_code == 404:
                     raise FileNotFoundError(url)
                 resp.raise_for_status()
-                data = resp.json()
+                data = resp.text if as_text else resp.json()
                 provenance = {
                     "url": str(resp.url),
                     "method": method,

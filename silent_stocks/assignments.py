@@ -12,7 +12,8 @@ from dataclasses import dataclass
 from typing import Callable
 
 from .context import SliceView, domain, within
-from .models import AssignmentSpec, Vote
+from .insider import cluster
+from .models import AssignmentSpec, Evidence, EvidenceType, Sentiment, Vote
 
 GROUPS = {
     "macro_policy": 15, "company_financial": 15, "technology_competitive": 15, "valuation_mispricing": 15,
@@ -565,6 +566,36 @@ def price_lagging(v: SliceView) -> Outcome:
                    ids if ok else [], [] if ok else ids)
 
 
+def _insider_evidence(v: SliceView, trade: dict) -> str:
+    side = "purchase" if trade["code"] == "P" else "sale"
+    who = f"{trade['title']} {trade['owner']}".strip()
+    return v.register(Evidence(
+        ticker=v.ticker,
+        claim=f"Public Form 4 open-market {side}: {who} {trade['shares']:,.0f} shares on {trade['traded']}",
+        source_url=trade["url"], published_date=trade["traded"], evidence_type=EvidenceType.VERIFIED,
+        provider="sec-form4", sentiment=Sentiment.POSITIVE if trade["code"] == "P" else Sentiment.NEGATIVE,
+        dimension="social", topic="insider"))
+
+
+def insider_cluster(v: SliceView) -> Outcome:
+    loaded, trades = v.insider_trades()
+    if not loaded:
+        return unknown("Public Form 4 filings were not retrieved")
+    summary = cluster(trades, v.as_of.date())
+    buyers, sellers = summary["buyers"], summary["sellers"]
+    if len(buyers) >= 2 and summary["buy_usd"] > 0 and summary["buy_usd"] >= summary["sell_usd"]:
+        ids = [_insider_evidence(v, t) for t in summary["buys"]]
+        return Outcome(Vote.YES, 0.6, (
+            f"{len(buyers)} reporting owners bought in the open market over 180 days "
+            f"(${summary['buy_usd']:,.0f} buys, ${summary['sell_usd']:,.0f} sales)"), ids, [])
+    if len(sellers) >= 2 and summary["sell_usd"] > summary["buy_usd"]:
+        ids = [_insider_evidence(v, t) for t in summary["sells"]]
+        return Outcome(Vote.NO, 0.6, (
+            f"{len(sellers)} reporting owners sold in the open market over 180 days "
+            f"(${summary['sell_usd']:,.0f} sales, ${summary['buy_usd']:,.0f} buys)"), [], ids)
+    return unknown("No open-market Form 4 cluster in the last 180 days. Grants, gifts, exercises, and 10b5-1 sales do not count")
+
+
 def red_team_balance(v: SliceView) -> Outcome:
     if v.raw_findings() is None:
         return unknown("No research findings")
@@ -722,7 +753,7 @@ def build_registry() -> list[tuple[AssignmentSpec, Evaluator]]:
         _spec(97, "catalyst_alternative", "economic", "Alternative hypothesis: is gross profit growing with revenue (not pass-through/commodity)?", "Revenue quality check", ["financials"], "Gross profit lags revenue", quality_growth),
         _spec(98, "catalyst_alternative", "social", "Is the evidence base fresh (>=50% of dated findings within 180 days)?", "Evidence staleness", ["findings"], "No new findings for 6 months", freshness),
         _spec(99, "catalyst_alternative", "economic", "Has the share price lagged revenue growth over 12 months (not yet priced)?", "Priced-in check", ["market", "financials"], "Price outruns fundamentals", price_lagging),
-        _spec(100, "catalyst_alternative", "social", "Red-team: are verified negatives at most half the verified positives?", "Adversarial balance", ["findings"], "New verified negatives accumulate", red_team_balance),
+        _spec(100, "catalyst_alternative", "social", "Do public Form 4 filings show a cluster of open-market insider purchases in the last 180 days?", "Public insider buying cluster", ["filings"], "Two or more reporting owners report open-market sales that outweigh the purchases", insider_cluster),
     ]
     assert len(R) == 100 and len({s.id for s, _ in R}) == 100
     counts: dict[str, int] = {}

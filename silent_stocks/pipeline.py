@@ -16,6 +16,7 @@ from .connectors.usaspending import UsaSpending
 from .context import CompanyContext, finding_to_evidence, within
 from .discovery import discovery_score
 from .financials import Fundamentals, compute_fundamentals
+from .insider import load_open_market
 from .models import Catalyst, CompanyReport, Evidence, EvidenceType, Sentiment, Vote
 from .valuation import ValuationInputs, peer_median_excluding, value
 from .voting import decide_status, risk_vetoes, run_assignments, tally
@@ -118,6 +119,21 @@ def build_context(t: str, as_of: datetime, src: Sources) -> CompanyContext:
         ctx.filing_searches["non-reliance"] = {"ok": True, "hits": nr, "hit_evidence": nr_ev,
                                                "evidence_id": None if nr else idx.id,
                                                "start": as_of.date() - timedelta(days=365), "end": as_of.date()}
+        if getattr(src.sec, "http", None) is not None:
+            try:
+                ctx.insider_trades = load_open_market(src.sec, cik, as_of.date(), filings)
+                ctx.insider_loaded = True
+            except Exception as exc:  # noqa: BLE001
+                log.warning("Form 4 filings unavailable for %s: %s", t, exc)
+            for trade in ctx.insider_trades:
+                side = "purchase" if trade["code"] == "P" else "sale"
+                who = f"{trade['title']} {trade['owner']}".strip()
+                ctx.add(Evidence(
+                    ticker=t,
+                    claim=f"Public Form 4 open-market {side}: {who} {trade['shares']:,.0f} shares on {trade['traded']}",
+                    source_url=trade["url"], published_date=trade["traded"], evidence_type=EvidenceType.VERIFIED,
+                    provider="sec-form4", sentiment=Sentiment.POSITIVE if trade["code"] == "P" else Sentiment.NEGATIVE,
+                    dimension="social", topic="insider"))
     if src.sec and cik:
         for key, phrases in FTS_CHECKS.items():
             ctx.filing_searches[key] = _fts(src.sec, cik, as_of.date(), company, key, phrases, ctx)
