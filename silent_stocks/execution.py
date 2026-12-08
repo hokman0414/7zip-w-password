@@ -170,8 +170,14 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
             if buys_halted:
                 reject(f"buys halted: drawdown {drawdown:.0%} >= {cfg.drawdown_halt_buys_pct:.0%}")
                 continue
-            requested = float(p["dollar_amount"])
-            usd = min(requested, cfg.max_order_usd, buy_budget, turnover_left)
+            once = state.get("next_core_order_cap_usd") if kind == "core_reinvest" else None
+            if once:
+                requested = float(p.get("room_usd") or p["dollar_amount"])
+                order_cap = float(once)
+            else:
+                requested = float(p["dollar_amount"])
+                order_cap = cfg.max_order_usd
+            usd = min(requested, order_cap, buy_budget, turnover_left)
             if usd < cfg.min_order_usd:
                 reject(f"insufficient spendable cash above reserve (${buy_budget:,.2f}); proceeds fund the next run")
                 continue
@@ -225,6 +231,8 @@ def record_executions(settings: Settings, results: list[dict], now: datetime, to
         if r.get("status") == "placed":
             st.setdefault("last_trades", {})[r["symbol"]] = {"side": r["side"], "at": now.isoformat(), "ref_id": r.get("ref_id")}
             st["executions"] = st.get("executions", 0) + 1
+            if r.get("kind") == "core_reinvest":
+                st.pop("next_core_order_cap_usd", None)
     if total_value:
         st["high_water_mark"] = max(filter(None, [st.get("high_water_mark"), total_value]))
     save_state(settings, st)
