@@ -1,18 +1,18 @@
 {
- "run_id": "daily-20261207T184445Z",
- "created_at": "2026-12-07T18:44:45.985555+00:00",
+ "run_id": "daily-20261208T145813Z",
+ "created_at": "2026-12-08T14:58:13.457397+00:00",
  "proposals": [
   {
    "symbol": "-",
    "side": "none",
    "kind": "no_buy",
-   "rationale": "No candidate passed the 80/100 independent-evidence gate with bull case >= 2x and no critical veto; no research buys.",
+   "rationale": "No candidate passed the independent-evidence gate with bull case >= 2x and no critical veto; no research buys. Best independent YES this run is TWIN 39/100. The gate is 80.",
    "status": "INFORMATIONAL"
   },
   {
    "symbol": "SPY",
    "side": "buy",
-   "dollar_amount": 454.08,
+   "dollar_amount": 51.06,
    "order_type": "market",
    "rationale": "idle cash above the 5% reserve goes to the diversified core fund (beta ~1, capped at 20% weight)",
    "kind": "core_reinvest",
@@ -24,7 +24,7 @@
     "type": "market",
     "time_in_force": "gfd",
     "market_hours": "regular_hours",
-    "dollar_amount": "454.08"
+    "dollar_amount": "51.06"
    }
   }
  ]
