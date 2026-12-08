@@ -79,3 +79,9 @@ class TestStatus:
 
     def test_stale_research_marks_stale(self):
         assert decide_status(self._t(85), [], True, True, True, True)[0] == Status.STALE_DATA
+
+    def test_qualified_reason_uses_the_threshold_that_passed(self):
+        t = tally(_results(74, 26), threshold=74)
+        status, reason = decide_status(t, [], True, True, False, True)
+        assert status == Status.QUALIFIED
+        assert "74/100" in reason and "80/100" not in reason

@@ -93,6 +93,18 @@ def arming_status(cfg: AutotradeConfig, settings: Settings, now: datetime) -> li
     return why
 
 
+def _cooldown_active(now: datetime, traded_at: str, days: int) -> bool:
+    """True while the New York calendar date is still inside the cooldown.
+
+    `timedelta.days` floors elapsed time, so a Monday afternoon fill stayed blocked
+    at Thursday 09:45. The configured count is a number of calendar dates.
+    """
+    last = datetime.fromisoformat(traded_at)
+    if last.tzinfo is None:
+        last = last.replace(tzinfo=timezone.utc)
+    return (now.astimezone(ET).date() - last.astimezone(ET).date()).days < days
+
+
 def _ref_id(day: str, symbol: str, side: str, kind: str) -> str:
     return str(uuid.uuid5(uuid.NAMESPACE_URL, f"silent-stocks/{day}/{symbol}/{side}/{kind}"))
 
@@ -132,7 +144,7 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
             reject(f"kind '{kind}' not in allowed_kinds")
             continue
         last = state.get("last_trades", {}).get(sym)
-        if last and (now - datetime.fromisoformat(last["at"])).days < cfg.symbol_cooldown_days:
+        if last and _cooldown_active(now, last["at"], cfg.symbol_cooldown_days):
             reject(f"cooldown: traded {last['side']} on {last['at'][:10]}")
             continue
         if len(orders) >= cfg.max_orders_per_day:
@@ -165,6 +177,8 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
             buy_budget -= usd
             params = {"symbol": sym, "side": "buy", "type": "market", "dollar_amount": f"{usd:.2f}"}
             ref_price = float(held[sym]["price"]) if sym in held else None
+            if ref_price is None and p.get("ref_price") is not None:
+                ref_price = float(p["ref_price"])
         turnover_left -= usd
         params |= {"account_number": ACCOUNT_PLACEHOLDER, "time_in_force": "gfd", "market_hours": "regular_hours"}
         orders.append({"symbol": sym, "side": side, "kind": kind, "est_usd": round(usd, 2), "ref_price": ref_price,
