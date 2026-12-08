@@ -1,271 +1,275 @@
 {
   "ticker": "KTOS",
   "company": "Kratos Defense & Security Solutions, Inc.",
-  "researched_at": "2026-11-06T21:55:00Z",
-  "agent_id": "research-agent-B",
+  "researched_at": "2026-12-04T13:16:00Z",
+  "agent_id": "research-agent-b",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Q3 2026 revenue was $471.8 million, up 35.7% YoY (23.2% organic); Kratos Government Solutions revenue rose 52.5% to $397.2 million (35.8% organic). Adjusted EBITDA was $50.9 million, above the $40-$45 million guidance range.",
+      "claim": "For the quarter ended September 27, 2026, Kratos reported revenue of $471.8 million, up 35.7% from $347.6 million (23.2% organic), Kratos Government Solutions revenue of $397.2 million, up 52.5% (35.8% organic), and Adjusted EBITDA of $50.9 million, or 10.8% of revenue.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
-      "source_title": "Kratos Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
-      "published_date": null
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 GAAP results were an operating loss of $4.9 million and a net loss of $0.2 million ($0.00 per share), versus GAAP net income of $8.7 million ($0.05 per share) in Q3 2025, and the quarter included $18.1 million of stock compensation, $15.0 million of company-funded R&D, and $23.3 million of amortization.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "military",
       "topic": "backlog",
-      "claim": "Q3 2026 bookings were $1.037 billion (book-to-bill 2.2x); consolidated backlog reached a record $2.650 billion (funded $2.067B, unfunded $582.9M), up from $2.084 billion at Q2; bid and proposal pipeline was $15.5 billion.",
+      "claim": "Q3 2026 consolidated bookings were $1.037 billion and the book-to-bill ratio was 2.2 to 1; consolidated backlog was $2.650 billion on September 27, 2026, versus $2.084 billion on June 28, 2026, of which $2.067 billion was funded and $582.9 million was unfunded, and the bid and proposal pipeline was $15.5 billion.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
-      "source_title": "Kratos Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
-      "published_date": null
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "military",
+      "topic": "backlog",
+      "claim": "Unmanned Systems Q3 2026 revenue fell to $74.6 million from $87.2 million a year earlier, which had included a $16.1 million international Valkyrie shipment; the segment had an operating loss of $0.9 million, a 0.8 to 1 book-to-bill ratio, bookings of $57.4 million, and backlog of $357.4 million versus $374.6 million at the end of Q2 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "FY2026 guidance tightened to $1.78-$1.81 billion revenue with adjusted EBITDA raised to $176-$180 million; initial FY2027 forecast is $2.1-$2.2 billion revenue and $230-$240 million adjusted EBITDA.",
+      "claim": "Kratos guided Q4 2026 revenue of $480 million to $510 million and Adjusted EBITDA of $48 million to $52 million, tightened full-year 2026 revenue to $1.780 billion to $1.810 billion with Adjusted EBITDA of $176 million to $180 million and operating income of $2 million to $7 million, and gave an initial 2027 forecast of $2.1 billion to $2.2 billion of revenue and $230 million to $240 million of Adjusted EBITDA.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://quartr.com/events/kratos-defense-security-solutions-inc-ktos-q3-2026_onUCVVB3",
-      "source_title": "Kratos Defense & Security Solutions (KTOS) Q3 2026 Summary | Quartr",
-      "published_date": null
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "Full-year 2026 guidance calls for operating cash flow of negative $10 million to positive $10 million, capital expenditures of $100 million to $110 million, and free cash flow use of $110 million to $120 million; Q3 2026 cash used in operations was $5.2 million and free cash flow used was $29.4 million after $30.2 million of capital expenditures.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "political",
       "topic": "policy",
-      "claim": "A U.S. federal continuing resolution has been in place since Oct 1, 2026, expected through at least Dec 11, 2026; Kratos expects it to extend into Q1 2027 (its lightest quarter) and says it would need to reassess 2027 forecast if the CR extends beyond March 31, 2027. Guidance does not assume a government shutdown.",
+      "claim": "Kratos said a U.S. federal continuing resolution has been in place since October 1, 2026 and was expected to last at least through December 11, 2026, that it expects the CR to extend into its fiscal first quarter of 2027, and that it would have to reassess the initial 2027 forecast if a CR extends beyond March 31, 2027; the guidance does not assume a government shutdown.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
-      "source_title": "Kratos Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
-      "published_date": null
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "The 2026 and 2027 cash-flow estimates include working capital to raise turbojet production to as many as 3,000 engines produced in 2027 and potentially up to 5,000 more in 2028; the 2027 forecast assumes sales of about 1,500 turbojet engines, with the significant majority of deliveries in the second half of 2027, and the company also expects to continue building a second lot of 12 capital Valkyrie aircraft.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
+      "source_title": "Kratos Q3 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "military",
       "topic": "contract",
-      "claim": "CEO stated Kratos recently received a Valkyrie low-rate initial production (LRIP) contract award (details undisclosed) and that Valkyrie completed flight tests in Europe with partner Airbus.",
+      "claim": "On January 8, 2026, Kratos said Northrop Grumman had been competitively awarded the U.S. Marine Corps MUX TACAIR collaborative combat aircraft effort and that the solution uses Kratos' Valkyrie; the release does not state Kratos' subcontract value.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "source_title": "Kratos Defense (KTOS) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-06"
-    },
-    {
-      "dimension": "military",
-      "topic": "contract",
-      "claim": "The U.S. Marine Corps awarded Northrop Grumman (prime) a $231.5 million OTA for MUX TACAIR collaborative combat aircraft built on Kratos' XQ-58 Valkyrie, covering development with an initial 24-month period of performance.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://breakingdefense.com/2026/01/northrop-kratos-team-picked-for-marine-corps-drone-wingmen/",
-      "source_title": "Northrop, Kratos team picked for Marine Corps drone wingmen",
+      "source_url": "https://www.kratosdefense.com/newsroom/northrop-grumman-to-rapidly-develop-marine-corps-cca-with-kratos-valkyrie-uas",
+      "source_title": "Northrop Grumman to Rapidly Develop Marine Corps CCA with Kratos' Valkyrie UAS",
       "published_date": "2026-01-08"
     },
     {
       "dimension": "military",
-      "topic": "product",
-      "claim": "Management expects ~$700 million of hypersonics revenue in 2027 (Nemesis 1, Nemesis 2, Kraken); rocket support and hypersonics grew 149% organically in Q3; Kratos is ordering supply chain components for 3,000 turbojet engines in 2027 and plans to triple Firejet capacity in Oklahoma City by end-2027.",
+      "topic": "contract",
+      "claim": "On February 18, 2026, Kratos said it was awarded a Department of War Joint Hypersonics Transition Office contract to support test and evaluation of thermal protection systems for hypersonic vehicles and to run material test campaigns; the release does not state the contract value.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "source_title": "Kratos Defense (KTOS) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-06"
+      "source_url": "https://www.kratosdefense.com/newsroom/kratos-awarded-contract-to-streamline-hypersonic-materials-development",
+      "source_title": "Kratos Awarded Contract to Streamline Hypersonic Materials Development",
+      "published_date": "2026-02-18"
     },
     {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "Q3 2026 free cash flow was a use of $29.4 million, with receivables growing $69.5 million and DSO rising to 125 days from 114; capex was $30.2 million.",
+      "dimension": "technological",
+      "topic": "contract",
+      "claim": "On November 9, 2026, Kratos said Gulf Space Technology awarded it a contract to deliver the first Q/V/Ka-band gateway antenna systems for the THAICOM 10 software-defined satellite, including antennas, RF equipment, and an integrated monitoring and control system; the release does not state the contract value.",
       "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "source_title": "Kratos Defense (KTOS) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-06"
-    },
-    {
-      "dimension": "military",
-      "topic": "other",
-      "claim": "Unmanned Systems revenue fell to $74.6 million from $87.2 million YoY due to a $16.1 million international Valkyrie shipment in the prior-year quarter.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "source_title": "Kratos Defense (KTOS) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-06"
+      "sentiment": "positive",
+      "source_url": "https://www.kratosdefense.com/newsroom/kratos-awarded-contract-to-deliver-fully-integrated-q-v-ka-band-gateway-and-antenna-systems-for-gulf-space-technologys-software-defined-satellite",
+      "source_title": "Kratos Awarded GST Q/V/Ka-Band Gateway Contract",
+      "published_date": "2026-11-09"
     },
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "On Feb 26, 2026 Kratos sold 16,428,571 shares at $84.00 (including full underwriter option) for ~$1.38 billion gross / ~$1.348 billion net, to fund capex, product development and acquisitions including Nomad and Orbit.",
+      "claim": "On February 26, 2026, Kratos sold 16,428,571 shares at $84.00 per share, receiving about $1,380.0 million of gross proceeds and about $1,348.4 million net, for capital expenditures, product development, acquisitions including Nomad and Orbit, and general corporate purposes.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000024/ktos-20260226.htm",
-      "source_title": "Kratos Form 8-K filed March 2, 2026",
-      "published_date": "2026-03-02"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
+      "source_title": "Kratos Form 10-Q for the quarter ended September 27, 2026",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "Kratos entered a new five-year $300 million revolving credit facility in February 2026; as of Sept 27, 2026 nothing was drawn, and management believes cash plus the revolver is sufficient for at least 12 months.",
+      "claim": "At September 27, 2026, Kratos had $1,404.3 million of cash and cash equivalents, up from $560.6 million at December 28, 2025, nothing drawn on its $300 million revolving credit facility (about $1.5 million of domestic letters of credit reduced availability), and management said cash, the undrawn revolver, and expected operating cash should cover at least the next 12 months.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
-      "source_title": "Kratos Form 10-Q for quarter ended September 27, 2026",
-      "published_date": null
+      "source_title": "Kratos Form 10-Q for the quarter ended September 27, 2026",
+      "published_date": "2026-11-05"
     },
     {
-      "dimension": "social",
-      "topic": "governance",
-      "claim": "CEO Eric DeMarco sold 300,000 shares (~$19.3 million) on Aug 14, 2026 under a 10b5-1 plan, following sales of 400,000 (Dec 1, 2025), 200,000 (Dec 22, 2025) and 200,000 (Jan 5, 2026) shares.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.secform4.com/insider-trading/1082440.htm",
-      "source_title": "DEMARCO ERIC M - Insider Trades & Share Buys/Sales",
-      "published_date": null
-    },
-    {
-      "dimension": "military",
-      "topic": "competition",
-      "claim": "Kratos was among Gauntlet I participants of the Drone Dominance Program but did not appear in Gauntlet II; CEO stated Drone Dominance (class 1 drones) is not a strategic priority for Kratos.",
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "In Q3 2026, U.S. Government revenue was $288.0 million in Kratos Government Solutions and $67.7 million in Unmanned Systems, and fixed-price revenue was $243.5 million in Kratos Government Solutions and $55.8 million in Unmanned Systems, out of $471.8 million of consolidated revenue.",
       "evidence_type": "verified",
       "sentiment": "neutral",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "source_title": "Kratos Defense (KTOS) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-06"
-    },
-    {
-      "dimension": "political",
-      "topic": "customer",
-      "claim": "CEO said Taiwan press reports discuss hundreds of Mighty Hornet units; plan is initial U.S. production and, subject to State Department approval, licensed production in Taiwan with Kratos receiving a license fee.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "source_title": "Kratos Defense (KTOS) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-06"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
+      "source_title": "Kratos Form 10-Q for the quarter ended September 27, 2026",
+      "published_date": "2026-11-05"
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "Customer mix is 75% U.S. federal government, 17% foreign and 8% commercial; contract mix is 63% fixed price, which exposes margins to cost overruns on production programs.",
-      "evidence_type": "analyst_judgment",
+      "claim": "For the nine months ended September 27, 2026, net cash used in operating activities was $43.6 million, contract assets rose $161.9 million to $454.3 million, and days sales outstanding increased from 124 days at December 28, 2025 to 125 days.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
+      "source_title": "Kratos Form 10-Q for the quarter ended September 27, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "military",
+      "topic": "capacity",
+      "claim": "The Orbit acquisition closed on March 2, 2026 for $352.7 million of cash, and the Nomad acquisition consideration included 972,136 shares fair valued at $88.8 million issued on February 11, 2026 plus about $36.8 million of cash, with total consideration of $148.6 million including a $10.0 million contingent share earnout that was still carried at $10.0 million on September 27, 2026.",
+      "evidence_type": "verified",
       "sentiment": "neutral",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "source_title": "Kratos Defense (KTOS) Q3 2026 Earnings Call Transcript",
-      "published_date": "2026-11-06"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
+      "source_title": "Kratos Form 10-Q for the quarter ended September 27, 2026",
+      "published_date": "2026-11-05"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Expiry of current U.S. federal continuing resolution (expected to be extended)",
+      "event": "Company-expected end of the current U.S. federal continuing resolution, which Kratos also expects to be extended into fiscal Q1 2027",
       "expected_date": "2026-12-11",
-      "date_confidence": "estimated",
+      "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm"
     },
     {
-      "event": "Q4 2026 results vs guidance of $480-$510M revenue and $48-$52M adjusted EBITDA",
+      "event": "Q4 and full-year 2026 results, which management said it expected to report in late February 2027, against Q4 guidance of $480-$510 million revenue and $48-$52 million Adjusted EBITDA",
       "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://quartr.com/events/kratos-defense-security-solutions-inc-ktos-q3-2026_onUCVVB3"
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm"
     },
     {
-      "event": "CR deadline after which Kratos would reassess its 2027 forecast",
+      "event": "Date after which Kratos said it would reassess its initial fiscal 2027 forecast if the continuing resolution is still in place",
       "expected_date": "2027-03-31",
-      "date_confidence": "estimated",
+      "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm"
     },
     {
-      "event": "First fire of energetics at Prometheus (Crane, Indiana), production targeted early 2028",
+      "event": "Majority of the forecast approximately 1,500 turbojet engine deliveries, expected in the second half of 2027",
       "expected_date": null,
-      "date_confidence": "estimated",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/"
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "FY2027 federal appropriations / continuing resolution (since Oct 1, 2026)",
+      "policy": "Federal continuing resolution in effect since October 1, 2026",
       "stage": "implementation",
       "industry": "defense",
-      "bottleneck": "CR restricts new program starts and production rate increases",
-      "revenue_mechanism": "Timing of DoD contract funding and production transitions",
+      "bottleneck": "Continuing resolutions typically restrict new program starts and production-rate increases",
+      "revenue_mechanism": "Kratos embedded an expected CR into its fiscal 2026 guidance and 2027 forecast and said a CR past March 31, 2027 would force a forecast reassessment",
       "evidence_of_company_revenue": true,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
-      "published_date": null
+      "published_date": "2026-11-05"
     },
     {
       "country": "United States",
-      "policy": "Marine Corps MUX TACAIR collaborative combat aircraft program (OTA, $231.5M initial)",
+      "policy": "Marine Corps MUX TACAIR collaborative combat aircraft award to Northrop Grumman using Kratos Valkyrie",
       "stage": "implementation",
       "industry": "unmanned combat aircraft",
-      "bottleneck": "Affordable mass CCA production",
-      "revenue_mechanism": "Subcontract to Northrop Grumman for Valkyrie airframes",
+      "bottleneck": "Affordable collaborative combat aircraft for crewed-uncrewed operations",
+      "revenue_mechanism": "Kratos supplies the Valkyrie aircraft in Northrop Grumman's awarded solution; Kratos did not disclose its subcontract value",
       "evidence_of_company_revenue": false,
-      "source_url": "https://defensescoop.com/2026/01/08/marine-corps-cca-drones-northrop-grumman-kratos-team-contract/",
+      "source_url": "https://www.kratosdefense.com/newsroom/northrop-grumman-to-rapidly-develop-marine-corps-cca-with-kratos-valkyrie-uas",
       "published_date": "2026-01-08"
     },
     {
       "country": "United States",
-      "policy": "DoD hypersonic test/weapons programs (MACH-TB funding modifications)",
-      "stage": "implementation",
+      "policy": "Department of War Joint Hypersonics Transition Office thermal-protection test contract",
+      "stage": "funded",
       "industry": "hypersonics",
-      "bottleneck": "Hypersonic test flight capacity and rocket systems",
-      "revenue_mechanism": "Contract funding modifications booked into KGS backlog",
+      "bottleneck": "Standardized aerothermal test conditions for hypersonic materials",
+      "revenue_mechanism": "Kratos was awarded the contract to define test conditions and execute material test campaigns",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
-      "published_date": null
-    },
-    {
-      "country": "Taiwan",
-      "policy": "Potential Mighty Hornet procurement with licensed local production (requires U.S. State Department approval)",
-      "stage": "proposal",
-      "industry": "unmanned systems / defense exports",
-      "bottleneck": "Export approval and trade compliance",
-      "revenue_mechanism": "U.S.-built initial units plus license fees on Taiwan-built units",
-      "evidence_of_company_revenue": false,
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "published_date": "2026-11-06"
+      "source_url": "https://www.kratosdefense.com/newsroom/kratos-awarded-contract-to-streamline-hypersonic-materials-development",
+      "published_date": "2026-02-18"
     }
   ],
   "key_risks": [
     {
-      "risk": "Extended continuing resolution or shutdown could delay new starts and production ramps, pressuring 2027 forecast",
+      "risk": "A continuing resolution past March 31, 2027, or a shutdown, would require Kratos to reassess 2027 and possibly 2026 guidance because CRs restrict new starts and production ramps",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
-      "published_date": null
+      "published_date": "2026-11-05"
     },
     {
-      "risk": "Negative free cash flow and rising receivables/DSO as company scales capex",
+      "risk": "Guided full-year 2026 free-cash-flow use of $110 million to $120 million, with Q3 free cash flow already a $29.4 million use, as inventory and receivables are funded ahead of production",
       "severity": "medium",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "published_date": "2026-11-06"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
+      "published_date": "2026-11-05"
     },
     {
-      "risk": "Repeated large equity offerings (June 2025 $575M, Feb 2026 $1.38B) dilute shareholders",
+      "risk": "The February 26, 2026 sale of 16,428,571 shares for about $1.38 billion gross diluted existing holders, and Nomad added 972,136 shares plus a remaining $10 million share earnout",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
-      "published_date": null
+      "published_date": "2026-11-05"
     },
     {
-      "risk": "Sustained CEO share sales may weigh on sentiment",
-      "severity": "low",
-      "source_url": "https://www.investing.com/news/insider-trading-news/kratos-defense-ceo-eric-demarco-sells-193-million-in-stock-93CH-4861652",
-      "published_date": null
-    },
-    {
-      "risk": "High concentration on U.S. federal government (75% of revenue) and fixed-price contracts (63%)",
+      "risk": "Q3 revenue was heavily U.S. Government ($288.0 million in KGS and $67.7 million in Unmanned Systems) and fixed-price ($243.5 million in KGS and $55.8 million in Unmanned Systems)",
       "severity": "medium",
-      "source_url": "https://www.fool.com/earnings/call-transcripts/2026/11/06/kratos-defense-ktos-q3-2026-earnings-call-transcript/",
-      "published_date": "2026-11-06"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "Unmanned Systems book-to-bill was 0.8 to 1 in Q3 and segment backlog fell to $357.4 million from $374.6 million at the end of Q2",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm",
+      "published_date": "2026-11-05"
     }
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Underwritten public offering of 16,428,571 shares at $84.00 (incl. 2,142,857 option shares); ~$1.38B gross",
+      "description": "Underwritten offering of 16,428,571 shares at $84.00, including the fully exercised 2,142,857-share option; about $1,380.0 million gross and $1,348.4 million net. The 8-K says the underwriters' purchase closed on March 2, 2026.",
       "date": "2026-02-26",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000024/ktos-20260226.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm"
+    },
+    {
+      "description": "Nomad acquisition: 972,136 shares issued February 11, 2026 at an $88.8 million fair value, plus a contingent obligation to issue up to $10 million of additional shares still valued at $10.0 million on September 27, 2026, and 14,768 shares issued April 16, 2026 to settle $1.0 million of holdback.",
+      "date": "2026-02-11",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "Q3 2026 10-Q states cash plus undrawn $300M revolver is sufficient for at least 12 months; no going-concern language. Q3 results appear to have been released Nov 5-6, 2026 (transcript dated 2026-11-06); exact 8-K date not shown so left null. Valkyrie LRIP customer and value undisclosed by management. Q4 2026 earnings date not yet announced."
+  "notes": "The September 27, 2026 Form 10-Q, signed and filed November 5, 2026, states that cash plus the undrawn $300 million revolver and expected operating cash should fund at least the next 12 months. No going-concern language was found. The June 27, 2025 offering of 14,935,065 shares at $38.50 (about $575.0 million gross) is outside the trailing 12 months and is omitted from dilution_events_last_12m. Kratos did not disclose a dollar value for its MUX TACAIR role, the February 18, 2026 hypersonic-materials contract, or the November 9, 2026 Gulf Space Technology gateway award. A Valkyrie low-rate production award value was not verified in the Q3 8-K or 10-Q. Days sales outstanding in the 10-Q moved from 124 days at December 28, 2025 to 125 days, not a larger intra-quarter jump. No contract award with a disclosed value after November 9, 2026 was found."
 }

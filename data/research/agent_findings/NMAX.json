@@ -1,0 +1,236 @@
+{
+  "ticker": "NMAX",
+  "company": "Newsmax Inc.",
+  "researched_at": "2026-12-04T13:17:00Z",
+  "agent_id": "research-agent-d",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "For the quarter ended September 30, 2026, Newsmax reported revenue of $69.0 million, up 52.5% year over year, net income of $15.2 million ($0.12 per share), and Adjusted EBITDA of $19.0 million; excluding a $14.0 million non-recurring service-revenue termination fee, revenue was a record $55.0 million, up 21.6%, and Adjusted EBITDA was $5.0 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "source_title": "Newsmax Announces Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The $14.0 million service-revenue termination fee recognized in the quarter ended September 30, 2026 came from a negotiated end of a commercial agreement that included guaranteed advertising placement, with $7.0 million received on September 30, 2026 and $7.0 million in October 2026, and management said the amount is not expected to recur.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Affiliate-fee revenue rose 77.4% to $14.3 million in the third quarter of 2026 from new contracts and rate increases, and total licensing revenue rose 343.1% to $5.4 million after a February 2026 amendment that raised the rate and expanded geographies.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Third-quarter 2026 advertising revenue rose only 1.9% to $28.1 million, subscription revenue fell 12.0% to $6.1 million, and for the nine months ended September 30, 2026 advertising revenue declined by $2.2 million and subscription revenue declined by $2.1 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The Digital segment's third-quarter 2026 revenue fell 4.1% to $8.3 million and its segment Adjusted EBITDA loss widened to $3.8 million from $2.9 million a year earlier, while Broadcasting segment Adjusted EBITDA was $22.9 million including the termination fee.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "Newsmax maintained full-year 2026 revenue guidance of $212 million to $216 million excluding the $14.0 million one-time item, which is 13% year-over-year growth at the midpoint, and $226 million to $230 million including that item.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "source_title": "Newsmax Announces Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Newsmax ended September 30, 2026 with $26.7 million of cash and cash equivalents and $110.8 million of short-term investments ($137.6 million combined), interest expense of $679 for the quarter, and the CFO described the balance sheet as having no debt.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "source_title": "Newsmax Announces Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "legal",
+      "topic": "other",
+      "claim": "The August 15, 2025 Dominion settlement totals $67.0 million, of which $20.0 million remains payable on or before January 15, 2027 and is covered by a $20.0 million escrow; a separate 2023 commercial settlement of $41.3 million still had $25.2 million unpaid as of November 12, 2026, and scheduled settlement payments totaled $45.2 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "Management concluded that disclosure controls and internal control over financial reporting were not effective as of September 30, 2026 because of unremediated material weaknesses covering revenue (including review of new and modified contracts), journal-entry approval and segregation of duties, account reconciliations, and information-technology general controls.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "political",
+      "topic": "governance",
+      "claim": "As of March 19, 2026, CEO Christopher Ruddy held all 39,239,297 Class A shares, each with ten votes, equal to about 81.5% of the voting power, and Newsmax states that it is a New York Stock Exchange controlled company that relies on exemptions from certain governance requirements.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000026/nmax-20251231.htm",
+      "source_title": "Newsmax Inc. Form 10-K for the year ended December 31, 2025",
+      "published_date": "2026-03-26"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "A $1.2 billion standby equity purchase agreement with Yorkville, entered April 4, 2025 for a 24-month term, remained in place, and Newsmax directed no common-stock purchases under it during the three or nine months ended September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Potentially dilutive securities still outstanding include a Smartmatic settlement warrant for 1,333,333 Class B shares at $7.50, a placement-agent warrant for 600,000 shares at $7.50, and 3,262,266 stock options at a $9.25 weighted-average exercise price; 4,529,649 shares were excluded from third-quarter diluted EPS as anti-dilutive.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "social",
+      "topic": "product",
+      "claim": "Newsmax reported third-quarter 2026 audience reach of 22.5 million total viewers, including 9.1 million adults 35-64, and said it was the fourth highest-rated cable news channel, while social followers rose 13% year over year to 26.8 million as of September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "source_title": "Newsmax Announces Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "product",
+      "claim": "Newsmax said 2026 international licensing revenue remains on track to rise about 344% to approximately $16 million, Newsmax Ukraine went live on November 1, 2026, and licensed channels and the brand are available in more than 100 countries.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "source_title": "Newsmax Announces Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The effective income-tax rate for the nine months ended September 30, 2026 was about 1%, versus a 21% federal statutory rate, primarily because of a full valuation allowance on net deferred tax assets.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Operating cash flow was $7.7 million for the nine months ended September 30, 2026, after a $24.4 million reduction in settlement liabilities and a $13.6 million increase in accounts receivable, compared with a $107.1 million operating-cash outflow in the prior-year period.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "source_title": "Newsmax Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-12"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Final $20.0 million Dominion settlement installment, already funded in a $20.0 million escrow",
+      "expected_date": "2027-01-15",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm"
+    },
+    {
+      "event": "Full-year 2026 results against maintained revenue guidance of $212 million to $216 million excluding the one-time termination fee",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+      "event": "Affiliate-agreement renewals that management said are coming up, with no renewal dates disclosed",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+      "event": "End of the 24-month Yorkville standby equity facility that began April 4, 2025, under which no shares had been sold in the first nine months of 2026",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm"
+    }
+  ],
+  "policy_links": [],
+  "key_risks": [
+    {
+      "risk": "Unremediated material weaknesses, including over revenue-contract review, journal entries, reconciliations, and IT general controls, left disclosure controls ineffective as of September 30, 2026.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "Third-quarter profit was heavily dependent on a $14.0 million termination fee the company says will not recur, while advertising was nearly flat in the quarter and down for the nine-month period and the Digital segment remained unprofitable.",
+      "severity": "high",
+      "source_url": "https://ir.newsmax.com/news/news-details/2026/Newsmax-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "CEO Christopher Ruddy controls about 81.5% of the vote through high-vote Class A shares, and the company uses NYSE controlled-company exemptions.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000026/nmax-20251231.htm",
+      "published_date": "2026-03-26"
+    },
+    {
+      "risk": "About $45.2 million of settlement payments remain scheduled, including $25.2 million on a 2023 commercial settlement that is not described as escrowed, alongside the escrowed $20.0 million Dominion installment.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "published_date": "2026-11-12"
+    },
+    {
+      "risk": "The unused $1.2 billion Yorkville standby equity facility, plus warrants and 3.3 million options, is an overhang that can dilute Class B holders if drawn or exercised.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm",
+      "published_date": "2026-11-12"
+    }
+  ],
+  "dilution_events_last_12m": [
+    {
+      "description": "Employees exercised 71,400 stock options at a weighted-average price of $6.34 during the nine months ended September 30, 2026, for $442,784 of proceeds. The $1.2 billion Yorkville standby equity facility had no share sales in that period.",
+      "date": null,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/nmax-20260930.htm"
+    }
+  ],
+  "going_concern_warning": false,
+  "notes": "No going-concern language was found. Cash on the balance sheet is $26.7 million; the fair-value table's $7.4 million is only the money-market portion. Crypto assets were $0.4 million at September 30, 2026 and are not a material holding. Audience and international-licensing figures are company-reported, not an independent ratings audit. No enacted government program was found that the company ties to a stated amount of its own revenue, so policy_links is empty. The 10-K lists NYSE delisting as a general listing-standards risk, not as a notice received."
+}

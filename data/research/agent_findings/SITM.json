@@ -1,0 +1,264 @@
+{
+  "ticker": "SITM",
+  "company": "SiTime Corporation",
+  "researched_at": "2026-12-04T13:17:00Z",
+  "agent_id": "research-agent-d",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Third-quarter 2026 revenue was $298.7 million, up 257% from $83.6 million a year earlier; GAAP gross profit was $154.1 million, or 51.6% of revenue, GAAP operating income was $8.3 million, and GAAP net income was $4.4 million, or $0.14 per diluted share.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investor.sitime.com/news/news-details/2026/SiTime-Reports-Third-Quarter-2026-Financial-Results-11-4-2026/",
+      "source_title": "SiTime Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Non-GAAP third-quarter gross profit was $211.1 million, or 70.7% of revenue, non-GAAP operating income was $129.5 million, and non-GAAP net income was $130.3 million, or $4.01 per diluted share, a wide gap from the $4.4 million GAAP result.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://investor.sitime.com/news/news-details/2026/SiTime-Reports-Third-Quarter-2026-Financial-Results-11-4-2026/",
+      "source_title": "SiTime Reports Third Quarter 2026 Financial Results",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "Excluding the acquired timing business, third-quarter revenue was $212.4 million, up 154% year over year; communications, enterprise, and data-center revenue was $127.3 million, up 202% year over year and 26% sequentially, while automotive, industrial, and aerospace/defense was $35.5 million, up 76%, and mobile, IoT, and consumer was $49.5 million, up 133%.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "source_title": "SiTime Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "On July 1, 2026 SiTime closed the purchase of Renesas's timing business for $1,499.3 million of cash plus 3,558,691 shares valued at $2,504.7 million using the $703.84 closing price that day; the acquired business contributed $86.3 million of third-quarter revenue, which management said was up 67% from the year-ago quarter when Renesas owned it, and discrete post-close net income for the business was not available.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "source_title": "SiTime Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "guidance",
+      "claim": "For the fourth quarter of 2026 SiTime guided revenue of $331 million to $341 million, with both the legacy business and the acquired timing business expected to grow sequentially, non-GAAP gross margin around 70% plus or minus one point, operating expenses roughly flat with the third quarter, and non-GAAP EPS of about $4.76 at the midpoint on about 32.8 million diluted shares.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "source_title": "SiTime Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "The top three distributors accounted for about 53% of third-quarter 2026 revenue and 57% of nine-month revenue, and the ten largest end customers accounted for about 56% and 60%; sales are generally purchase orders that can be cancelled or rescheduled with little notice, and a development and supply agreement with Apple Inc. has no minimum purchase obligation.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "source_title": "SiTime Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Management said one large consumer customer contributed $42.7 million of third-quarter revenue inside the $49.5 million mobile, IoT, and consumer total.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "source_title": "SiTime Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On May 22, 2026 SiTime issued $1.35 billion of 0% convertible senior notes due June 15, 2031, including a fully exercised $150 million option; the initial conversion price is about $1,040.47 per share, a 50% premium to the $693.66 close on May 19, 2026, net proceeds were about $1,316.8 million, and the notes were not convertible during the third quarter and were excluded from diluted EPS as anti-dilutive.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000119312526237180/d47334d8k.htm",
+      "source_title": "SiTime Corporation Form 8-K, completion of convertible notes offering",
+      "published_date": "2026-05-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Capped calls bought with the notes cost $121.5 million, cover about 1.3 million shares, and have an initial cap price of $1,734.15; common shares outstanding rose to 30.210 million at September 30, 2026 from 26.299 million at December 31, 2025, largely from the 3.559 million shares issued in the acquisition.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "source_title": "SiTime Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Goodwill was $1,999.1 million at September 30, 2026, of which $1,912.0 million was recognized on the timing-business acquisition, and net intangible assets were $2,156.8 million; third-quarter intangible amortization was $62.1 million, estimated 2027 amortization is $225.4 million, and non-cancelable purchase commitments were $62.9 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "source_title": "SiTime Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Cash and equivalents were $324.4 million at September 30, 2026 after short-term investments fell to zero, nine-month operating cash flow was $64.4 million, and a $200 million Wells Fargo revolver signed June 30, 2026 was undrawn and in compliance with a 4.50 to 1.00 maximum total net leverage covenant for that quarter.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "source_title": "SiTime Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Management said the third quarter used $6.6 million of operating cash, days sales outstanding rose 10 days from the second quarter to 61 days because timing-business collections were received in early fourth quarter, and inventory increased to about $112 million to support expected fourth-quarter demand.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "source_title": "SiTime Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "technological",
+      "topic": "supply",
+      "claim": "The CEO said wafer constraints on the acquired timing business will continue through 2027, with the company focused on limiting the severity of those constraints during the handoff from Renesas.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "source_title": "SiTime Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "technological",
+      "topic": "backlog",
+      "claim": "Management said book-to-bill rose from the second quarter, the design-win funnel was $10 billion and had quadrupled since 2025, the semiconductor-company funnel was more than $4 billion and mostly starts to ramp in 2028 and 2029 rather than 2027, the aerospace and defense funnel was $900 million, and automotive was approaching $1 billion.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "source_title": "SiTime Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "political",
+      "topic": "supply",
+      "claim": "About 95% of third-quarter and nine-month 2026 revenue was billed to distributors with ship-to locations outside the United States, analog circuits are fabricated at TSMC and UMC in Taiwan, and the 10-Q warns that further China-Taiwan tension or higher U.S.-China semiconductor tariffs could disrupt supply, cost, and sales.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "source_title": "SiTime Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "legal",
+      "topic": "policy",
+      "claim": "SiTime's products are subject to U.S. Export Administration Regulations and OFAC sanctions; the company says it sells into Asian markets where companies have been added to the Entity List and that, to its knowledge, it has not sold EAR-controlled items to Entity List persons.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "source_title": "SiTime Corporation Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Fourth-quarter 2026 results against guided revenue of $331 million to $341 million and midpoint non-GAAP EPS of about $4.76",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf"
+    },
+    {
+      "event": "Continuation of wafer-supply constraints on the acquired timing products through 2027, with Renesas committed to specified annual capacity under the transition-services agreement",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf"
+    },
+    {
+      "event": "End of the one-year purchase-accounting measurement period for the July 1, 2026 timing-business acquisition, during which goodwill and intangible values can still be adjusted",
+      "expected_date": "2027-07-01",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm"
+    },
+    {
+      "event": "Semiconductor design-win funnel above $4 billion, which management said mostly begins to ramp in 2028 and 2029 rather than in 2027",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf"
+    }
+  ],
+  "policy_links": [
+    {
+      "country": "United States",
+      "policy": "Export Administration Regulations and OFAC sanctions, including the Entity List",
+      "stage": "enacted",
+      "industry": "semiconductors",
+      "bottleneck": "Export licenses for controlled timing products sold into restricted Asian end markets",
+      "revenue_mechanism": "The rules can block or delay shipments, but the 10-Q does not tie any current SiTime order or revenue dollar to a license grant or denial and states the company has not, to its knowledge, sold EAR-controlled items to Entity List persons.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "country": "United States",
+      "policy": "Higher U.S. tariffs and trade restrictions on certain semiconductor products in the U.S.-China trade dispute",
+      "stage": "enacted",
+      "industry": "semiconductors",
+      "bottleneck": "Imported wafers, assembly, and end-customer demand exposed to tariff cost",
+      "revenue_mechanism": "SiTime says tariffs have heightened cost and demand risk, and it does not report a tariff amount included in 2026 revenue or cost of revenue.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "published_date": "2026-11-05"
+    }
+  ],
+  "key_risks": [
+    {
+      "risk": "Distributor and end-customer concentration, with no binding purchase commitments: the top three distributors were 53% of third-quarter revenue, the ten largest end customers were 56%, one consumer customer was $42.7 million, and the Apple agreement has no minimum purchases.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "The $1.35 billion zero-coupon converts due 2031, plus $2.0 billion of goodwill and $2.2 billion of intangibles, leave GAAP earnings thin ($4.4 million in the third quarter) and create dilution if the stock sustains a price above the $1,040.47 conversion price.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "published_date": "2026-11-05"
+    },
+    {
+      "risk": "Wafer supply for the acquired timing products is expected to stay constrained through 2027, and fabrication of analog circuits depends on TSMC and UMC in Taiwan.",
+      "severity": "high",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "published_date": "2026-11-04"
+    },
+    {
+      "risk": "Third-quarter operating cash was a $6.6 million use, DSO rose to 61 days, and inventory increased to $111.4 million to support fourth-quarter demand.",
+      "severity": "medium",
+      "source_url": "https://investor.sitime.com/files/doc_financials/2026/q3/SiTime-SITM-3Q-2026-Earnings-Call-Transcript-Nov-04-2026.pdf",
+      "published_date": "2026-11-04"
+    },
+    {
+      "risk": "Purchase accounting is preliminary through July 1, 2027, and a sales-based earnout liability was still $77.0 million at September 30, 2026.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm",
+      "published_date": "2026-11-05"
+    }
+  ],
+  "dilution_events_last_12m": [
+    {
+      "description": "May 22, 2026 issuance of $1.35 billion principal of 0% convertible senior notes due June 15, 2031, initial conversion price about $1,040.47, with $121.5 million of capped calls covering about 1.3 million shares at a $1,734.15 cap.",
+      "date": "2026-05-22",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000119312526237180/d47334d8k.htm"
+    },
+    {
+      "description": "July 1, 2026 issuance of 3,558,691 common shares, fair value $2,504.7 million at $703.84 per share, as stock consideration for the Renesas timing-business acquisition, alongside $1,499.3 million of cash.",
+      "date": "2026-07-01",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1451809/000145180926000077/sitm-20260930.htm"
+    }
+  ],
+  "going_concern_warning": false,
+  "notes": "No going-concern language, material weakness, or delisting notice was found. The $42.7 million consumer customer is not named in the earnings call, so it is not identified as Apple; Apple is named separately in the 10-Q as an end customer with a framework agreement and no minimum purchase. Pernas, Arrow, and Quantek are named as distributors SiTime sells through, not explicitly as the top three. Inventory of $111.4 million is the September 30, 2026 balance-sheet figure; the call rounded inventory to $112 million. Funnel and book-to-bill comments are management statements, and no numeric book-to-bill ratio was given. No government grant or CHIPS Act award tying dollars to SiTime revenue was found. The $6.6 million third-quarter operating-cash use and 61-day DSO are from the company earnings-call transcript; the 10-Q cash-flow statement reports only the nine-month total."
+}

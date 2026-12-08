@@ -1,0 +1,272 @@
+{
+  "ticker": "AEVA",
+  "company": "Aeva Technologies, Inc.",
+  "researched_at": "2026-12-04T13:16:36Z",
+  "agent_id": "research-agent-c",
+  "findings": [
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 revenue was $6.669 million, compared with $3.579 million in Q3 2025, split between $3.503 million of product revenue and $3.166 million of professional-service revenue.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 gross profit was $2.241 million, but product cost of revenue was $3.348 million on $3.503 million of product revenue, and GAAP operating loss widened to $39.113 million from $33.161 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "Q3 2026 GAAP net income was $4.447 million, or $0.06 basic EPS, only because the fair-value change in warrant liabilities was a $43.290 million gain; diluted EPS was a loss of $0.54.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "customer",
+      "claim": "Two customers accounted for 38% and 23% of Q3 2026 revenue, and two customers accounted for 56% of accounts receivable at September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "backlog",
+      "claim": "Remaining performance obligations on contracts longer than one year were $26.1 million at September 30, 2026, with about 36% expected to be recognized over the next 12 months.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Cash used in operating activities was $87.395 million in the first nine months of 2026, cash and cash equivalents were $20.130 million, marketable securities were $127.372 million, and the accumulated deficit was $867.445 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Management said cash, cash equivalents, and marketable securities of $147.5 million plus the undrawn Standby Equity Purchase Agreement will be sufficient to fund operating and capital expenditures for at least 12 months from issuance of the September 30, 2026 financial statements.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "The CFO said Q3 gross cash use, defined as operating cash flow less capital expenditure, was $30.6 million, and that the $125 million facility was extended in November, remains fully undrawn, and is drawable at management's discretion.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript",
+      "source_title": "Aeva Technologies Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On June 5, 2026 Aeva sold 5,168,539 shares, including the underwriters' option, at $22.25 per share for about $115.0 million gross and $108.8 million net, and common shares outstanding rose from 61,580,151 at December 31, 2025 to 69,853,977 at September 30, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "Aeva has $100.0 million of 4.375% convertible senior notes due November 15, 2032, issued November 6, 2025, convertible at 63.0348 shares per $1,000 of principal, about $15.8643 per share, and in the quarter ended June 30, 2026 it issued 149,037 shares to pay $2.297 million of note interest.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On November 3, 2026 Aeva extended its Sylebra standby facility by two years to November 8, 2028, keeping the right to sell up to $125 million of 7% convertible preferred stock in $25 million to $50 million draws; the facility was fully undrawn, all draw conditions were met at September 30, 2026, and management said it intends to draw if capital needs require it.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Aeva had 3,000,000 Series A warrants outstanding at September 30, 2026, each exercisable for one share at $5.00 and expiring in December 2027, issued as consideration for the Sylebra facility.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "The company said it increased shipments of production-intent Atlas sensors to Daimler Truck from its automated Jabil line in North America and passed the VDA audit of a top-10 European passenger OEM, which the CEO said was the first lidar company to pass that audit on the first attempt.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript",
+      "source_title": "Aeva Technologies Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "technological",
+      "topic": "contract",
+      "claim": "Aeva said it completed its ADAS development program with Bendix and is negotiating a production supply agreement, while Bendix works with commercial-vehicle OEMs on production deals.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript",
+      "source_title": "Aeva Technologies Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "technological",
+      "topic": "contract",
+      "claim": "On November 3, 2026 Aeva said Micro-Epsilon signed a supply agreement to use Eve high-precision sensing in factory automation and that the agreement includes an initial order for multiple thousands of sensors; no dollar value or delivery schedule was disclosed.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.aeva.com/press/micro-epsilon-to-integrate-aevas-eve-high-precision-technology-in-next-generation-sensing-solutions-for-factory-automation/",
+      "source_title": "Micro-Epsilon to integrate Aeva Eve technology for factory automation",
+      "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "Aeva recorded its first optical-connectivity revenue by shipping ultra-high-power chipsets to its joint-development customer for integration and validation, said it is in commercial negotiations with a second optical customer, and is targeting hyperscaler qualification starting by mid-2027 with commercial deployments as early as late 2027 and early 2028.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript",
+      "source_title": "Aeva Technologies Q3 2026 earnings call transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "military",
+      "topic": "contract",
+      "claim": "Aeva said the U.S. Air Force, together with the U.S. Navy, selected it for joint development using 4D lidar for remote sensing and airborne autonomy; the company did not disclose a contract value, quantity, or period of performance.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526447222/aeva-ex99_1.htm",
+      "source_title": "Aeva Technologies, Inc. Q3 2026 earnings release (Form 8-K Exhibit 99.1)",
+      "published_date": "2026-11-04"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "Financing cash flow for the first nine months of 2026 included $5.5 million received in connection with the LG Innotek joint-development agreement, separate from the $108.8 million public-offering proceeds; the related 3,509,719-share private placement had closed on August 20, 2025.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "source_title": "Aeva Technologies, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-06"
+    }
+  ],
+  "upcoming_catalysts": [
+    {
+      "event": "Targeted start of hyperscaler qualification for the optical joint-development program by mid-2027, with commercial deployments hoped for as early as late 2027 and early 2028",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript"
+    },
+    {
+      "event": "Negotiation of a production supply agreement with Bendix after completion of the ADAS development program",
+      "expected_date": null,
+      "date_confidence": "unknown",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript"
+    },
+    {
+      "event": "Additional CoreVision manufacturing capacity being installed, with further scaling planned as the company enters 2027",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript"
+    },
+    {
+      "event": "Series A warrants to purchase 3,000,000 shares at $5.00 expire in December 2027",
+      "expected_date": null,
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm"
+    },
+    {
+      "event": "Possible draw of up to $125 million of Sylebra convertible preferred stock, available at management's option through November 8, 2028",
+      "expected_date": null,
+      "date_confidence": "unknown",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm"
+    }
+  ],
+  "policy_links": [],
+  "key_risks": [
+    {
+      "risk": "Operating losses and cash burn continue: nine-month operating cash outflow was $87.395 million against $6.7 million of quarterly revenue, the accumulated deficit is $867.4 million, and the 12-month liquidity statement includes the undrawn $125 million equity facility.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "Further dilution is available and partly already used: the June 2026 offering, share-settled note interest, 3 million Series A warrants at $5, a $100 million convertible due 2032 at about $15.86, and an undrawn $125 million preferred facility whose draw conditions were already met.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "Two customers were 38% and 23% of Q3 revenue and 56% of receivables, so a single program delay would move reported revenue sharply.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "published_date": "2026-11-06"
+    },
+    {
+      "risk": "Automotive and optical wins are still pre-production: Daimler shipments are production-intent, Bendix is in supply-agreement negotiations, and hyperscaler qualification is targeted for mid-2027 rather than current volume revenue.",
+      "severity": "medium",
+      "source_url": "https://www.benzinga.com/news/26/11/62900341/aeva-technologies-q3-2026-earnings-call-transcript",
+      "published_date": "2026-11-04"
+    },
+    {
+      "risk": "Q3 GAAP profit was an accounting gain on warrant liabilities of $43.290 million, not an operating profit, and product cost of revenue was $3.348 million on $3.503 million of product sales.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm",
+      "published_date": "2026-11-06"
+    }
+  ],
+  "dilution_events_last_12m": [
+    {
+      "description": "Underwritten public offering of 5,168,539 shares at $22.25 per share, about $115.0 million gross and $108.8 million net after $5.8 million of underwriting discounts and $0.4 million of offering costs.",
+      "date": "2026-06-05",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm"
+    },
+    {
+      "description": "Issued 149,037 common shares to settle $2.297 million of interest on the 4.375% convertible notes during the quarter ended June 30, 2026.",
+      "date": null,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm"
+    },
+    {
+      "description": "Fourth amendment to the Sylebra standby equity facility, extending the undrawn right to sell up to $125 million of 7% convertible preferred stock from November 8, 2026 to November 8, 2028. No preferred shares were reported as issued.",
+      "date": "2026-11-03",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312526451930/aeva-20260930.htm"
+    }
+  ],
+  "going_concern_warning": false,
+  "notes": "The 10-Q does not state substantial doubt about the ability to continue as a going concern. Management's 12-month sufficiency statement explicitly includes the undrawn $125 million Sylebra facility, and cash and cash equivalents alone were $20.130 million. The $100 million Apollo convertible closed on November 6, 2025, which is outside the trailing 12 months, so it is described as outstanding debt rather than as a last-12-month issuance; the 2026 share-settled interest payment is inside the window. The LG Innotek share issuance closed August 20, 2025, also outside the window; $5.5 million of related cash was received in the 2026 nine-month period. A $3.785 million joint-development loss in the cash-flow statement is the 2025 comparative column, not 2026. No dollar amount was disclosed for the Micro-Epsilon order, the Air Force and Navy selection, or Daimler shipment volumes. No quantitative revenue guidance was found. The Air Force and Navy item is a company statement without a defense.gov award notice or contract value, so it is not treated as evidence of policy-linked revenue. Nvidia Drive Hyperion was discussed on the earnings call as a previously announced reference design and was not given a new sourced program value."
+}

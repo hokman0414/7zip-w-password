@@ -92,6 +92,16 @@
       "as_of": "2026-12-02",
       "source": "historic fill",
       "gap": "SPY buy at 730.8 vs regular price 738.1 (+1.0%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-04",
+      "source": "historic fill",
+      "gap": "MPTI sell at 67.545 vs regular price 68.1 (+0.8%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-04",
+      "source": "historic fill",
+      "gap": "SPY e3f23a4d-b7ca-5fe0-8c9c-4bdd2765ea70 buy at 736.31 vs later print 735.01 (-0.2%). That print is outside the regular session, so the lesson waits."
     }
   ],
   "scored_ref_ids": [
@@ -100,6 +110,7 @@
     "4020b73b-744e-57df-9018-94dd385f7e9b",
     "501efe14-9a6a-503c-aff6-48fe0c5632d1",
     "53ff0204-aa8d-54d4-ac67-f7a184e3835b",
+    "72d13e78-d725-5842-a293-dca851785fb5",
     "86da871a-5605-5df0-b981-575562b334f4",
     "b6fe14cf-44f1-5085-97ba-0e50a75127d5",
     "ce842aa4-909c-5044-af55-2b6c9f2bef6e",
