@@ -100,6 +100,7 @@ The morning starts by finishing yesterday's Evaluate, so the lesson is already i
 4. Read the new gaps. The lesson does not create an order. The next named trim of that setup uses the new fraction.
 
 ## 6. Plan and implement
+A buy is sent only when the calibrated SAT posterior is at least 75% and the political, economic, and strategic reads agree that the thesis can work over the coming months. A Monte Carlo rate is not that probability.
 1. Run `silent-stocks plan-orders`, which writes `data/orders/<date>.json`.
    - If the user said "do trade" and the only blocked reason is the unset account variable, use `would_place_if_armed`. Otherwise, if `armed` is false, skip to step 7.
 2. Sells are included. A `risk_trim` is a sell, and sells are placed before buys. For each entry in `orders`, or in `would_place_if_armed` when the sentence above says to use it:

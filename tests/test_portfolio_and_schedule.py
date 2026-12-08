@@ -89,7 +89,15 @@ def test_research_buy_budget_ignores_names_already_held():
 
     def name(ticker, score, price):
         return SimpleNamespace(ticker=ticker, status=Status.QUALIFIED, price=price,
-                               tally=SimpleNamespace(independent_yes=score, threshold=80))
+                               tally=SimpleNamespace(independent_yes=score, threshold=80),
+                               stemple=[SimpleNamespace(dimension="military", assessment="supportive")],
+                               techniques=[
+                                   SimpleNamespace(technique="Analysis of Competing Hypotheses", details={"leading": "H1"}, applied=True),
+                                   SimpleNamespace(technique="Red Team Analysis", details={"survives": True}, applied=True),
+                                   SimpleNamespace(technique="Cross-Impact Analysis", applied=True, details={"driver_states": {
+                                       "policy_tailwind": "favorable", "demand_growth": "favorable", "financing_risk": "unknown"}}),
+                                   SimpleNamespace(technique="Bayesian Update", details={"posterior": 0.8}, applied=True),
+                               ])
 
     held = Holding("HELD", 1, 100.0, [], value=100.0, weight=0.01)
     risk = {"total_value": 10000.0, "cash": 700.0, "cash_spendable": 700.0, "portfolio_beta": 1.0,
@@ -116,9 +124,19 @@ def test_stemple_and_policy_pick_stocks_not_funds():
     def chain():
         return SimpleNamespace(country="United States", stage="implementation", evidence_of_company_revenue=True)
 
-    def name(ticker, growth, stemple, chains, **kw):
+    def sure(posterior):
+        return [
+            SimpleNamespace(technique="Analysis of Competing Hypotheses", details={"leading": "H1"}, applied=True),
+            SimpleNamespace(technique="Red Team Analysis", details={"survives": True}, applied=True),
+            SimpleNamespace(technique="Cross-Impact Analysis", applied=True, details={"driver_states": {
+                "policy_tailwind": "favorable", "demand_growth": "favorable", "financing_risk": "unknown"}}),
+            SimpleNamespace(technique="Bayesian Update", details={"posterior": posterior}, applied=True),
+        ]
+
+    def name(ticker, growth, stemple, chains, posterior=None, **kw):
         return SimpleNamespace(ticker=ticker, status=Status.DISQUALIFIED, price=20.0, vetoes=[],
                                valuation=val(growth, **kw), stemple=stemple, policy_chains=chains,
+                               techniques=sure(posterior) if posterior is not None else [],
                                tally=SimpleNamespace(independent_yes=30, threshold=80))
 
     spy = Holding("SPY", 3, 700.0, [], asset_type="index_etf", value=2100.0, weight=0.20)
@@ -130,13 +148,14 @@ def test_stemple_and_policy_pick_stocks_not_funds():
         "ADVERSE": name("ADVERSE", 0.4, mil + [dim("political", "adverse")], [chain()]),
         "THIN": name("THIN", 0.9, [dim("economic", "mixed")], []),
         "MID": name("MID", 0.2, mil, []),
-        "HIGH": name("HIGH", 0.4, mil + [dim("technological", "supportive")], [chain(), chain()]),
+        "LOW": name("LOW", 0.5, mil, [chain()], posterior=0.60),
+        "HIGH": name("HIGH", 0.4, mil + [dim("technological", "supportive")], [chain(), chain()], posterior=0.80),
     }
     props = propose(risk, reports)
     buys = [p for p in props if p["side"] == "buy"]
-    assert [p["symbol"] for p in buys] == ["HIGH", "MID"]
-    assert "Policy: United States implementation" in buys[0]["rationale"]
-    assert all(p["kind"] == "stock_buy" and p["dollar_amount"] == 400.0 for p in buys)
+    assert [p["symbol"] for p in buys] == ["HIGH"]
+    assert "80%" in buys[0]["rationale"]
+    assert buys[0]["kind"] == "stock_buy" and buys[0]["dollar_amount"] == 400.0
 
 
 def test_no_buy_names_the_best_score():
