@@ -89,6 +89,14 @@ def test_stale_snapshot_and_validation_errors_block(settings, armed_env):
     assert not plan_orders(cfg(), settings, [SELL], doc(), ["bad"], MONDAY_10, load_state(settings))["armed"]
 
 
+def test_buy_above_the_order_cap_is_marked_clipped(settings, armed_env):
+    buy = {**BUY, "dollar_amount": 1867.0}
+    plan = plan_orders(cfg(), settings, [buy], doc(cash=2500, total=12000), [], MONDAY_10, load_state(settings))
+    order = plan["orders"][0]
+    assert order["params"]["dollar_amount"] == "400.00"
+    assert order["clipped"] is True
+
+
 def test_buys_only_from_spendable_cash_above_reserve(settings, armed_env):
     plan = plan_orders(cfg(), settings, [BUY], doc(cash=0.0), [], MONDAY_10, load_state(settings))
     assert plan["orders"] == [] and "insufficient spendable cash" in plan["rejected"][0]["reason"]

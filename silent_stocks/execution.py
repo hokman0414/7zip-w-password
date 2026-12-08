@@ -165,11 +165,13 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
                 continue
             params = {"symbol": sym, "side": "sell", "type": "market", "quantity": f"{qty:.6f}"}
             ref_price = price
+            clipped = float(params["quantity"]) < float(p["quantity"]) - 1e-6
         else:
             if buys_halted:
                 reject(f"buys halted: drawdown {drawdown:.0%} >= {cfg.drawdown_halt_buys_pct:.0%}")
                 continue
-            usd = min(float(p["dollar_amount"]), cfg.max_order_usd, buy_budget, turnover_left)
+            requested = float(p["dollar_amount"])
+            usd = min(requested, cfg.max_order_usd, buy_budget, turnover_left)
             if usd < cfg.min_order_usd:
                 reject(f"insufficient spendable cash above reserve (${buy_budget:,.2f}); proceeds fund the next run")
                 continue
@@ -179,12 +181,12 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
             ref_price = float(held[sym]["price"]) if sym in held else None
             if ref_price is None and p.get("ref_price") is not None:
                 ref_price = float(p["ref_price"])
+            clipped = usd < requested - 0.009
         turnover_left -= usd
         params |= {"account_number": ACCOUNT_PLACEHOLDER, "time_in_force": "gfd", "market_hours": "regular_hours"}
         orders.append({"symbol": sym, "side": side, "kind": kind, "est_usd": round(usd, 2), "ref_price": ref_price,
                        "max_quote_drift_pct": cfg.max_quote_drift_pct, "rationale": p["rationale"],
-                       "ref_id": _ref_id(day, sym, side, kind), "params": params,
-                       "clipped": bool(side == "sell" and float(params["quantity"]) < float(p["quantity"]) - 1e-6)})
+                       "ref_id": _ref_id(day, sym, side, kind), "params": params, "clipped": clipped})
     return {"date": day, "created_at": now.isoformat(), "armed": not blocked, "blocked_reasons": blocked,
             "drawdown_from_hwm": round(drawdown, 4), "high_water_mark": hwm, "buys_halted": buys_halted,
             "orders": orders if not blocked else [], "would_place_if_armed": orders if blocked else [],

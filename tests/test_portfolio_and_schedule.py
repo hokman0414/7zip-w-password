@@ -43,6 +43,45 @@ def test_no_buys_without_qualified_research():
     assert any(p["kind"] == "no_buy" for p in props)
 
 
+def test_idle_cash_buys_the_core_fund_up_to_35_percent():
+    from silent_stocks.portfolio_risk import Holding
+
+    spy = Holding("SPY", 3.28, 724.0, [], asset_type="index_etf", value=2373.0, weight=0.196)
+    risk = {"total_value": 12120.0, "cash": 2473.0, "cash_spendable": 2473.0, "portfolio_beta": 1.0,
+            "option_level": None, "holdings": [spy]}
+    props = propose(risk, reinvest_symbol="SPY")
+    buy = next(p for p in props if p["kind"] == "core_reinvest")
+    assert buy["dollar_amount"] == 400.0
+    assert buy["room_usd"] == 1867.0
+    assert buy["review_equity_order"]["dollar_amount"] == "400.00"
+    assert not any(p["side"] == "sell" and p["symbol"] == "SPY" for p in props)
+
+
+def test_wider_cap_applies_only_to_the_core_fund():
+    bench = [100 + i for i in range(12)]
+    snap = {"positions": {"option_level": None, "portfolio": {"total_value": 1000.0, "cash": 0.0, "crypto_value": 0.0},
+                          "benchmark": {"price": 112, "monthly_closes": bench},
+                          "holdings": [
+                              {"symbol": "SPY", "quantity": 2.5, "price": 100.0, "asset_type": "index_etf", "monthly_closes": bench},
+                              {"symbol": "GLD", "quantity": 2.5, "price": 100.0, "asset_type": "commodity_etf", "monthly_closes": bench}]}}
+    risk = assess(snap, core_symbol="SPY")
+    flagged = {f["symbol"] for f in risk["flags"] if f["flag"] == "concentration"}
+    assert flagged == {"GLD"}
+    sells = {p["symbol"]: p for p in propose(risk, reinvest_symbol="SPY") if p["side"] == "sell"}
+    assert sells["GLD"]["to_weight"] == 0.18
+    assert "SPY" not in sells
+
+
+def test_core_fund_inside_the_buffer_is_not_traded():
+    from silent_stocks.portfolio_risk import Holding
+
+    spy = Holding("SPY", 6.0, 724.0, [], asset_type="index_etf", value=4344.0, weight=0.36)
+    risk = {"total_value": 12120.0, "cash": 2473.0, "cash_spendable": 2473.0, "portfolio_beta": 1.0,
+            "option_level": None, "holdings": [spy]}
+    props = propose(risk, reinvest_symbol="SPY")
+    assert not any(p["symbol"] == "SPY" and p["side"] in ("buy", "sell") for p in props)
+
+
 def test_research_buy_budget_ignores_names_already_held():
     from types import SimpleNamespace
     from silent_stocks.models import Status
