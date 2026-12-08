@@ -1,8 +1,8 @@
 {
   "enabled": true,
   "account_last4": "0643",
-  "allowed_kinds": ["risk_trim", "hedge", "research_buy", "core_reinvest"],
-  "reinvest_symbol": "SPY",
+  "allowed_kinds": ["risk_trim", "hedge", "research_buy", "stock_buy", "core_reinvest"],
+  "reinvest_symbol": null,
   "hedge_symbol": "SH",
   "max_order_usd": 400,
   "max_daily_turnover_pct": 0.20,
