@@ -107,6 +107,11 @@
       "as_of": "2026-12-07",
       "source": "historic fill",
       "gap": "SPY buy at 736.31 vs regular price 721.3 (-2.0%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-08",
+      "source": "historic fill",
+      "gap": "SPY buy at 720.61 vs regular price 724.005 (+0.5%). No shared trim fraction moves."
     }
   ],
   "scored_ref_ids": [
@@ -115,6 +120,7 @@
     "4020b73b-744e-57df-9018-94dd385f7e9b",
     "501efe14-9a6a-503c-aff6-48fe0c5632d1",
     "53ff0204-aa8d-54d4-ac67-f7a184e3835b",
+    "7279ed3c-3575-5826-aee4-276abcdcae18",
     "72d13e78-d725-5842-a293-dca851785fb5",
     "86da871a-5605-5df0-b981-575562b334f4",
     "b6fe14cf-44f1-5085-97ba-0e50a75127d5",
