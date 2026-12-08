@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-08T14:58:13.457397+00:00",
-  "prior_as_of": "2026-12-07T18:44:45.985555+00:00",
+  "as_of": "2026-12-08T18:02:44.684939+00:00",
+  "prior_as_of": "2026-12-08T15:37:00.036671+00:00",
   "hypotheses": {
     "CODA": "H1",
     "PLPC": "H1",
@@ -68,32 +68,32 @@
     {
       "a": "GLD",
       "b": "SIL",
-      "corr": 0.908
+      "corr": 0.907
     },
     {
       "a": "MU",
       "b": "SNDK",
-      "corr": 0.879
+      "corr": 0.88
     },
     {
       "a": "ELV",
       "b": "SPY",
-      "corr": 0.872
+      "corr": 0.874
     },
     {
       "a": "WULF",
       "b": "WDC",
-      "corr": 0.867
+      "corr": 0.868
     },
     {
       "a": "IREN",
       "b": "STX",
-      "corr": 0.86
+      "corr": 0.858
     },
     {
       "a": "STX",
       "b": "PLPC",
-      "corr": 0.859
+      "corr": 0.858
     },
     {
       "a": "EWY",
@@ -103,22 +103,22 @@
     {
       "a": "AMD",
       "b": "STX",
-      "corr": 0.852
+      "corr": 0.851
     },
     {
       "a": "SNDK",
       "b": "PLPC",
-      "corr": 0.849
+      "corr": 0.85
     },
     {
       "a": "STX",
       "b": "SNDK",
-      "corr": 0.847
+      "corr": 0.848
     },
     {
       "a": "EWY",
       "b": "WULF",
-      "corr": 0.833
+      "corr": 0.838
     },
     {
       "a": "MU",
@@ -143,27 +143,27 @@
     {
       "a": "STX",
       "b": "WULF",
-      "corr": 0.823
+      "corr": 0.822
     },
     {
       "a": "SNDK",
       "b": "WDC",
-      "corr": 0.821
+      "corr": 0.822
     },
     {
       "a": "STX",
       "b": "CIFR",
-      "corr": 0.819
+      "corr": 0.821
     },
     {
       "a": "EWY",
       "b": "SNDK",
-      "corr": 0.813
+      "corr": 0.812
     },
     {
       "a": "IREN",
       "b": "SNDK",
-      "corr": 0.801
+      "corr": 0.8
     },
     {
       "a": "AMD",
@@ -173,17 +173,17 @@
     {
       "a": "GOOGL",
       "b": "STX",
-      "corr": 0.796
-    },
-    {
-      "a": "IREN",
-      "b": "AMD",
-      "corr": 0.786
+      "corr": 0.797
     },
     {
       "a": "IREN",
       "b": "ONDS",
-      "corr": 0.786
+      "corr": 0.788
+    },
+    {
+      "a": "IREN",
+      "b": "AMD",
+      "corr": 0.785
     },
     {
       "a": "NBIS",
@@ -191,14 +191,14 @@
       "corr": 0.775
     },
     {
-      "a": "AMZN",
-      "b": "GOOGL",
-      "corr": 0.77
-    },
-    {
       "a": "MU",
       "b": "WDC",
       "corr": 0.77
+    },
+    {
+      "a": "AMZN",
+      "b": "GOOGL",
+      "corr": 0.769
     },
     {
       "a": "CIFR",
@@ -213,32 +213,32 @@
     {
       "a": "EWY",
       "b": "STX",
-      "corr": 0.757
-    },
-    {
-      "a": "IREN",
-      "b": "NVDA",
-      "corr": 0.754
+      "corr": 0.756
     },
     {
       "a": "GLD",
       "b": "CODA",
-      "corr": 0.754
+      "corr": 0.755
     },
     {
       "a": "IREN",
-      "b": "BRK.B",
-      "corr": -0.753
+      "b": "NVDA",
+      "corr": 0.752
     },
     {
       "a": "AMD",
       "b": "WDC",
-      "corr": 0.752
+      "corr": 0.751
+    },
+    {
+      "a": "IREN",
+      "b": "BRK.B",
+      "corr": -0.75
     },
     {
       "a": "PLPC",
       "b": "WDC",
-      "corr": 0.749
+      "corr": 0.748
     },
     {
       "a": "MU",
@@ -248,12 +248,12 @@
     {
       "a": "IREN",
       "b": "PLPC",
-      "corr": 0.746
+      "corr": 0.745
     },
     {
       "a": "CIFR",
       "b": "PLPC",
-      "corr": 0.738
+      "corr": 0.741
     },
     {
       "a": "AMD",
@@ -261,24 +261,24 @@
       "corr": 0.729
     },
     {
+      "a": "SIL",
+      "b": "CODA",
+      "corr": 0.725
+    },
+    {
       "a": "IREN",
       "b": "NBIS",
       "corr": 0.724
     },
     {
-      "a": "SIL",
-      "b": "CODA",
-      "corr": 0.724
-    },
-    {
       "a": "MU",
       "b": "PLPC",
-      "corr": 0.722
+      "corr": 0.723
     },
     {
       "a": "GOOGL",
       "b": "CIFR",
-      "corr": 0.722
+      "corr": 0.721
     },
     {
       "a": "STX",
@@ -288,17 +288,22 @@
     {
       "a": "EWY",
       "b": "WDC",
-      "corr": 0.717
-    },
-    {
-      "a": "STX",
-      "b": "NBIS",
       "corr": 0.716
     },
     {
       "a": "MU",
       "b": "WULF",
-      "corr": 0.714
+      "corr": 0.716
+    },
+    {
+      "a": "STX",
+      "b": "NBIS",
+      "corr": 0.715
+    },
+    {
+      "a": "AMD",
+      "b": "CIFR",
+      "corr": 0.709
     },
     {
       "a": "EWY",
@@ -306,14 +311,14 @@
       "corr": 0.708
     },
     {
-      "a": "AMD",
-      "b": "CIFR",
-      "corr": 0.706
-    },
-    {
       "a": "EWY",
       "b": "IREN",
       "corr": 0.705
+    },
+    {
+      "a": "NBIS",
+      "b": "MPTI",
+      "corr": 0.704
     },
     {
       "a": "AMD",
@@ -321,9 +326,9 @@
       "corr": 0.703
     },
     {
-      "a": "NBIS",
-      "b": "MPTI",
-      "corr": 0.703
+      "a": "SNDK",
+      "b": "WULF",
+      "corr": 0.701
     },
     {
       "a": "EWY",
@@ -331,14 +336,14 @@
       "corr": 0.7
     },
     {
-      "a": "SNDK",
+      "a": "CIFR",
       "b": "WULF",
-      "corr": 0.696
+      "corr": 0.695
     },
     {
       "a": "IREN",
       "b": "SPY",
-      "corr": 0.692
+      "corr": 0.691
     },
     {
       "a": "AMD",
@@ -348,72 +353,72 @@
     {
       "a": "SNDK",
       "b": "MPTI",
-      "corr": 0.687
-    },
-    {
-      "a": "IREN",
-      "b": "WDC",
       "corr": 0.686
-    },
-    {
-      "a": "AMD",
-      "b": "WULF",
-      "corr": 0.684
     },
     {
       "a": "IREN",
       "b": "CIFR",
-      "corr": 0.683
+      "corr": 0.685
     },
     {
-      "a": "CIFR",
+      "a": "AMD",
       "b": "WULF",
-      "corr": 0.683
+      "corr": 0.685
     },
     {
-      "a": "MU",
-      "b": "MPTI",
-      "corr": 0.68
-    },
-    {
-      "a": "BRK.B",
-      "b": "PLPC",
-      "corr": -0.68
+      "a": "IREN",
+      "b": "WDC",
+      "corr": 0.684
     },
     {
       "a": "EWY",
       "b": "SIL",
+      "corr": 0.682
+    },
+    {
+      "a": "NVDA",
+      "b": "ONDS",
+      "corr": 0.681
+    },
+    {
+      "a": "GOOGL",
+      "b": "WULF",
       "corr": 0.679
     },
     {
       "a": "GOOGL",
       "b": "WDC",
-      "corr": 0.678
+      "corr": 0.679
+    },
+    {
+      "a": "MU",
+      "b": "MPTI",
+      "corr": 0.677
     },
     {
       "a": "PLPC",
       "b": "WULF",
-      "corr": 0.676
+      "corr": 0.677
     },
     {
       "a": "NVDA",
       "b": "SPY",
-      "corr": 0.675
+      "corr": 0.676
     },
     {
-      "a": "GOOGL",
-      "b": "WULF",
-      "corr": 0.674
-    },
-    {
-      "a": "NVDA",
-      "b": "ONDS",
-      "corr": 0.674
+      "a": "BRK.B",
+      "b": "PLPC",
+      "corr": -0.674
     },
     {
       "a": "META",
       "b": "DUK",
-      "corr": -0.673
+      "corr": -0.672
+    },
+    {
+      "a": "GOOGL",
+      "b": "SPY",
+      "corr": 0.672
     },
     {
       "a": "NVDA",
@@ -421,28 +426,23 @@
       "corr": 0.671
     },
     {
-      "a": "GOOGL",
-      "b": "SPY",
-      "corr": 0.67
-    },
-    {
       "a": "AMD",
       "b": "GOOGL",
-      "corr": 0.669
-    },
-    {
-      "a": "PLPC",
-      "b": "MPTI",
-      "corr": 0.663
+      "corr": 0.67
     },
     {
       "a": "NBIS",
       "b": "CIFR",
-      "corr": 0.662
+      "corr": 0.664
     },
     {
-      "a": "AMD",
-      "b": "NVDA",
+      "a": "PLPC",
+      "b": "MPTI",
+      "corr": 0.659
+    },
+    {
+      "a": "ELV",
+      "b": "AMD",
       "corr": 0.654
     },
     {
@@ -451,14 +451,14 @@
       "corr": 0.653
     },
     {
-      "a": "ELV",
-      "b": "AMD",
+      "a": "AMD",
+      "b": "NVDA",
       "corr": 0.653
     },
     {
       "a": "NBIS",
       "b": "WDC",
-      "corr": 0.651
+      "corr": 0.65
     },
     {
       "a": "AMZN",
@@ -473,42 +473,42 @@
     {
       "a": "META",
       "b": "IREN",
-      "corr": 0.639
+      "corr": 0.641
     },
     {
       "a": "NVDA",
       "b": "STX",
-      "corr": 0.639
-    },
-    {
-      "a": "NFLX",
-      "b": "SIL",
-      "corr": 0.638
+      "corr": 0.64
     },
     {
       "a": "MU",
       "b": "CIFR",
-      "corr": 0.635
+      "corr": 0.637
     },
     {
       "a": "GOOGL",
       "b": "PLPC",
-      "corr": 0.632
+      "corr": 0.633
     },
     {
       "a": "ONDS",
       "b": "SPY",
-      "corr": 0.629
+      "corr": 0.632
+    },
+    {
+      "a": "NFLX",
+      "b": "SIL",
+      "corr": 0.632
     },
     {
       "a": "IREN",
       "b": "DUK",
-      "corr": -0.626
+      "corr": -0.628
     },
     {
       "a": "BRK.B",
       "b": "DUK",
-      "corr": 0.623
+      "corr": 0.624
     },
     {
       "a": "EWY",
@@ -518,11 +518,16 @@
     {
       "a": "AVO",
       "b": "LLY",
-      "corr": -0.617
+      "corr": -0.616
     },
     {
       "a": "IREN",
       "b": "GOOGL",
+      "corr": 0.614
+    },
+    {
+      "a": "MU",
+      "b": "NVDA",
       "corr": 0.614
     },
     {
@@ -531,14 +536,9 @@
       "corr": 0.614
     },
     {
-      "a": "MU",
-      "b": "NVDA",
-      "corr": 0.613
-    },
-    {
       "a": "SPY",
       "b": "WDC",
-      "corr": 0.612
+      "corr": 0.613
     },
     {
       "a": "BRK.B",
@@ -546,19 +546,9 @@
       "corr": 0.607
     },
     {
-      "a": "STX",
-      "b": "MPTI",
-      "corr": 0.607
-    },
-    {
-      "a": "ELV",
-      "b": "BN",
-      "corr": 0.606
-    },
-    {
-      "a": "MPTI",
-      "b": "WDC",
-      "corr": 0.602
+      "a": "MU",
+      "b": "ONDS",
+      "corr": 0.603
     },
     {
       "a": "EWY",
@@ -566,14 +556,24 @@
       "corr": 0.601
     },
     {
-      "a": "MU",
-      "b": "ONDS",
-      "corr": 0.601
+      "a": "ELV",
+      "b": "BN",
+      "corr": 0.6
+    },
+    {
+      "a": "CIFR",
+      "b": "MPTI",
+      "corr": 0.6
+    },
+    {
+      "a": "EWY",
+      "b": "CIFR",
+      "corr": 0.599
     },
     {
       "a": "NVDA",
-      "b": "BRK.B",
-      "corr": -0.6
+      "b": "SNDK",
+      "corr": 0.599
     },
     {
       "a": "IREN",
@@ -581,39 +581,34 @@
       "corr": 0.598
     },
     {
-      "a": "EWY",
-      "b": "CIFR",
+      "a": "STX",
+      "b": "MPTI",
       "corr": 0.597
     },
     {
       "a": "META",
       "b": "GOOGL",
-      "corr": 0.595
+      "corr": 0.593
     },
     {
-      "a": "NVDA",
-      "b": "SNDK",
-      "corr": 0.595
-    },
-    {
-      "a": "CIFR",
-      "b": "MPTI",
-      "corr": 0.588
+      "a": "MPTI",
+      "b": "WDC",
+      "corr": 0.593
     },
     {
       "a": "NBIS",
       "b": "WULF",
-      "corr": 0.587
+      "corr": 0.59
     },
     {
       "a": "AMZN",
       "b": "MSFT",
-      "corr": 0.586
+      "corr": 0.585
     },
     {
-      "a": "BRK.B",
-      "b": "SNDK",
-      "corr": -0.576
+      "a": "NVDA",
+      "b": "BRK.B",
+      "corr": -0.585
     },
     {
       "a": "CIFR",
@@ -621,59 +616,59 @@
       "corr": 0.572
     },
     {
+      "a": "BRK.B",
+      "b": "SNDK",
+      "corr": -0.571
+    },
+    {
       "a": "IREN",
       "b": "WULF",
-      "corr": 0.569
+      "corr": 0.57
     },
     {
       "a": "EWY",
       "b": "ONDS",
-      "corr": 0.567
-    },
-    {
-      "a": "BRK.B",
-      "b": "STX",
-      "corr": -0.567
+      "corr": 0.569
     },
     {
       "a": "EWY",
       "b": "GLD",
-      "corr": 0.565
+      "corr": 0.567
     },
     {
       "a": "AMZN",
       "b": "ELV",
-      "corr": 0.565
-    },
-    {
-      "a": "AMD",
-      "b": "MPTI",
       "corr": 0.563
     },
     {
       "a": "AMD",
       "b": "DUK",
-      "corr": -0.561
+      "corr": -0.563
     },
     {
       "a": "ONDS",
       "b": "NBIS",
-      "corr": 0.56
-    },
-    {
-      "a": "AMZN",
-      "b": "SPY",
-      "corr": 0.557
+      "corr": 0.562
     },
     {
       "a": "ELV",
       "b": "NVDA",
-      "corr": 0.552
+      "corr": 0.561
     },
     {
-      "a": "GLD",
-      "b": "ONDS",
-      "corr": 0.548
+      "a": "AMD",
+      "b": "MPTI",
+      "corr": 0.56
+    },
+    {
+      "a": "BRK.B",
+      "b": "STX",
+      "corr": -0.556
+    },
+    {
+      "a": "AMZN",
+      "b": "SPY",
+      "corr": 0.555
     },
     {
       "a": "NVDA",
@@ -681,39 +676,39 @@
       "corr": 0.547
     },
     {
+      "a": "GLD",
+      "b": "ONDS",
+      "corr": 0.546
+    },
+    {
       "a": "BRK.B",
       "b": "ONDS",
-      "corr": -0.541
+      "corr": -0.542
     },
     {
       "a": "ELV",
       "b": "GOOGL",
-      "corr": 0.54
+      "corr": 0.541
     },
     {
       "a": "SPY",
       "b": "SNDK",
-      "corr": 0.537
-    },
-    {
-      "a": "GLD",
-      "b": "NFLX",
-      "corr": 0.534
+      "corr": 0.539
     },
     {
       "a": "NBIS",
       "b": "DUK",
-      "corr": -0.532
-    },
-    {
-      "a": "BRK.B",
-      "b": "NBIS",
-      "corr": -0.524
+      "corr": -0.533
     },
     {
       "a": "ELV",
       "b": "MU",
-      "corr": 0.523
+      "corr": 0.525
+    },
+    {
+      "a": "GLD",
+      "b": "NFLX",
+      "corr": 0.524
     },
     {
       "a": "IREN",
@@ -721,29 +716,29 @@
       "corr": 0.523
     },
     {
-      "a": "MPTI",
-      "b": "WULF",
-      "corr": 0.521
-    },
-    {
-      "a": "CIFR",
-      "b": "DUK",
-      "corr": -0.518
-    },
-    {
       "a": "NVDA",
       "b": "DUK",
-      "corr": -0.516
+      "corr": -0.521
+    },
+    {
+      "a": "BRK.B",
+      "b": "NBIS",
+      "corr": -0.521
     },
     {
       "a": "ONDS",
       "b": "MSFT",
-      "corr": 0.516
+      "corr": 0.518
+    },
+    {
+      "a": "CIFR",
+      "b": "DUK",
+      "corr": -0.517
     },
     {
       "a": "DUK",
       "b": "PLPC",
-      "corr": -0.513
+      "corr": -0.515
     },
     {
       "a": "EWY",
@@ -753,12 +748,12 @@
     {
       "a": "BRK.B",
       "b": "MPTI",
-      "corr": -0.51
+      "corr": -0.512
     },
     {
-      "a": "META",
-      "b": "CIFR",
-      "corr": 0.502
+      "a": "MPTI",
+      "b": "WULF",
+      "corr": 0.511
     },
     {
       "a": "META",
@@ -766,29 +761,39 @@
       "corr": 0.501
     },
     {
+      "a": "META",
+      "b": "CIFR",
+      "corr": 0.5
+    },
+    {
       "a": "NBIS",
       "b": "SPY",
       "corr": 0.499
     },
     {
-      "a": "SPY",
-      "b": "BN",
+      "a": "ELV",
+      "b": "STX",
+      "corr": 0.498
+    },
+    {
+      "a": "AMD",
+      "b": "ONDS",
       "corr": 0.496
     },
     {
       "a": "CIFR",
       "b": "SPY",
-      "corr": 0.494
+      "corr": 0.496
     },
     {
-      "a": "ELV",
+      "a": "SPY",
+      "b": "BN",
+      "corr": 0.493
+    },
+    {
+      "a": "ONDS",
       "b": "STX",
-      "corr": 0.493
-    },
-    {
-      "a": "AMD",
-      "b": "ONDS",
-      "corr": 0.493
+      "corr": 0.492
     },
     {
       "a": "ONDS",
@@ -796,24 +801,29 @@
       "corr": 0.492
     },
     {
-      "a": "ONDS",
-      "b": "STX",
-      "corr": 0.489
-    },
-    {
       "a": "SPY",
       "b": "MSFT",
       "corr": 0.485
     },
     {
+      "a": "META",
+      "b": "STX",
+      "corr": 0.479
+    },
+    {
       "a": "AMD",
       "b": "BRK.B",
-      "corr": -0.482
+      "corr": -0.478
+    },
+    {
+      "a": "NVDA",
+      "b": "WDC",
+      "corr": 0.475
     },
     {
       "a": "META",
-      "b": "STX",
-      "corr": 0.48
+      "b": "BRK.B",
+      "corr": -0.474
     },
     {
       "a": "EWY",
@@ -821,24 +831,14 @@
       "corr": 0.473
     },
     {
-      "a": "NVDA",
-      "b": "WDC",
-      "corr": 0.471
-    },
-    {
-      "a": "META",
-      "b": "BRK.B",
-      "corr": -0.47
+      "a": "DUK",
+      "b": "MSFT",
+      "corr": -0.469
     },
     {
       "a": "META",
       "b": "CODA",
-      "corr": 0.467
-    },
-    {
-      "a": "DUK",
-      "b": "MSFT",
-      "corr": -0.467
+      "corr": 0.466
     },
     {
       "a": "SPY",
@@ -848,12 +848,12 @@
     {
       "a": "MU",
       "b": "GOOGL",
-      "corr": 0.457
+      "corr": 0.459
     },
     {
       "a": "ONDS",
       "b": "SIL",
-      "corr": 0.452
+      "corr": 0.451
     },
     {
       "a": "NVDA",
@@ -863,17 +863,27 @@
     {
       "a": "GOOGL",
       "b": "SNDK",
-      "corr": 0.443
+      "corr": 0.444
     },
     {
       "a": "ELV",
       "b": "WDC",
-      "corr": 0.438
+      "corr": 0.442
     },
     {
       "a": "ELV",
       "b": "MSFT",
-      "corr": 0.436
+      "corr": 0.437
+    },
+    {
+      "a": "WULF",
+      "b": "CODA",
+      "corr": 0.434
+    },
+    {
+      "a": "ELV",
+      "b": "WULF",
+      "corr": 0.433
     },
     {
       "a": "CIFR",
@@ -888,42 +898,32 @@
     {
       "a": "ELV",
       "b": "IREN",
-      "corr": 0.43
-    },
-    {
-      "a": "WULF",
-      "b": "CODA",
-      "corr": 0.43
-    },
-    {
-      "a": "ELV",
-      "b": "WULF",
-      "corr": 0.428
-    },
-    {
-      "a": "ONDS",
-      "b": "DUK",
-      "corr": -0.422
-    },
-    {
-      "a": "ELV",
-      "b": "ONDS",
-      "corr": 0.421
+      "corr": 0.429
     },
     {
       "a": "BRK.B",
       "b": "CIFR",
-      "corr": -0.42
+      "corr": -0.423
     },
     {
-      "a": "GOOGL",
-      "b": "BRK.B",
-      "corr": -0.419
+      "a": "ELV",
+      "b": "ONDS",
+      "corr": 0.42
+    },
+    {
+      "a": "ONDS",
+      "b": "DUK",
+      "corr": -0.42
     },
     {
       "a": "IREN",
       "b": "GLD",
-      "corr": 0.415
+      "corr": 0.419
+    },
+    {
+      "a": "GOOGL",
+      "b": "BRK.B",
+      "corr": -0.415
     },
     {
       "a": "EWY",
@@ -938,82 +938,77 @@
     {
       "a": "AMZN",
       "b": "STX",
-      "corr": 0.411
+      "corr": 0.408
     },
     {
       "a": "STX",
       "b": "DUK",
-      "corr": -0.402
+      "corr": -0.404
     },
     {
       "a": "ELV",
       "b": "LLY",
+      "corr": 0.401
+    },
+    {
+      "a": "SGOV",
+      "b": "WDC",
       "corr": 0.4
     },
     {
       "a": "MU",
       "b": "DUK",
-      "corr": -0.395
-    },
-    {
-      "a": "SGOV",
-      "b": "WDC",
-      "corr": 0.392
+      "corr": -0.396
     },
     {
       "a": "NFLX",
       "b": "CODA",
-      "corr": 0.39
+      "corr": 0.391
     },
     {
       "a": "EWY",
       "b": "META",
-      "corr": 0.389
+      "corr": 0.39
     },
     {
       "a": "META",
       "b": "PLPC",
-      "corr": 0.388
+      "corr": 0.389
     },
     {
       "a": "SGOV",
       "b": "SNDK",
-      "corr": 0.383
-    },
-    {
-      "a": "META",
-      "b": "MU",
-      "corr": 0.382
+      "corr": 0.388
     },
     {
       "a": "SPY",
       "b": "SIL",
-      "corr": 0.38
+      "corr": 0.384
+    },
+    {
+      "a": "META",
+      "b": "MU",
+      "corr": 0.381
     },
     {
       "a": "STX",
       "b": "CODA",
-      "corr": 0.379
+      "corr": 0.38
     },
     {
       "a": "AMZN",
       "b": "AMD",
-      "corr": 0.376
-    },
-    {
-      "a": "MU",
-      "b": "BRK.B",
-      "corr": -0.376
+      "corr": 0.375
     },
     {
       "a": "STX",
       "b": "SGOV",
-      "corr": 0.372
+      "corr": 0.375
     },
     {
-      "a": "AMD",
-      "b": "NFLX",
-      "corr": -0.368
+      "a": "MU",
+      "b": "BRK.B",
+      "corr": -0.371
     },
     {
       "a": "AMZN",
@@ -1021,19 +1016,14 @@
       "corr": 0.367
     },
     {
-      "a": "LLY",
-      "b": "BN",
+      "a": "ONDS",
+      "b": "WULF",
       "corr": 0.366
     },
     {
-      "a": "BRK.B",
-      "b": "WDC",
-      "corr": -0.365
-    },
-    {
-      "a": "META",
-      "b": "ONDS",
-      "corr": 0.364
+      "a": "LLY",
+      "b": "BN",
+      "corr": 0.365
     },
     {
       "a": "META",
@@ -1046,9 +1036,19 @@
       "corr": 0.364
     },
     {
+      "a": "AMD",
+      "b": "NFLX",
+      "corr": -0.363
+    },
+    {
       "a": "GOOGL",
-      "b": "BN",
-      "corr": 0.364
+      "b": "NVDA",
+      "corr": 0.363
+    },
+    {
+      "a": "META",
+      "b": "ONDS",
+      "corr": 0.362
     },
     {
       "a": "GLD",
@@ -1057,58 +1057,63 @@
     },
     {
       "a": "GOOGL",
-      "b": "NVDA",
-      "corr": 0.358
+      "b": "BN",
+      "corr": 0.361
     },
     {
-      "a": "ONDS",
-      "b": "WULF",
-      "corr": 0.357
+      "a": "MSFT",
+      "b": "MPTI",
+      "corr": -0.359
     },
     {
       "a": "SPY",
       "b": "CODA",
-      "corr": 0.357
+      "corr": 0.358
+    },
+    {
+      "a": "BRK.B",
+      "b": "WDC",
+      "corr": -0.356
     },
     {
       "a": "LLY",
       "b": "NFLX",
-      "corr": -0.354
-    },
-    {
-      "a": "AVO",
-      "b": "SGOV",
-      "corr": 0.353
-    },
-    {
-      "a": "LLY",
-      "b": "PLPC",
-      "corr": -0.353
+      "corr": -0.356
     },
     {
       "a": "ONDS",
       "b": "WDC",
+      "corr": 0.355
+    },
+    {
+      "a": "AVO",
+      "b": "SGOV",
+      "corr": 0.354
+    },
+    {
+      "a": "IREN",
+      "b": "SIL",
       "corr": 0.353
     },
     {
       "a": "ONDS",
       "b": "CIFR",
-      "corr": 0.352
+      "corr": 0.351
     },
     {
-      "a": "MSFT",
-      "b": "MPTI",
-      "corr": -0.352
-    },
-    {
-      "a": "IREN",
-      "b": "SIL",
-      "corr": 0.35
+      "a": "LLY",
+      "b": "PLPC",
+      "corr": -0.35
     },
     {
       "a": "DUK",
       "b": "SPY",
-      "corr": -0.347
+      "corr": -0.349
+    },
+    {
+      "a": "ELV",
+      "b": "SNDK",
+      "corr": 0.347
     },
     {
       "a": "MU",
@@ -1116,54 +1121,59 @@
       "corr": 0.346
     },
     {
-      "a": "ELV",
-      "b": "SNDK",
-      "corr": 0.345
+      "a": "NVDA",
+      "b": "CIFR",
+      "corr": 0.346
     },
     {
       "a": "META",
       "b": "AMZN",
-      "corr": 0.343
+      "corr": 0.345
     },
     {
       "a": "AMZN",
       "b": "CIFR",
-      "corr": 0.343
-    },
-    {
-      "a": "NFLX",
-      "b": "MPTI",
-      "corr": -0.342
-    },
-    {
-      "a": "NVDA",
-      "b": "CIFR",
-      "corr": 0.341
+      "corr": 0.345
     },
     {
       "a": "GLD",
       "b": "SPY",
-      "corr": 0.34
-    },
-    {
-      "a": "BRK.B",
-      "b": "BN",
-      "corr": 0.339
-    },
-    {
-      "a": "MU",
-      "b": "SIL",
-      "corr": 0.336
-    },
-    {
-      "a": "SNDK",
-      "b": "SIL",
-      "corr": 0.336
+      "corr": 0.343
     },
     {
       "a": "MU",
       "b": "LLY",
+      "corr": 0.338
+    },
+    {
+      "a": "MU",
+      "b": "SIL",
+      "corr": 0.338
+    },
+    {
+      "a": "DUK",
+      "b": "MPTI",
+      "corr": -0.338
+    },
+    {
+      "a": "NFLX",
+      "b": "MPTI",
+      "corr": -0.337
+    },
+    {
+      "a": "SNDK",
+      "b": "SIL",
+      "corr": 0.337
+    },
+    {
+      "a": "PLPC",
+      "b": "SIL",
       "corr": 0.335
+    },
+    {
+      "a": "BRK.B",
+      "b": "BN",
+      "corr": 0.334
     },
     {
       "a": "AVO",
@@ -1171,64 +1181,49 @@
       "corr": -0.331
     },
     {
-      "a": "PLPC",
-      "b": "SIL",
-      "corr": 0.331
-    },
-    {
-      "a": "DUK",
-      "b": "MPTI",
-      "corr": -0.33
+      "a": "ONDS",
+      "b": "PLPC",
+      "corr": 0.328
     },
     {
       "a": "AVO",
       "b": "PLPC",
-      "corr": 0.326
-    },
-    {
-      "a": "ONDS",
-      "b": "PLPC",
-      "corr": 0.325
-    },
-    {
-      "a": "IREN",
-      "b": "SGOV",
-      "corr": 0.323
-    },
-    {
-      "a": "META",
-      "b": "SNDK",
-      "corr": 0.318
-    },
-    {
-      "a": "LLY",
-      "b": "SPY",
-      "corr": 0.314
-    },
-    {
-      "a": "NVDA",
-      "b": "SGOV",
-      "corr": 0.313
-    },
-    {
-      "a": "SNDK",
-      "b": "CODA",
-      "corr": 0.313
+      "corr": 0.327
     },
     {
       "a": "ONDS",
       "b": "MPTI",
-      "corr": 0.312
+      "corr": 0.32
+    },
+    {
+      "a": "LLY",
+      "b": "SPY",
+      "corr": 0.318
+    },
+    {
+      "a": "META",
+      "b": "SNDK",
+      "corr": 0.316
+    },
+    {
+      "a": "IREN",
+      "b": "SGOV",
+      "corr": 0.316
+    },
+    {
+      "a": "NVDA",
+      "b": "SGOV",
+      "corr": 0.315
+    },
+    {
+      "a": "SNDK",
+      "b": "CODA",
+      "corr": 0.314
     },
     {
       "a": "GOOGL",
       "b": "LLY",
-      "corr": -0.311
-    },
-    {
-      "a": "MSFT",
-      "b": "BN",
-      "corr": 0.31
+      "corr": -0.31
     },
     {
       "a": "NBIS",
@@ -1236,34 +1231,24 @@
       "corr": -0.309
     },
     {
-      "a": "DUK",
+      "a": "WDC",
+      "b": "CODA",
+      "corr": 0.309
+    },
+    {
+      "a": "MSFT",
       "b": "BN",
       "corr": 0.308
     },
     {
-      "a": "WDC",
-      "b": "CODA",
-      "corr": 0.308
-    },
-    {
-      "a": "NVDA",
-      "b": "WULF",
-      "corr": 0.301
-    },
-    {
-      "a": "NFLX",
-      "b": "SGOV",
-      "corr": -0.298
+      "a": "DUK",
+      "b": "BN",
+      "corr": 0.307
     },
     {
       "a": "ELV",
       "b": "NBIS",
-      "corr": 0.297
-    },
-    {
-      "a": "SGOV",
-      "b": "MPTI",
-      "corr": 0.297
+      "corr": 0.298
     },
     {
       "a": "GOOGL",
@@ -1271,44 +1256,49 @@
       "corr": 0.295
     },
     {
+      "a": "SIL",
+      "b": "WULF",
+      "corr": 0.294
+    },
+    {
+      "a": "NVDA",
+      "b": "WULF",
+      "corr": 0.291
+    },
+    {
       "a": "AVO",
       "b": "MSFT",
       "corr": -0.289
     },
     {
-      "a": "SNDK",
-      "b": "MSFT",
-      "corr": -0.289
-    },
-    {
-      "a": "AMZN",
-      "b": "WDC",
-      "corr": 0.288
-    },
-    {
       "a": "META",
       "b": "NVDA",
-      "corr": 0.286
+      "corr": 0.287
+    },
+    {
+      "a": "SNDK",
+      "b": "MSFT",
+      "corr": -0.287
     },
     {
       "a": "AMZN",
       "b": "DUK",
-      "corr": -0.284
+      "corr": -0.286
     },
     {
-      "a": "SIL",
-      "b": "WULF",
-      "corr": 0.283
+      "a": "AMZN",
+      "b": "WDC",
+      "corr": 0.286
     },
     {
       "a": "AMZN",
       "b": "ONDS",
-      "corr": 0.282
+      "corr": 0.283
     },
     {
-      "a": "NFLX",
-      "b": "WDC",
-      "corr": -0.28
+      "a": "META",
+      "b": "WULF",
+      "corr": 0.279
     },
     {
       "a": "GOOGL",
@@ -1318,7 +1308,7 @@
     {
       "a": "AVO",
       "b": "GOOGL",
-      "corr": 0.277
+      "corr": 0.278
     },
     {
       "a": "AMZN",
@@ -1326,29 +1316,34 @@
       "corr": -0.274
     },
     {
-      "a": "META",
-      "b": "WULF",
-      "corr": 0.272
+      "a": "NVDA",
+      "b": "CODA",
+      "corr": 0.269
+    },
+    {
+      "a": "NFLX",
+      "b": "WDC",
+      "corr": -0.269
     },
     {
       "a": "EWY",
       "b": "BRK.B",
-      "corr": -0.27
+      "corr": -0.268
     },
     {
       "a": "AVO",
       "b": "BRK.B",
-      "corr": -0.27
+      "corr": -0.267
     },
     {
-      "a": "BRK.B",
-      "b": "SGOV",
-      "corr": -0.268
+      "a": "NFLX",
+      "b": "MSFT",
+      "corr": 0.267
     },
     {
-      "a": "NVDA",
-      "b": "CODA",
-      "corr": 0.266
+      "a": "GLD",
+      "b": "MU",
+      "corr": 0.265
     },
     {
       "a": "GOOGL",
@@ -1358,22 +1353,12 @@
     {
       "a": "META",
       "b": "SIL",
-      "corr": 0.264
-    },
-    {
-      "a": "GLD",
-      "b": "MU",
-      "corr": 0.263
-    },
-    {
-      "a": "NFLX",
-      "b": "MSFT",
       "corr": 0.261
     },
     {
       "a": "PLPC",
       "b": "CODA",
-      "corr": 0.259
+      "corr": 0.26
     },
     {
       "a": "WULF",
@@ -1381,19 +1366,29 @@
       "corr": 0.259
     },
     {
-      "a": "AMZN",
-      "b": "WULF",
-      "corr": 0.258
+      "a": "GLD",
+      "b": "BRK.B",
+      "corr": -0.258
     },
     {
-      "a": "MU",
-      "b": "NFLX",
-      "corr": -0.258
+      "a": "AMZN",
+      "b": "WULF",
+      "corr": 0.257
+    },
+    {
+      "a": "NFLX",
+      "b": "SGOV",
+      "corr": -0.256
     },
     {
       "a": "META",
       "b": "GLD",
-      "corr": 0.257
+      "corr": 0.255
+    },
+    {
+      "a": "GLD",
+      "b": "PLPC",
+      "corr": 0.255
     },
     {
       "a": "DUK",
@@ -1401,14 +1396,19 @@
       "corr": -0.254
     },
     {
-      "a": "IREN",
-      "b": "MSFT",
+      "a": "MU",
+      "b": "NFLX",
+      "corr": -0.252
+    },
+    {
+      "a": "SGOV",
+      "b": "MPTI",
       "corr": 0.252
     },
     {
-      "a": "GLD",
-      "b": "PLPC",
-      "corr": 0.252
+      "a": "IREN",
+      "b": "MSFT",
+      "corr": 0.251
     },
     {
       "a": "AVO",
@@ -1417,13 +1417,13 @@
     },
     {
       "a": "GLD",
-      "b": "BRK.B",
-      "corr": -0.25
+      "b": "NVDA",
+      "corr": 0.25
     },
     {
-      "a": "MPTI",
-      "b": "BN",
-      "corr": -0.248
+      "a": "LLY",
+      "b": "DUK",
+      "corr": 0.25
     },
     {
       "a": "META",
@@ -1431,29 +1431,29 @@
       "corr": 0.247
     },
     {
-      "a": "LLY",
-      "b": "DUK",
-      "corr": 0.247
+      "a": "MPTI",
+      "b": "BN",
+      "corr": -0.247
     },
     {
-      "a": "GLD",
-      "b": "NVDA",
+      "a": "AVO",
+      "b": "STX",
       "corr": 0.244
     },
     {
       "a": "META",
       "b": "WDC",
-      "corr": 0.243
+      "corr": 0.241
     },
     {
-      "a": "AVO",
-      "b": "STX",
-      "corr": 0.243
+      "a": "BRK.B",
+      "b": "SGOV",
+      "corr": -0.238
     },
     {
       "a": "NBIS",
       "b": "CODA",
-      "corr": 0.236
+      "corr": 0.237
     },
     {
       "a": "META",
@@ -1466,18 +1466,13 @@
       "corr": 0.235
     },
     {
-      "a": "AMZN",
-      "b": "NVDA",
+      "a": "MU",
+      "b": "SGOV",
       "corr": 0.234
     },
     {
-      "a": "MU",
-      "b": "SGOV",
-      "corr": 0.232
-    },
-    {
-      "a": "NVDA",
-      "b": "MPTI",
+      "a": "AMZN",
+      "b": "NVDA",
       "corr": 0.231
     },
     {
@@ -1486,49 +1481,39 @@
       "corr": 0.23
     },
     {
+      "a": "GLD",
+      "b": "STX",
+      "corr": 0.228
+    },
+    {
       "a": "BRK.B",
       "b": "CODA",
-      "corr": -0.229
+      "corr": -0.228
     },
     {
       "a": "MSFT",
       "b": "WDC",
-      "corr": -0.227
-    },
-    {
-      "a": "GLD",
-      "b": "STX",
-      "corr": 0.226
-    },
-    {
-      "a": "DUK",
-      "b": "SGOV",
-      "corr": 0.221
+      "corr": -0.225
     },
     {
       "a": "EWY",
       "b": "DUK",
-      "corr": -0.22
+      "corr": -0.221
+    },
+    {
+      "a": "STX",
+      "b": "SIL",
+      "corr": 0.218
     },
     {
       "a": "SGOV",
       "b": "PLPC",
-      "corr": 0.22
+      "corr": 0.218
     },
     {
       "a": "AVO",
       "b": "ONDS",
       "corr": -0.214
-    },
-    {
-      "a": "BRK.B",
-      "b": "WULF",
-      "corr": -0.214
-    },
-    {
-      "a": "STX",
-      "b": "SIL",
-      "corr": 0.214
     },
     {
       "a": "AMZN",
@@ -1541,39 +1526,54 @@
       "corr": 0.212
     },
     {
-      "a": "ONDS",
-      "b": "NFLX",
-      "corr": 0.208
-    },
-    {
       "a": "MSFT",
       "b": "WULF",
-      "corr": -0.208
+      "corr": -0.212
+    },
+    {
+      "a": "DUK",
+      "b": "SGOV",
+      "corr": 0.211
+    },
+    {
+      "a": "NVDA",
+      "b": "MPTI",
+      "corr": 0.21
+    },
+    {
+      "a": "BRK.B",
+      "b": "WULF",
+      "corr": -0.209
     },
     {
       "a": "GOOGL",
       "b": "MSFT",
+      "corr": 0.205
+    },
+    {
+      "a": "ONDS",
+      "b": "NFLX",
       "corr": 0.204
-    },
-    {
-      "a": "SGOV",
-      "b": "WULF",
-      "corr": 0.204
-    },
-    {
-      "a": "AVO",
-      "b": "ELV",
-      "corr": -0.203
-    },
-    {
-      "a": "GOOGL",
-      "b": "MPTI",
-      "corr": 0.202
     },
     {
       "a": "PLPC",
       "b": "BN",
-      "corr": -0.202
+      "corr": -0.204
+    },
+    {
+      "a": "META",
+      "b": "LLY",
+      "corr": -0.201
+    },
+    {
+      "a": "ELV",
+      "b": "PLPC",
+      "corr": 0.201
+    },
+    {
+      "a": "GOOGL",
+      "b": "MPTI",
+      "corr": 0.201
     },
     {
       "a": "PLPC",
@@ -1581,79 +1581,99 @@
       "corr": -0.201
     },
     {
+      "a": "AVO",
+      "b": "ELV",
+      "corr": -0.2
+    },
+    {
       "a": "META",
       "b": "AVO",
-      "corr": 0.198
-    },
-    {
-      "a": "ELV",
-      "b": "PLPC",
-      "corr": 0.198
-    },
-    {
-      "a": "STX",
-      "b": "NFLX",
-      "corr": -0.198
-    },
-    {
-      "a": "META",
-      "b": "LLY",
-      "corr": -0.197
-    },
-    {
-      "a": "BRK.B",
-      "b": "SPY",
-      "corr": -0.196
-    },
-    {
-      "a": "META",
-      "b": "ELV",
-      "corr": 0.191
-    },
-    {
-      "a": "AVO",
-      "b": "SIL",
-      "corr": 0.19
-    },
-    {
-      "a": "NFLX",
-      "b": "SNDK",
-      "corr": -0.188
+      "corr": 0.197
     },
     {
       "a": "META",
       "b": "MPTI",
-      "corr": 0.186
+      "corr": 0.197
     },
     {
-      "a": "CIFR",
+      "a": "AVO",
       "b": "SIL",
-      "corr": 0.186
-    },
-    {
-      "a": "ELV",
-      "b": "CIFR",
-      "corr": 0.182
-    },
-    {
-      "a": "LLY",
-      "b": "CIFR",
-      "corr": -0.182
-    },
-    {
-      "a": "EWY",
-      "b": "LLY",
-      "corr": 0.18
-    },
-    {
-      "a": "GOOGL",
-      "b": "SIL",
-      "corr": 0.179
+      "corr": 0.191
     },
     {
       "a": "GLD",
       "b": "WULF",
+      "corr": 0.191
+    },
+    {
+      "a": "BRK.B",
+      "b": "SPY",
+      "corr": -0.19
+    },
+    {
+      "a": "META",
+      "b": "ELV",
+      "corr": 0.186
+    },
+    {
+      "a": "LLY",
+      "b": "CIFR",
+      "corr": -0.186
+    },
+    {
+      "a": "STX",
+      "b": "NFLX",
+      "corr": -0.186
+    },
+    {
+      "a": "NFLX",
+      "b": "SNDK",
+      "corr": -0.184
+    },
+    {
+      "a": "CIFR",
+      "b": "SIL",
+      "corr": 0.183
+    },
+    {
+      "a": "SGOV",
+      "b": "WULF",
+      "corr": 0.183
+    },
+    {
+      "a": "EWY",
+      "b": "LLY",
+      "corr": 0.181
+    },
+    {
+      "a": "META",
+      "b": "NFLX",
+      "corr": -0.18
+    },
+    {
+      "a": "ELV",
+      "b": "CIFR",
+      "corr": 0.18
+    },
+    {
+      "a": "GLD",
+      "b": "SGOV",
+      "corr": 0.179
+    },
+    {
+      "a": "NVDA",
+      "b": "SIL",
+      "corr": 0.179
+    },
+    {
+      "a": "GOOGL",
+      "b": "SIL",
       "corr": 0.178
+    },
+    {
+      "a": "AVO",
+      "b": "MPTI",
+      "corr": -0.176
     },
     {
       "a": "DUK",
@@ -1661,29 +1681,9 @@
       "corr": -0.175
     },
     {
-      "a": "AVO",
-      "b": "MPTI",
-      "corr": -0.173
-    },
-    {
-      "a": "META",
-      "b": "NFLX",
-      "corr": -0.171
-    },
-    {
-      "a": "GLD",
-      "b": "SGOV",
-      "corr": 0.171
-    },
-    {
       "a": "GLD",
       "b": "MSFT",
-      "corr": 0.171
-    },
-    {
-      "a": "NVDA",
-      "b": "SIL",
-      "corr": 0.171
+      "corr": 0.172
     },
     {
       "a": "AVO",
@@ -1693,32 +1693,37 @@
     {
       "a": "GLD",
       "b": "GOOGL",
-      "corr": 0.168
+      "corr": 0.166
     },
     {
       "a": "NVDA",
       "b": "BN",
-      "corr": -0.154
-    },
-    {
-      "a": "EWY",
-      "b": "BN",
-      "corr": 0.153
+      "corr": -0.16
     },
     {
       "a": "NBIS",
       "b": "SIL",
-      "corr": 0.153
-    },
-    {
-      "a": "DUK",
-      "b": "SIL",
-      "corr": -0.152
+      "corr": 0.154
     },
     {
       "a": "SGOV",
       "b": "CODA",
-      "corr": 0.15
+      "corr": 0.154
+    },
+    {
+      "a": "EWY",
+      "b": "BN",
+      "corr": 0.152
+    },
+    {
+      "a": "GOOGL",
+      "b": "SGOV",
+      "corr": 0.152
+    },
+    {
+      "a": "DUK",
+      "b": "SIL",
+      "corr": -0.149
     },
     {
       "a": "GLD",
@@ -1726,54 +1731,54 @@
       "corr": 0.147
     },
     {
+      "a": "EWY",
+      "b": "NFLX",
+      "corr": 0.145
+    },
+    {
       "a": "AMZN",
       "b": "PLPC",
-      "corr": 0.145
+      "corr": 0.143
     },
     {
       "a": "ELV",
       "b": "DUK",
-      "corr": -0.145
-    },
-    {
-      "a": "EWY",
-      "b": "SGOV",
-      "corr": 0.143
-    },
-    {
-      "a": "AMZN",
-      "b": "SGOV",
-      "corr": 0.143
-    },
-    {
-      "a": "ELV",
-      "b": "NFLX",
       "corr": -0.143
     },
     {
       "a": "EWY",
-      "b": "NFLX",
-      "corr": 0.142
-    },
-    {
-      "a": "GOOGL",
       "b": "SGOV",
       "corr": 0.142
     },
     {
       "a": "SIL",
       "b": "MSFT",
-      "corr": 0.141
+      "corr": 0.142
     },
     {
-      "a": "META",
-      "b": "BN",
-      "corr": -0.139
+      "a": "ELV",
+      "b": "NFLX",
+      "corr": -0.138
     },
     {
       "a": "MPTI",
       "b": "CODA",
-      "corr": 0.137
+      "corr": 0.138
+    },
+    {
+      "a": "META",
+      "b": "BN",
+      "corr": -0.137
+    },
+    {
+      "a": "AMZN",
+      "b": "SGOV",
+      "corr": 0.135
+    },
+    {
+      "a": "AVO",
+      "b": "NVDA",
+      "corr": 0.135
     },
     {
       "a": "AVO",
@@ -1781,14 +1786,9 @@
       "corr": -0.133
     },
     {
-      "a": "AVO",
-      "b": "NVDA",
-      "corr": 0.133
-    },
-    {
-      "a": "WDC",
-      "b": "BN",
-      "corr": 0.133
+      "a": "CIFR",
+      "b": "NFLX",
+      "corr": -0.132
     },
     {
       "a": "AMD",
@@ -1796,24 +1796,14 @@
       "corr": 0.131
     },
     {
-      "a": "LLY",
-      "b": "SGOV",
-      "corr": -0.13
-    },
-    {
       "a": "SPY",
-      "b": "MPTI",
+      "b": "SGOV",
       "corr": 0.13
     },
     {
-      "a": "GLD",
-      "b": "CIFR",
-      "corr": 0.128
-    },
-    {
-      "a": "SPY",
-      "b": "SGOV",
-      "corr": 0.128
+      "a": "WDC",
+      "b": "BN",
+      "corr": 0.129
     },
     {
       "a": "AVO",
@@ -1821,14 +1811,19 @@
       "corr": -0.126
     },
     {
-      "a": "LLY",
-      "b": "STX",
-      "corr": -0.126
+      "a": "GLD",
+      "b": "CIFR",
+      "corr": 0.124
     },
     {
-      "a": "CIFR",
-      "b": "NFLX",
-      "corr": -0.125
+      "a": "GLD",
+      "b": "BN",
+      "corr": 0.124
+    },
+    {
+      "a": "SPY",
+      "b": "MPTI",
+      "corr": 0.122
     },
     {
       "a": "AVO",
@@ -1836,74 +1831,89 @@
       "corr": -0.121
     },
     {
-      "a": "GLD",
+      "a": "AMD",
+      "b": "LLY",
+      "corr": 0.121
+    },
+    {
+      "a": "LLY",
+      "b": "STX",
+      "corr": -0.121
+    },
+    {
+      "a": "SIL",
       "b": "BN",
       "corr": 0.121
     },
     {
-      "a": "SIL",
-      "b": "BN",
+      "a": "ONDS",
+      "b": "SGOV",
       "corr": 0.12
-    },
-    {
-      "a": "IREN",
-      "b": "NFLX",
-      "corr": -0.119
-    },
-    {
-      "a": "AMD",
-      "b": "LLY",
-      "corr": 0.118
-    },
-    {
-      "a": "SNDK",
-      "b": "BN",
-      "corr": -0.116
     },
     {
       "a": "BRK.B",
       "b": "SIL",
-      "corr": -0.115
+      "corr": -0.119
     },
     {
-      "a": "BRK.B",
-      "b": "MSFT",
-      "corr": -0.114
+      "a": "SNDK",
+      "b": "BN",
+      "corr": -0.118
+    },
+    {
+      "a": "IREN",
+      "b": "NFLX",
+      "corr": -0.117
     },
     {
       "a": "AMD",
       "b": "CODA",
-      "corr": 0.113
+      "corr": 0.114
     },
     {
       "a": "LLY",
-      "b": "ONDS",
-      "corr": 0.112
-    },
-    {
-      "a": "ONDS",
       "b": "SGOV",
-      "corr": 0.11
+      "corr": -0.112
     },
     {
-      "a": "SGOV",
+      "a": "BRK.B",
       "b": "MSFT",
       "corr": -0.11
     },
     {
-      "a": "AVO",
-      "b": "SPY",
-      "corr": -0.108
-    },
-    {
-      "a": "AMD",
-      "b": "GLD",
-      "corr": -0.107
+      "a": "LLY",
+      "b": "ONDS",
+      "corr": 0.11
     },
     {
       "a": "SIL",
       "b": "WDC",
-      "corr": 0.106
+      "corr": 0.108
+    },
+    {
+      "a": "AVO",
+      "b": "SPY",
+      "corr": -0.107
+    },
+    {
+      "a": "AMD",
+      "b": "GLD",
+      "corr": -0.106
+    },
+    {
+      "a": "SGOV",
+      "b": "MSFT",
+      "corr": -0.106
+    },
+    {
+      "a": "ELV",
+      "b": "MPTI",
+      "corr": -0.104
+    },
+    {
+      "a": "GLD",
+      "b": "LLY",
+      "corr": -0.103
     },
     {
       "a": "ONDS",
@@ -1913,22 +1923,7 @@
     {
       "a": "AMZN",
       "b": "MU",
-      "corr": 0.101
-    },
-    {
-      "a": "ELV",
-      "b": "MPTI",
-      "corr": -0.1
-    },
-    {
-      "a": "NBIS",
-      "b": "NFLX",
-      "corr": -0.099
-    },
-    {
-      "a": "GLD",
-      "b": "LLY",
-      "corr": -0.097
+      "corr": 0.1
     },
     {
       "a": "AVO",
@@ -1936,8 +1931,13 @@
       "corr": 0.096
     },
     {
-      "a": "IREN",
-      "b": "LLY",
+      "a": "NBIS",
+      "b": "NFLX",
+      "corr": -0.096
+    },
+    {
+      "a": "DUK",
+      "b": "WDC",
       "corr": -0.094
     },
     {
@@ -1951,19 +1951,19 @@
       "corr": 0.093
     },
     {
-      "a": "NFLX",
-      "b": "BN",
-      "corr": 0.093
-    },
-    {
-      "a": "DUK",
-      "b": "WDC",
+      "a": "IREN",
+      "b": "LLY",
       "corr": -0.092
     },
     {
       "a": "AMZN",
       "b": "NBIS",
       "corr": -0.091
+    },
+    {
+      "a": "NFLX",
+      "b": "BN",
+      "corr": 0.09
     },
     {
       "a": "LLY",
@@ -1973,7 +1973,12 @@
     {
       "a": "AMZN",
       "b": "MPTI",
-      "corr": -0.082
+      "corr": -0.084
+    },
+    {
+      "a": "LLY",
+      "b": "MSFT",
+      "corr": 0.08
     },
     {
       "a": "AMZN",
@@ -1982,38 +1987,33 @@
     },
     {
       "a": "LLY",
-      "b": "MSFT",
-      "corr": 0.078
-    },
-    {
-      "a": "LLY",
       "b": "NBIS",
-      "corr": 0.077
-    },
-    {
-      "a": "STX",
-      "b": "BN",
-      "corr": 0.074
+      "corr": 0.078
     },
     {
       "a": "AVO",
       "b": "NFLX",
-      "corr": 0.072
+      "corr": 0.074
     },
     {
-      "a": "GLD",
-      "b": "MPTI",
-      "corr": -0.072
+      "a": "STX",
+      "b": "BN",
+      "corr": 0.07
     },
     {
       "a": "AMD",
       "b": "SGOV",
-      "corr": 0.068
+      "corr": 0.067
+    },
+    {
+      "a": "DUK",
+      "b": "WULF",
+      "corr": -0.067
     },
     {
       "a": "MU",
       "b": "BN",
-      "corr": 0.068
+      "corr": 0.066
     },
     {
       "a": "EWY",
@@ -2021,64 +2021,59 @@
       "corr": 0.063
     },
     {
-      "a": "DUK",
-      "b": "WULF",
-      "corr": -0.061
-    },
-    {
       "a": "EWY",
       "b": "AVO",
       "corr": 0.06
     },
     {
+      "a": "ELV",
+      "b": "SGOV",
+      "corr": 0.06
+    },
+    {
+      "a": "GLD",
+      "b": "MPTI",
+      "corr": -0.058
+    },
+    {
       "a": "CIFR",
       "b": "BN",
-      "corr": -0.059
-    },
-    {
-      "a": "ELV",
-      "b": "GLD",
-      "corr": 0.056
-    },
-    {
-      "a": "AMD",
-      "b": "BN",
-      "corr": 0.056
+      "corr": -0.058
     },
     {
       "a": "GLD",
       "b": "NBIS",
+      "corr": 0.055
+    },
+    {
+      "a": "AMD",
+      "b": "BN",
       "corr": 0.054
     },
     {
       "a": "BRK.B",
       "b": "NFLX",
-      "corr": -0.054
-    },
-    {
-      "a": "ELV",
-      "b": "BRK.B",
-      "corr": -0.051
-    },
-    {
-      "a": "AMD",
-      "b": "SIL",
-      "corr": -0.051
-    },
-    {
-      "a": "NVDA",
-      "b": "LLY",
-      "corr": -0.05
-    },
-    {
-      "a": "ELV",
-      "b": "SIL",
-      "corr": 0.049
+      "corr": -0.052
     },
     {
       "a": "AMZN",
       "b": "GLD",
-      "corr": 0.048
+      "corr": 0.051
+    },
+    {
+      "a": "ELV",
+      "b": "GLD",
+      "corr": 0.051
+    },
+    {
+      "a": "AMD",
+      "b": "SIL",
+      "corr": -0.049
+    },
+    {
+      "a": "ELV",
+      "b": "SIL",
+      "corr": 0.047
     },
     {
       "a": "IREN",
@@ -2091,79 +2086,59 @@
       "corr": -0.046
     },
     {
-      "a": "AMZN",
-      "b": "SIL",
-      "corr": -0.043
-    },
-    {
-      "a": "SGOV",
-      "b": "BN",
-      "corr": 0.042
-    },
-    {
-      "a": "GLD",
-      "b": "DUK",
-      "corr": -0.04
-    },
-    {
-      "a": "AVO",
-      "b": "WULF",
-      "corr": 0.039
-    },
-    {
       "a": "ELV",
-      "b": "SGOV",
-      "corr": 0.038
-    },
-    {
-      "a": "NBIS",
-      "b": "SGOV",
-      "corr": -0.038
+      "b": "BRK.B",
+      "corr": -0.045
     },
     {
       "a": "LLY",
       "b": "WULF",
-      "corr": 0.037
+      "corr": 0.043
+    },
+    {
+      "a": "AMZN",
+      "b": "SIL",
+      "corr": -0.042
+    },
+    {
+      "a": "NVDA",
+      "b": "LLY",
+      "corr": -0.041
+    },
+    {
+      "a": "AVO",
+      "b": "WULF",
+      "corr": 0.04
+    },
+    {
+      "a": "NBIS",
+      "b": "SGOV",
+      "corr": -0.037
     },
     {
       "a": "CODA",
       "b": "BN",
+      "corr": -0.037
+    },
+    {
+      "a": "GLD",
+      "b": "DUK",
       "corr": -0.036
     },
     {
       "a": "NFLX",
       "b": "PLPC",
+      "corr": 0.035
+    },
+    {
+      "a": "SGOV",
+      "b": "BN",
       "corr": 0.028
     },
     {
       "a": "ELV",
       "b": "CODA",
-      "corr": -0.027
-    },
-    {
-      "a": "SGOV",
-      "b": "SIL",
-      "corr": -0.024
-    },
-    {
-      "a": "GOOGL",
-      "b": "NFLX",
-      "corr": -0.023
-    },
-    {
-      "a": "CIFR",
-      "b": "SGOV",
-      "corr": -0.023
-    },
-    {
-      "a": "LLY",
-      "b": "MPTI",
-      "corr": -0.022
-    },
-    {
-      "a": "SIL",
-      "b": "MPTI",
-      "corr": -0.022
+      "corr": -0.026
     },
     {
       "a": "AMZN",
@@ -2171,14 +2146,29 @@
       "corr": -0.021
     },
     {
-      "a": "DUK",
+      "a": "GOOGL",
       "b": "NFLX",
-      "corr": -0.018
+      "corr": -0.02
+    },
+    {
+      "a": "LLY",
+      "b": "MPTI",
+      "corr": -0.019
     },
     {
       "a": "AMZN",
       "b": "NFLX",
-      "corr": 0.016
+      "corr": 0.018
+    },
+    {
+      "a": "CIFR",
+      "b": "SGOV",
+      "corr": -0.015
+    },
+    {
+      "a": "NFLX",
+      "b": "SPY",
+      "corr": 0.015
     },
     {
       "a": "META",
@@ -2186,13 +2176,28 @@
       "corr": 0.014
     },
     {
-      "a": "LLY",
-      "b": "WDC",
+      "a": "NVDA",
+      "b": "NFLX",
+      "corr": 0.013
+    },
+    {
+      "a": "DUK",
+      "b": "NFLX",
       "corr": -0.013
     },
     {
       "a": "AMZN",
       "b": "SNDK",
+      "corr": -0.012
+    },
+    {
+      "a": "SIL",
+      "b": "MPTI",
+      "corr": -0.012
+    },
+    {
+      "a": "SGOV",
+      "b": "SIL",
       "corr": -0.011
     },
     {
@@ -2201,45 +2206,38 @@
       "corr": -0.01
     },
     {
-      "a": "STX",
-      "b": "MSFT",
-      "corr": -0.009
-    },
-    {
-      "a": "NVDA",
-      "b": "NFLX",
-      "corr": -0.008
-    },
-    {
       "a": "NFLX",
-      "b": "SPY",
-      "corr": 0.007
+      "b": "WULF",
+      "corr": 0.01
     },
     {
       "a": "LLY",
-      "b": "SNDK",
-      "corr": 0.003
+      "b": "WDC",
+      "corr": -0.009
     },
     {
-      "a": "CIFR",
+      "a": "STX",
       "b": "MSFT",
-      "corr": -0.003
-    },
-    {
-      "a": "NFLX",
-      "b": "WULF",
-      "corr": -0.003
+      "corr": -0.008
     },
     {
       "a": "LLY",
       "b": "SIL",
-      "corr": -0.001
+      "corr": -0.005
+    },
+    {
+      "a": "LLY",
+      "b": "SNDK",
+      "corr": 0.004
+    },
+    {
+      "a": "CIFR",
+      "b": "MSFT",
+      "corr": -0.002
     }
   ],
   "notes": [
-    "META ACH leading hypothesis H1 -> H2",
-    "AMD-WDC correlation 0.75 -> 0.75, rose through 0.75",
-    "IREN-NVDA correlation 0.74 -> 0.75, rose through 0.75",
+    "No SAT hypothesis change and no correlation crossing 0.75 since the prior run.",
     "Correlation and SAT notes do not create an order. A sell still has to be a risk-cap trim in the plan."
   ]
 }

@@ -1,402 +1,6 @@
 {
-  "run_id": "daily-20261208T145813Z",
-  "alerts": [
-    {
-      "ticker": "CODA",
-      "kind": "evidence",
-      "message": "CODA 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "PLPC",
-      "kind": "evidence",
-      "message": "PLPC 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "MPTI",
-      "kind": "evidence",
-      "message": "MPTI 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "TWIN",
-      "kind": "evidence",
-      "message": "TWIN 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "TSSI",
-      "kind": "evidence",
-      "message": "TSSI 1 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "RCAT",
-      "kind": "evidence",
-      "message": "RCAT 1 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AMPX",
-      "kind": "evidence",
-      "message": "AMPX 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "EOSE",
-      "kind": "evidence",
-      "message": "EOSE 1 new sourced items, e.g. SEC full-text search: no 'material weakness' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "ONDS",
-      "kind": "evidence",
-      "message": "ONDS 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "KTOS",
-      "kind": "evidence",
-      "message": "KTOS 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "META",
-      "kind": "evidence",
-      "message": "META 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AMZN",
-      "kind": "evidence",
-      "message": "AMZN 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AVO",
-      "kind": "evidence",
-      "message": "AVO 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "ELV",
-      "kind": "evidence",
-      "message": "ELV 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "IREN",
-      "kind": "evidence",
-      "message": "IREN 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AMD",
-      "kind": "evidence",
-      "message": "AMD 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "GLD",
-      "kind": "evidence",
-      "message": "GLD 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "SPCX",
-      "kind": "evidence",
-      "message": "SPCX 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "MU",
-      "kind": "evidence",
-      "message": "MU 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "GOOGL",
-      "kind": "evidence",
-      "message": "GOOGL 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "NVDA",
-      "kind": "evidence",
-      "message": "NVDA 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "LLY",
-      "kind": "evidence",
-      "message": "LLY 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "STX",
-      "kind": "evidence",
-      "message": "STX 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "NBIS",
-      "kind": "evidence",
-      "message": "NBIS 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "CIFR",
-      "kind": "evidence",
-      "message": "CIFR 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "DUK",
-      "kind": "evidence",
-      "message": "DUK 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "NFLX",
-      "kind": "evidence",
-      "message": "NFLX 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "SPY",
-      "kind": "evidence",
-      "message": "SPY 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "SNDK",
-      "kind": "evidence",
-      "message": "SNDK 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "MSFT",
-      "kind": "evidence",
-      "message": "MSFT 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "WULF",
-      "kind": "evidence",
-      "message": "WULF 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "WDC",
-      "kind": "evidence",
-      "message": "WDC 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "BN",
-      "kind": "evidence",
-      "message": "BN 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "QUIK",
-      "kind": "evidence",
-      "message": "QUIK 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AIRO",
-      "kind": "evidence",
-      "message": "AIRO 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "QMLS",
-      "kind": "evidence",
-      "message": "QMLS 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AAOI",
-      "kind": "status",
-      "message": "AAOI status STALE DATA -> DISQUALIFIED"
-    },
-    {
-      "ticker": "AAOI",
-      "kind": "veto_cleared",
-      "message": "AAOI cleared: STALE_MARKET_DATA"
-    },
-    {
-      "ticker": "AAOI",
-      "kind": "evidence",
-      "message": "AAOI 1 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "SENS",
-      "kind": "evidence",
-      "message": "SENS 1 new sourced items, e.g. SEC full-text search: no 'material weakness' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AXTI",
-      "kind": "evidence",
-      "message": "AXTI 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "DUOT",
-      "kind": "evidence",
-      "message": "DUOT 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "NXH",
-      "kind": "evidence",
-      "message": "NXH 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "GEVO",
-      "kind": "evidence",
-      "message": "GEVO 1 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "SITM",
-      "kind": "evidence",
-      "message": "SITM 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "ALAB",
-      "kind": "evidence",
-      "message": "ALAB 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "ONTO",
-      "kind": "evidence",
-      "message": "ONTO 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AEVA",
-      "kind": "evidence",
-      "message": "AEVA 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "AMBQ",
-      "kind": "evidence",
-      "message": "AMBQ 1 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "COUR",
-      "kind": "evidence",
-      "message": "COUR 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "DCTH",
-      "kind": "evidence",
-      "message": "DCTH 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "BE",
-      "kind": "evidence",
-      "message": "BE 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "VOYG",
-      "kind": "evidence",
-      "message": "VOYG 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "IMAX",
-      "kind": "evidence",
-      "message": "IMAX 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "KSCP",
-      "kind": "evidence",
-      "message": "KSCP 1 new sourced items, e.g. SEC full-text search: no 'material weakness' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "VICR",
-      "kind": "evidence",
-      "message": "VICR 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "LSCC",
-      "kind": "evidence",
-      "message": "LSCC 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "HYPR",
-      "kind": "evidence",
-      "message": "HYPR 1 new sourced items, e.g. SEC full-text search: no 'material weakness' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "CMCO",
-      "kind": "evidence",
-      "message": "CMCO 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "CRON",
-      "kind": "evidence",
-      "message": "CRON 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "MXL",
-      "kind": "evidence",
-      "message": "MXL 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "NMAX",
-      "kind": "status",
-      "message": "NMAX status DISQUALIFIED -> STALE DATA"
-    },
-    {
-      "ticker": "NMAX",
-      "kind": "veto",
-      "message": "NMAX new risk flags: STALE_MARKET_DATA"
-    },
-    {
-      "ticker": "NMAX",
-      "kind": "evidence",
-      "message": "NMAX 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "RCEL",
-      "kind": "evidence",
-      "message": "RCEL 1 new sourced items, e.g. SEC full-text search: no 'material weakness' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "RPAY",
-      "kind": "evidence",
-      "message": "RPAY 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "NESR",
-      "kind": "evidence",
-      "message": "NESR 1 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "CENX",
-      "kind": "evidence",
-      "message": "CENX 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "TTMI",
-      "kind": "evidence",
-      "message": "TTMI 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "MPWR",
-      "kind": "evidence",
-      "message": "MPWR 1 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "ICCC",
-      "kind": "evidence",
-      "message": "ICCC 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "FTK",
-      "kind": "evidence",
-      "message": "FTK 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "HLIT",
-      "kind": "evidence",
-      "message": "HLIT 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "ELMT",
-      "kind": "status",
-      "message": "ELMT status DISQUALIFIED -> STALE DATA"
-    },
-    {
-      "ticker": "ELMT",
-      "kind": "veto",
-      "message": "ELMT new risk flags: STALE_MARKET_DATA"
-    },
-    {
-      "ticker": "ELMT",
-      "kind": "evidence",
-      "message": "ELMT 2 new sourced items, e.g. SEC full-text search: no 'substantial doubt' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    },
-    {
-      "ticker": "CIRC",
-      "kind": "status",
-      "message": "CIRC status STALE DATA -> DISQUALIFIED"
-    },
-    {
-      "ticker": "CIRC",
-      "kind": "veto_cleared",
-      "message": "CIRC cleared: STALE_MARKET_DATA"
-    },
-    {
-      "ticker": "CIRC",
-      "kind": "evidence",
-      "message": "CIRC 1 new sourced items, e.g. SEC full-text search: no 'material weakness' disclosure in 10-K/10-Q filed 2025-12-08..2026-12-08"
-    }
-  ],
+  "run_id": "daily-20261208T180244Z",
+  "alerts": [],
   "proposals": [
     {
       "symbol": "-",
@@ -408,9 +12,10 @@
     {
       "symbol": "SPY",
       "side": "buy",
-      "dollar_amount": 51.06,
+      "dollar_amount": 400,
+      "room_usd": 1861.61,
       "order_type": "market",
-      "rationale": "idle cash above the 5% reserve goes to the diversified core fund (beta ~1, capped at 20% weight)",
+      "rationale": "idle cash above the 5% reserve goes to the core fund ($1,862 of room up to 35%; this order is capped at $400; trimmed only above 40%)",
       "kind": "core_reinvest",
       "status": "PROPOSED \u2014 requires human approval; not submitted",
       "review_equity_order": {
@@ -420,7 +25,7 @@
         "type": "market",
         "time_in_force": "gfd",
         "market_hours": "regular_hours",
-        "dollar_amount": "51.06"
+        "dollar_amount": "400.00"
       }
     }
   ],
@@ -602,7 +207,7 @@
       "vetoes": [
         {
           "code": "ALREADY_MOVED",
-          "description": "Price up 190% in 12 months; original opportunity may be captured",
+          "description": "Price up 188% in 12 months; original opportunity may be captured",
           "severity": "warning",
           "evidence_ids": []
         }
@@ -802,7 +407,7 @@
       "vetoes": [
         {
           "code": "ALREADY_MOVED",
-          "description": "Price up 239% in 12 months; original opportunity may be captured",
+          "description": "Price up 233% in 12 months; original opportunity may be captured",
           "severity": "warning",
           "evidence_ids": []
         }
@@ -941,7 +546,7 @@
     {
       "ticker": "MPTI",
       "status": "DISQUALIFIED",
-      "discovery_score": 41.4,
+      "discovery_score": 40.4,
       "tally": {
         "yes": 49,
         "no": 34,
@@ -968,7 +573,7 @@
     {
       "ticker": "TWIN",
       "status": "DISQUALIFIED",
-      "discovery_score": 49.2,
+      "discovery_score": 49.3,
       "tally": {
         "yes": 64,
         "no": 26,
@@ -1157,7 +762,7 @@
     {
       "ticker": "KTOS",
       "status": "DISQUALIFIED",
-      "discovery_score": 51.7,
+      "discovery_score": 51.6,
       "tally": {
         "yes": 56,
         "no": 35,
@@ -1199,7 +804,7 @@
         },
         {
           "code": "SUB_DOLLAR",
-          "description": "Share price $0.54 below $1 (delisting/reverse-split risk)",
+          "description": "Share price $0.5393 below $1 (delisting/reverse-split risk)",
           "severity": "critical",
           "evidence_ids": []
         },
@@ -1227,7 +832,7 @@
     {
       "ticker": "DUOT",
       "status": "DISQUALIFIED",
-      "discovery_score": 76.8,
+      "discovery_score": 76.7,
       "tally": {
         "yes": 30,
         "no": 21,
@@ -1254,7 +859,7 @@
     {
       "ticker": "GEVO",
       "status": "DISQUALIFIED",
-      "discovery_score": 74.5,
+      "discovery_score": 74.2,
       "tally": {
         "yes": 42,
         "no": 34,
@@ -1284,7 +889,7 @@
     {
       "ticker": "PROF",
       "status": "DISQUALIFIED",
-      "discovery_score": 70.6,
+      "discovery_score": 70.1,
       "tally": {
         "yes": 26,
         "no": 22,
@@ -1319,7 +924,7 @@
     {
       "ticker": "CRON",
       "status": "DISQUALIFIED",
-      "discovery_score": 68.5,
+      "discovery_score": 68.6,
       "tally": {
         "yes": 58,
         "no": 24,
@@ -1337,7 +942,7 @@
     {
       "ticker": "KSCP",
       "status": "DISQUALIFIED",
-      "discovery_score": 64.9,
+      "discovery_score": 65.0,
       "tally": {
         "yes": 24,
         "no": 24,
@@ -1359,7 +964,7 @@
         },
         {
           "code": "SUB_DOLLAR",
-          "description": "Share price $0.5601 below $1 (delisting/reverse-split risk)",
+          "description": "Share price $0.5118 below $1 (delisting/reverse-split risk)",
           "severity": "critical",
           "evidence_ids": []
         },
@@ -1395,7 +1000,7 @@
     {
       "ticker": "COUR",
       "status": "DISQUALIFIED",
-      "discovery_score": 64.4,
+      "discovery_score": 64.5,
       "tally": {
         "yes": 32,
         "no": 15,
@@ -1475,7 +1080,7 @@
     {
       "ticker": "CENX",
       "status": "DISQUALIFIED",
-      "discovery_score": 61.2,
+      "discovery_score": 61.4,
       "tally": {
         "yes": 30,
         "no": 18,
@@ -1500,45 +1105,27 @@
       ]
     },
     {
-      "ticker": "SENS",
+      "ticker": "HLIT",
       "status": "DISQUALIFIED",
-      "discovery_score": 60.6,
+      "discovery_score": 59.6,
       "tally": {
-        "yes": 27,
-        "no": 22,
-        "unknown": 51,
+        "yes": 47,
+        "no": 24,
+        "unknown": 29,
         "completed": 100,
-        "independent_yes": 19,
-        "dependent_yes": 8,
+        "independent_yes": 30,
+        "dependent_yes": 17,
         "threshold": 80,
         "passes_gate": false,
-        "gate_reason": "19 independent YES < 80 (27 raw YES, 8 collapsed as duplicate evidence)",
+        "gate_reason": "30 independent YES < 80 (47 raw YES, 17 collapsed as duplicate evidence)",
         "disclaimer": "The vote count is a research evidence threshold. 80/100 is NOT an 80% probability of the stock doubling."
       },
-      "vetoes": [
-        {
-          "code": "GOING_CONCERN",
-          "description": "Going-concern doubt in filings or research",
-          "severity": "critical",
-          "evidence_ids": [
-            "f7d211ed2efabbb3",
-            "cf0814181aa0fc17"
-          ]
-        },
-        {
-          "code": "SEVERE_DILUTION",
-          "description": "Share count up 46% in ~12 months",
-          "severity": "critical",
-          "evidence_ids": [
-            "9898febd115acb5f"
-          ]
-        }
-      ]
+      "vetoes": []
     },
     {
       "ticker": "NESR",
       "status": "DISQUALIFIED",
-      "discovery_score": 60.1,
+      "discovery_score": 59.4,
       "tally": {
         "yes": 54,
         "no": 24,
@@ -1561,24 +1148,6 @@
           ]
         }
       ]
-    },
-    {
-      "ticker": "HLIT",
-      "status": "DISQUALIFIED",
-      "discovery_score": 59.8,
-      "tally": {
-        "yes": 47,
-        "no": 24,
-        "unknown": 29,
-        "completed": 100,
-        "independent_yes": 30,
-        "dependent_yes": 17,
-        "threshold": 80,
-        "passes_gate": false,
-        "gate_reason": "30 independent YES < 80 (47 raw YES, 17 collapsed as duplicate evidence)",
-        "disclaimer": "The vote count is a research evidence threshold. 80/100 is NOT an 80% probability of the stock doubling."
-      },
-      "vetoes": []
     },
     {
       "ticker": "AXTI",
@@ -1616,7 +1185,7 @@
     {
       "ticker": "AMBQ",
       "status": "DISQUALIFIED",
-      "discovery_score": 58.9,
+      "discovery_score": 58.2,
       "tally": {
         "yes": 28,
         "no": 20,
@@ -1673,7 +1242,7 @@
         },
         {
           "code": "SUB_DOLLAR",
-          "description": "Share price $0.371 below $1 (delisting/reverse-split risk)",
+          "description": "Share price $0.3654 below $1 (delisting/reverse-split risk)",
           "severity": "critical",
           "evidence_ids": []
         },
@@ -1715,7 +1284,7 @@
     {
       "ticker": "AAOI",
       "status": "DISQUALIFIED",
-      "discovery_score": 57.2,
+      "discovery_score": 57.3,
       "tally": {
         "yes": 31,
         "no": 18,
@@ -1748,9 +1317,45 @@
       ]
     },
     {
+      "ticker": "SENS",
+      "status": "DISQUALIFIED",
+      "discovery_score": 56.7,
+      "tally": {
+        "yes": 27,
+        "no": 22,
+        "unknown": 51,
+        "completed": 100,
+        "independent_yes": 19,
+        "dependent_yes": 8,
+        "threshold": 80,
+        "passes_gate": false,
+        "gate_reason": "19 independent YES < 80 (27 raw YES, 8 collapsed as duplicate evidence)",
+        "disclaimer": "The vote count is a research evidence threshold. 80/100 is NOT an 80% probability of the stock doubling."
+      },
+      "vetoes": [
+        {
+          "code": "GOING_CONCERN",
+          "description": "Going-concern doubt in filings or research",
+          "severity": "critical",
+          "evidence_ids": [
+            "f7d211ed2efabbb3",
+            "cf0814181aa0fc17"
+          ]
+        },
+        {
+          "code": "SEVERE_DILUTION",
+          "description": "Share count up 46% in ~12 months",
+          "severity": "critical",
+          "evidence_ids": [
+            "9898febd115acb5f"
+          ]
+        }
+      ]
+    },
+    {
       "ticker": "SITM",
       "status": "DISQUALIFIED",
-      "discovery_score": 56.6,
+      "discovery_score": 56.3,
       "tally": {
         "yes": 44,
         "no": 40,
@@ -1768,7 +1373,7 @@
     {
       "ticker": "AEVA",
       "status": "DISQUALIFIED",
-      "discovery_score": 55.5,
+      "discovery_score": 55.6,
       "tally": {
         "yes": 38,
         "no": 32,

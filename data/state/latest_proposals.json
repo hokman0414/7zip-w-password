@@ -1,6 +1,6 @@
 {
- "run_id": "daily-20261208T145813Z",
- "created_at": "2026-12-08T14:58:13.457397+00:00",
+ "run_id": "daily-20261208T180244Z",
+ "created_at": "2026-12-08T18:02:44.684939+00:00",
  "proposals": [
   {
    "symbol": "-",
@@ -12,9 +12,10 @@
   {
    "symbol": "SPY",
    "side": "buy",
-   "dollar_amount": 51.06,
+   "dollar_amount": 400,
+   "room_usd": 1861.61,
    "order_type": "market",
-   "rationale": "idle cash above the 5% reserve goes to the diversified core fund (beta ~1, capped at 20% weight)",
+   "rationale": "idle cash above the 5% reserve goes to the core fund ($1,862 of room up to 35%; this order is capped at $400; trimmed only above 40%)",
    "kind": "core_reinvest",
    "status": "PROPOSED \u2014 requires human approval; not submitted",
    "review_equity_order": {
@@ -24,7 +25,7 @@
     "type": "market",
     "time_in_force": "gfd",
     "market_hours": "regular_hours",
-    "dollar_amount": "51.06"
+    "dollar_amount": "400.00"
    }
   }
  ]
