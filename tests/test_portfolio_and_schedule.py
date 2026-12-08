@@ -20,7 +20,7 @@ def snapshot():
                               {"symbol": "BIG", "quantity": 50, "price": 10.0, "monthly_closes": [8 + 0.2 * i for i in range(12)]},
                               {"symbol": "LEV", "quantity": 10, "price": 10.0, "leverage": 2.0, "asset_type": "leveraged_etf",
                                "monthly_closes": [10, 14, 8, 15, 7, 13, 9, 16, 8, 12, 9, 11]},
-                              {"symbol": "IDX", "quantity": 5, "price": 100.0, "asset_type": "index_etf", "monthly_closes": bench}]}}
+                              {"symbol": "IDX", "quantity": 4, "price": 100.0, "asset_type": "index_etf", "monthly_closes": bench}]}}
 
 
 def test_concentration_and_leverage_trims_are_proposals_only():
@@ -30,7 +30,7 @@ def test_concentration_and_leverage_trims_are_proposals_only():
     by = {p["symbol"]: p for p in props}
     assert by["BIG"]["side"] == "sell" and by["BIG"]["to_weight"] == 0.08
     assert by["LEV"]["to_weight"] == 0.03
-    assert "IDX" in by and by["IDX"]["to_weight"] == 0.35
+    assert "IDX" in by and by["IDX"]["to_weight"] == 0.18
     for p in props:
         if p["side"] in ("buy", "sell"):
             assert p["status"] == APPROVAL
@@ -51,8 +51,25 @@ def test_idle_cash_buys_the_core_fund_up_to_35_percent():
             "option_level": None, "holdings": [spy]}
     props = propose(risk, reinvest_symbol="SPY")
     buy = next(p for p in props if p["kind"] == "core_reinvest")
-    assert buy["dollar_amount"] == 1867.0
+    assert buy["dollar_amount"] == 400.0
+    assert buy["room_usd"] == 1867.0
+    assert buy["review_equity_order"]["dollar_amount"] == "400.00"
     assert not any(p["side"] == "sell" and p["symbol"] == "SPY" for p in props)
+
+
+def test_wider_cap_applies_only_to_the_core_fund():
+    bench = [100 + i for i in range(12)]
+    snap = {"positions": {"option_level": None, "portfolio": {"total_value": 1000.0, "cash": 0.0, "crypto_value": 0.0},
+                          "benchmark": {"price": 112, "monthly_closes": bench},
+                          "holdings": [
+                              {"symbol": "SPY", "quantity": 2.5, "price": 100.0, "asset_type": "index_etf", "monthly_closes": bench},
+                              {"symbol": "GLD", "quantity": 2.5, "price": 100.0, "asset_type": "commodity_etf", "monthly_closes": bench}]}}
+    risk = assess(snap, core_symbol="SPY")
+    flagged = {f["symbol"] for f in risk["flags"] if f["flag"] == "concentration"}
+    assert flagged == {"GLD"}
+    sells = {p["symbol"]: p for p in propose(risk, reinvest_symbol="SPY") if p["side"] == "sell"}
+    assert sells["GLD"]["to_weight"] == 0.18
+    assert "SPY" not in sells
 
 
 def test_core_fund_inside_the_buffer_is_not_traded():

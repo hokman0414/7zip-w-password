@@ -88,16 +88,19 @@ def cmd_daily(a, s):
 def cmd_propose(a, s):
     from .connectors.market import SnapshotMarketConnector
     from .db import Store
+    from .execution import AutotradeConfig
     from .portfolio_risk import assess, propose
     m = SnapshotMarketConnector(s.snapshot_dir)
     if not m.positions:
         sys.exit("no portfolio snapshot found under data/snapshots/robinhood (capture via the Robinhood MCP)")
     reports = {r.ticker: r for r in Store(s.db_path).latest_reports()}
-    risk = assess(m.positions, reports)
+    cfg = AutotradeConfig.load()
+    risk = assess(m.positions, reports, core_symbol=cfg.reinvest_symbol)
     out = {"risk": {k: v for k, v in risk.items() if k != "holdings"},
            "holdings": [{"symbol": h.symbol, "weight": round(h.weight, 4), "vol": h.vol, "beta": h.beta,
                          "research_status": h.report_status, "critical_vetoes": h.critical_vetoes} for h in risk["holdings"]],
-           "proposals": propose(risk, reports),
+           "proposals": propose(risk, reports, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol,
+                                max_order_usd=cfg.max_order_usd),
            "notice": "Proposals only. This system never calls place_equity_order. Review each with review_equity_order and approve manually."}
     print(json.dumps(out, indent=2, default=str))
 

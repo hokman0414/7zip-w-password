@@ -20,11 +20,15 @@ APPROVAL = "PROPOSED — requires human approval; not submitted"
 class RiskLimits:
     max_position_weight: float = 0.10
     trim_to_weight: float = 0.08
-    # Buys stop at fund_trim_to_weight. A trim fires only above max_fund_weight, so a
-    # small rally does not sell the fund back. The old 20% cap left the cash above
-    # the reserve uninvested once SPY reached it.
-    max_fund_weight: float = 0.40
-    fund_trim_to_weight: float = 0.35
+    max_fund_weight: float = 0.20
+    fund_trim_to_weight: float = 0.18
+    # The configured core fund only. Buys stop at core_target_weight and a trim waits
+    # until core_max_weight, so a small rally does not sell the shares back. Other
+    # funds keep the 20% cap. max_order_usd is the largest single order a proposal may
+    # instruct; the planner applies the same cap again.
+    core_max_weight: float = 0.40
+    core_target_weight: float = 0.35
+    max_order_usd: float = 400.0
     max_leveraged_etf_weight: float = 0.03
     high_vol_threshold: float = 0.80
     max_high_vol_weight: float = 0.04
@@ -80,13 +84,16 @@ ACTIONABLE_VETOES = {"GOING_CONCERN", "CASH_RUNWAY", "SEVERE_DILUTION", "NEGATIV
                      "SUB_DOLLAR", "RESTATEMENT", "CRITICAL_RESEARCH_RISK"}
 
 
-def _limit(h: "Holding", lim: "RiskLimits") -> tuple[float, float]:
+def _limit(h: "Holding", lim: "RiskLimits", core_symbol: str | None = None) -> tuple[float, float]:
+    if core_symbol and h.symbol == core_symbol:
+        return lim.core_max_weight, lim.core_target_weight
     if h.asset_type in FUND_TYPES:
         return lim.max_fund_weight, lim.fund_trim_to_weight
     return lim.max_position_weight, lim.trim_to_weight
 
 
-def assess(snapshot: dict, reports: dict[str, CompanyReport] | None = None, limits: RiskLimits | None = None) -> dict:
+def assess(snapshot: dict, reports: dict[str, CompanyReport] | None = None, limits: RiskLimits | None = None,
+           core_symbol: str | None = None) -> dict:
     lim = limits or RiskLimits()
     pos = snapshot["positions"]
     port = pos["portfolio"]
@@ -149,7 +156,7 @@ def assess(snapshot: dict, reports: dict[str, CompanyReport] | None = None, limi
     hhi = sum(h.weight ** 2 for h in live)
     flags = []
     for h in live:
-        cap, _ = _limit(h, lim)
+        cap, _ = _limit(h, lim, core_symbol)
         if h.weight > cap:
             flags.append({"symbol": h.symbol, "flag": "concentration", "detail": f"{h.weight:.1%} > {cap:.0%} {'fund' if h.asset_type in FUND_TYPES else 'single-name'} limit"})
         if h.leverage and h.leverage > 1:
@@ -192,8 +199,10 @@ def _order(symbol: str, side: str, *, quantity: float | None = None, dollar_amou
 
 
 def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits: RiskLimits | None = None,
-            hedge_symbol: str = "SH", reinvest_symbol: str | None = None) -> list[dict]:
+            hedge_symbol: str = "SH", reinvest_symbol: str | None = None,
+            max_order_usd: float | None = None) -> list[dict]:
     lim = limits or RiskLimits()
+    order_cap = lim.max_order_usd if max_order_usd is None else max_order_usd
     total = risk["total_value"]
     out: list[dict] = []
     proceeds = 0.0
@@ -201,7 +210,7 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
     for h in risk["holdings"]:
         if h.value < lim.dust_usd:
             continue
-        cap, trim_to = _limit(h, lim)
+        cap, trim_to = _limit(h, lim, reinvest_symbol)
         caps = [(trim_to, f"weight {h.weight:.1%} above {cap:.0%} {'fund' if h.asset_type in FUND_TYPES else 'single-name'} limit")] if h.weight > cap else []
         if h.leverage and h.leverage > 1 and h.weight > lim.max_leveraged_etf_weight:
             caps.append((lim.max_leveraged_etf_weight, f"{h.leverage:.0f}x leveraged ETF at {h.weight:.1%}; cap {lim.max_leveraged_etf_weight:.0%}"))
@@ -281,12 +290,15 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
             available -= per
     if reinvest_symbol and available >= lim.min_trade_usd:
         core = next((h for h in risk["holdings"] if h.symbol == reinvest_symbol), None)
-        room = lim.fund_trim_to_weight * total - (core.value if core else 0.0)
+        room = lim.core_target_weight * total - (core.value if core else 0.0)
         amt = min(available, room)
-        if amt >= lim.min_trade_usd:
-            out.append({"symbol": reinvest_symbol, "side": "buy", "dollar_amount": round(amt, 2), "order_type": "market",
-                        "rationale": f"idle cash above the {lim.cash_reserve:.0%} reserve goes to the diversified core fund "
-                                     f"(beta ~1, bought up to {lim.fund_trim_to_weight:.0%}, trimmed only above {lim.max_fund_weight:.0%})",
+        order_amt = min(amt, order_cap)
+        if order_amt >= lim.min_trade_usd:
+            out.append({"symbol": reinvest_symbol, "side": "buy", "dollar_amount": round(order_amt, 2),
+                        "room_usd": round(amt, 2), "order_type": "market",
+                        "rationale": f"idle cash above the {lim.cash_reserve:.0%} reserve goes to the core fund "
+                                     f"(${amt:,.0f} of room up to {lim.core_target_weight:.0%}; "
+                                     f"this order is capped at ${order_cap:,.0f}; trimmed only above {lim.core_max_weight:.0%})",
                         "kind": "core_reinvest", "status": APPROVAL,
-                        "review_equity_order": _order(reinvest_symbol, "buy", dollar_amount=amt)})
+                        "review_equity_order": _order(reinvest_symbol, "buy", dollar_amount=order_amt)})
     return out

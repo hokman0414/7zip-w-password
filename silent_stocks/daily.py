@@ -135,8 +135,9 @@ def run_daily(settings: Settings, watchlist: list[str] | None = None, discoverie
     if market.positions:
         from .execution import AutotradeConfig
         cfg = AutotradeConfig.load()
-        risk = assess(market.positions, by_t)
-        proposals = propose(risk, by_t, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol)
+        risk = assess(market.positions, by_t, core_symbol=cfg.reinvest_symbol)
+        proposals = propose(risk, by_t, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol,
+                            max_order_usd=cfg.max_order_usd)
         store.save_proposals(run_id, now.isoformat(), proposals)
         (sdir / "latest_proposals.json").write_text(json.dumps({"run_id": run_id, "created_at": now.isoformat(),
                                                                 "proposals": proposals}, indent=1, default=str))
