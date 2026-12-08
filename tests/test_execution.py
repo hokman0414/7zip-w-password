@@ -89,6 +89,21 @@ def test_stale_snapshot_and_validation_errors_block(settings, armed_env):
     assert not plan_orders(cfg(), settings, [SELL], doc(), ["bad"], MONDAY_10, load_state(settings))["armed"]
 
 
+def test_next_core_order_uses_the_full_room_once(settings, armed_env):
+    from silent_stocks.execution import save_state
+
+    buy = {**BUY, "dollar_amount": 400.0, "room_usd": 1862.0}
+    save_state(settings, {"high_water_mark": None, "last_trades": {}, "next_core_order_cap_usd": 2000})
+    plan = plan_orders(cfg(), settings, [buy], doc(cash=2500, total=12000), [], MONDAY_10, load_state(settings))
+    assert plan["orders"][0]["params"]["dollar_amount"] == "1862.00"
+    record_executions(settings, [{"ref_id": plan["orders"][0]["ref_id"], "symbol": "SPY", "side": "buy",
+                                  "kind": "core_reinvest", "status": "placed"}], MONDAY_10, 12000.0)
+    assert "next_core_order_cap_usd" not in load_state(settings)
+    thursday = datetime(2026, 11, 12, 10, 0, tzinfo=ET).astimezone(timezone.utc)
+    later = plan_orders(cfg(), settings, [buy], doc(cash=2500, total=12000, captured=thursday), [], thursday, load_state(settings))
+    assert later["orders"][0]["params"]["dollar_amount"] == "400.00"
+
+
 def test_buy_above_the_order_cap_is_marked_clipped(settings, armed_env):
     buy = {**BUY, "dollar_amount": 1867.0}
     plan = plan_orders(cfg(), settings, [buy], doc(cash=2500, total=12000), [], MONDAY_10, load_state(settings))
