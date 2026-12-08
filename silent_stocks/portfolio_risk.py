@@ -20,8 +20,11 @@ APPROVAL = "PROPOSED — requires human approval; not submitted"
 class RiskLimits:
     max_position_weight: float = 0.10
     trim_to_weight: float = 0.08
-    max_fund_weight: float = 0.20
-    fund_trim_to_weight: float = 0.18
+    # Buys stop at fund_trim_to_weight. A trim fires only above max_fund_weight, so a
+    # small rally does not sell the fund back. The old 20% cap left the cash above
+    # the reserve uninvested once SPY reached it.
+    max_fund_weight: float = 0.40
+    fund_trim_to_weight: float = 0.35
     max_leveraged_etf_weight: float = 0.03
     high_vol_threshold: float = 0.80
     max_high_vol_weight: float = 0.04
@@ -278,12 +281,12 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
             available -= per
     if reinvest_symbol and available >= lim.min_trade_usd:
         core = next((h for h in risk["holdings"] if h.symbol == reinvest_symbol), None)
-        room = lim.max_fund_weight * total - (core.value if core else 0.0)
+        room = lim.fund_trim_to_weight * total - (core.value if core else 0.0)
         amt = min(available, room)
         if amt >= lim.min_trade_usd:
             out.append({"symbol": reinvest_symbol, "side": "buy", "dollar_amount": round(amt, 2), "order_type": "market",
                         "rationale": f"idle cash above the {lim.cash_reserve:.0%} reserve goes to the diversified core fund "
-                                     f"(beta ~1, capped at {lim.max_fund_weight:.0%} weight)",
+                                     f"(beta ~1, bought up to {lim.fund_trim_to_weight:.0%}, trimmed only above {lim.max_fund_weight:.0%})",
                         "kind": "core_reinvest", "status": APPROVAL,
                         "review_equity_order": _order(reinvest_symbol, "buy", dollar_amount=amt)})
     return out

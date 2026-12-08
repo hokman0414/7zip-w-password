@@ -20,7 +20,7 @@ def snapshot():
                               {"symbol": "BIG", "quantity": 50, "price": 10.0, "monthly_closes": [8 + 0.2 * i for i in range(12)]},
                               {"symbol": "LEV", "quantity": 10, "price": 10.0, "leverage": 2.0, "asset_type": "leveraged_etf",
                                "monthly_closes": [10, 14, 8, 15, 7, 13, 9, 16, 8, 12, 9, 11]},
-                              {"symbol": "IDX", "quantity": 4, "price": 100.0, "asset_type": "index_etf", "monthly_closes": bench}]}}
+                              {"symbol": "IDX", "quantity": 5, "price": 100.0, "asset_type": "index_etf", "monthly_closes": bench}]}}
 
 
 def test_concentration_and_leverage_trims_are_proposals_only():
@@ -30,7 +30,7 @@ def test_concentration_and_leverage_trims_are_proposals_only():
     by = {p["symbol"]: p for p in props}
     assert by["BIG"]["side"] == "sell" and by["BIG"]["to_weight"] == 0.08
     assert by["LEV"]["to_weight"] == 0.03
-    assert "IDX" in by and by["IDX"]["to_weight"] == 0.18
+    assert "IDX" in by and by["IDX"]["to_weight"] == 0.35
     for p in props:
         if p["side"] in ("buy", "sell"):
             assert p["status"] == APPROVAL
@@ -41,6 +41,28 @@ def test_no_buys_without_qualified_research():
     props = propose(assess(snapshot()), reports={})
     assert not [p for p in props if p["side"] == "buy" and p["kind"] == "research_buy"]
     assert any(p["kind"] == "no_buy" for p in props)
+
+
+def test_idle_cash_buys_the_core_fund_up_to_35_percent():
+    from silent_stocks.portfolio_risk import Holding
+
+    spy = Holding("SPY", 3.28, 724.0, [], asset_type="index_etf", value=2373.0, weight=0.196)
+    risk = {"total_value": 12120.0, "cash": 2473.0, "cash_spendable": 2473.0, "portfolio_beta": 1.0,
+            "option_level": None, "holdings": [spy]}
+    props = propose(risk, reinvest_symbol="SPY")
+    buy = next(p for p in props if p["kind"] == "core_reinvest")
+    assert buy["dollar_amount"] == 1867.0
+    assert not any(p["side"] == "sell" and p["symbol"] == "SPY" for p in props)
+
+
+def test_core_fund_inside_the_buffer_is_not_traded():
+    from silent_stocks.portfolio_risk import Holding
+
+    spy = Holding("SPY", 6.0, 724.0, [], asset_type="index_etf", value=4344.0, weight=0.36)
+    risk = {"total_value": 12120.0, "cash": 2473.0, "cash_spendable": 2473.0, "portfolio_beta": 1.0,
+            "option_level": None, "holdings": [spy]}
+    props = propose(risk, reinvest_symbol="SPY")
+    assert not any(p["symbol"] == "SPY" and p["side"] in ("buy", "sell") for p in props)
 
 
 def test_research_buy_budget_ignores_names_already_held():
