@@ -1,5 +1,5 @@
 {
-  "run_id": "daily-20261208T153700Z",
+  "run_id": "daily-20261208T180244Z",
   "alerts": [],
   "proposals": [
     {
@@ -13,13 +13,13 @@
       "symbol": "SPY",
       "side": "buy",
       "dollar_amount": 400,
-      "room_usd": 1855.73,
+      "room_usd": 1861.61,
       "order_type": "market",
-      "rationale": "idle cash above the 5% reserve goes to the core fund ($1,856 of room up to 35%; this order is capped at $400; trimmed only above 40%)",
+      "rationale": "idle cash above the 5% reserve goes to the core fund ($1,862 of room up to 35%; this order is capped at $400; trimmed only above 40%)",
       "kind": "core_reinvest",
       "status": "PROPOSED \u2014 requires human approval; not submitted",
       "review_equity_order": {
-        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "account_number": "<set ROBINHOOD_AGENTIC_ACCOUNT>",
         "symbol": "SPY",
         "side": "buy",
         "type": "market",
@@ -407,7 +407,7 @@
       "vetoes": [
         {
           "code": "ALREADY_MOVED",
-          "description": "Price up 229% in 12 months; original opportunity may be captured",
+          "description": "Price up 233% in 12 months; original opportunity may be captured",
           "severity": "warning",
           "evidence_ids": []
         }
@@ -510,7 +510,7 @@
     {
       "ticker": "CODA",
       "status": "DISQUALIFIED",
-      "discovery_score": 57.4,
+      "discovery_score": 57.3,
       "tally": {
         "yes": 61,
         "no": 28,
@@ -528,7 +528,7 @@
     {
       "ticker": "PLPC",
       "status": "DISQUALIFIED",
-      "discovery_score": 34.8,
+      "discovery_score": 34.6,
       "tally": {
         "yes": 39,
         "no": 43,
@@ -546,7 +546,7 @@
     {
       "ticker": "MPTI",
       "status": "DISQUALIFIED",
-      "discovery_score": 41.3,
+      "discovery_score": 40.4,
       "tally": {
         "yes": 49,
         "no": 34,
@@ -784,15 +784,15 @@
       "status": "DISQUALIFIED",
       "discovery_score": 88.3,
       "tally": {
-        "yes": 33,
-        "no": 19,
+        "yes": 34,
+        "no": 18,
         "unknown": 48,
         "completed": 100,
         "independent_yes": 21,
-        "dependent_yes": 12,
+        "dependent_yes": 13,
         "threshold": 80,
         "passes_gate": false,
-        "gate_reason": "21 independent YES < 80 (33 raw YES, 12 collapsed as duplicate evidence)",
+        "gate_reason": "21 independent YES < 80 (34 raw YES, 13 collapsed as duplicate evidence)",
         "disclaimer": "The vote count is a research evidence threshold. 80/100 is NOT an 80% probability of the stock doubling."
       },
       "vetoes": [
@@ -804,7 +804,7 @@
         },
         {
           "code": "SUB_DOLLAR",
-          "description": "Share price $0.5306 below $1 (delisting/reverse-split risk)",
+          "description": "Share price $0.5393 below $1 (delisting/reverse-split risk)",
           "severity": "critical",
           "evidence_ids": []
         },
@@ -859,7 +859,7 @@
     {
       "ticker": "GEVO",
       "status": "DISQUALIFIED",
-      "discovery_score": 74.5,
+      "discovery_score": 74.2,
       "tally": {
         "yes": 42,
         "no": 34,
@@ -889,7 +889,7 @@
     {
       "ticker": "PROF",
       "status": "DISQUALIFIED",
-      "discovery_score": 70.6,
+      "discovery_score": 70.1,
       "tally": {
         "yes": 26,
         "no": 22,
@@ -942,7 +942,7 @@
     {
       "ticker": "KSCP",
       "status": "DISQUALIFIED",
-      "discovery_score": 64.9,
+      "discovery_score": 65.0,
       "tally": {
         "yes": 24,
         "no": 24,
@@ -964,7 +964,7 @@
         },
         {
           "code": "SUB_DOLLAR",
-          "description": "Share price $0.5514 below $1 (delisting/reverse-split risk)",
+          "description": "Share price $0.5118 below $1 (delisting/reverse-split risk)",
           "severity": "critical",
           "evidence_ids": []
         },
@@ -1105,45 +1105,9 @@
       ]
     },
     {
-      "ticker": "SENS",
-      "status": "DISQUALIFIED",
-      "discovery_score": 59.8,
-      "tally": {
-        "yes": 27,
-        "no": 22,
-        "unknown": 51,
-        "completed": 100,
-        "independent_yes": 19,
-        "dependent_yes": 8,
-        "threshold": 80,
-        "passes_gate": false,
-        "gate_reason": "19 independent YES < 80 (27 raw YES, 8 collapsed as duplicate evidence)",
-        "disclaimer": "The vote count is a research evidence threshold. 80/100 is NOT an 80% probability of the stock doubling."
-      },
-      "vetoes": [
-        {
-          "code": "GOING_CONCERN",
-          "description": "Going-concern doubt in filings or research",
-          "severity": "critical",
-          "evidence_ids": [
-            "f7d211ed2efabbb3",
-            "cf0814181aa0fc17"
-          ]
-        },
-        {
-          "code": "SEVERE_DILUTION",
-          "description": "Share count up 46% in ~12 months",
-          "severity": "critical",
-          "evidence_ids": [
-            "9898febd115acb5f"
-          ]
-        }
-      ]
-    },
-    {
       "ticker": "HLIT",
       "status": "DISQUALIFIED",
-      "discovery_score": 59.7,
+      "discovery_score": 59.6,
       "tally": {
         "yes": 47,
         "no": 24,
@@ -1161,7 +1125,7 @@
     {
       "ticker": "NESR",
       "status": "DISQUALIFIED",
-      "discovery_score": 59.6,
+      "discovery_score": 59.4,
       "tally": {
         "yes": 54,
         "no": 24,
@@ -1188,7 +1152,7 @@
     {
       "ticker": "AXTI",
       "status": "DISQUALIFIED",
-      "discovery_score": 59.0,
+      "discovery_score": 58.9,
       "tally": {
         "yes": 38,
         "no": 15,
@@ -1204,7 +1168,7 @@
       "vetoes": [
         {
           "code": "ALREADY_MOVED",
-          "description": "Price up 218% in 12 months; original opportunity may be captured",
+          "description": "Price up 224% in 12 months; original opportunity may be captured",
           "severity": "warning",
           "evidence_ids": []
         },
@@ -1221,7 +1185,7 @@
     {
       "ticker": "AMBQ",
       "status": "DISQUALIFIED",
-      "discovery_score": 58.9,
+      "discovery_score": 58.2,
       "tally": {
         "yes": 28,
         "no": 20,
@@ -1278,7 +1242,7 @@
         },
         {
           "code": "SUB_DOLLAR",
-          "description": "Share price $0.3676 below $1 (delisting/reverse-split risk)",
+          "description": "Share price $0.3654 below $1 (delisting/reverse-split risk)",
           "severity": "critical",
           "evidence_ids": []
         },
@@ -1320,7 +1284,7 @@
     {
       "ticker": "AAOI",
       "status": "DISQUALIFIED",
-      "discovery_score": 57.7,
+      "discovery_score": 57.3,
       "tally": {
         "yes": 31,
         "no": 18,
@@ -1353,9 +1317,45 @@
       ]
     },
     {
+      "ticker": "SENS",
+      "status": "DISQUALIFIED",
+      "discovery_score": 56.7,
+      "tally": {
+        "yes": 27,
+        "no": 22,
+        "unknown": 51,
+        "completed": 100,
+        "independent_yes": 19,
+        "dependent_yes": 8,
+        "threshold": 80,
+        "passes_gate": false,
+        "gate_reason": "19 independent YES < 80 (27 raw YES, 8 collapsed as duplicate evidence)",
+        "disclaimer": "The vote count is a research evidence threshold. 80/100 is NOT an 80% probability of the stock doubling."
+      },
+      "vetoes": [
+        {
+          "code": "GOING_CONCERN",
+          "description": "Going-concern doubt in filings or research",
+          "severity": "critical",
+          "evidence_ids": [
+            "f7d211ed2efabbb3",
+            "cf0814181aa0fc17"
+          ]
+        },
+        {
+          "code": "SEVERE_DILUTION",
+          "description": "Share count up 46% in ~12 months",
+          "severity": "critical",
+          "evidence_ids": [
+            "9898febd115acb5f"
+          ]
+        }
+      ]
+    },
+    {
       "ticker": "SITM",
       "status": "DISQUALIFIED",
-      "discovery_score": 56.5,
+      "discovery_score": 56.3,
       "tally": {
         "yes": 44,
         "no": 40,
@@ -1391,7 +1391,7 @@
     {
       "ticker": "VOYG",
       "status": "DISQUALIFIED",
-      "discovery_score": 54.6,
+      "discovery_score": 54.5,
       "tally": {
         "yes": 45,
         "no": 41,
