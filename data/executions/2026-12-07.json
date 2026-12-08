@@ -1,0 +1,17 @@
+[
+  {
+    "ref_id": "7279ed3c-3575-5826-aee4-276abcdcae18",
+    "symbol": "SPY",
+    "side": "buy",
+    "kind": "core_reinvest",
+    "status": "placed",
+    "reason": "core reinvest of idle cash, filled 0.555085 at 720.61",
+    "order_id": "6b16ffd0-76ff-47f8-b226-30f88950d287",
+    "broker_state": "filled",
+    "usd": 400.0,
+    "fill_price": 720.61,
+    "fill_quantity": 0.555085,
+    "filled_at": "2026-12-07T18:49:52.294Z",
+    "recorded_at": "2026-12-07T18:50:18.650122+00:00"
+  }
+]
