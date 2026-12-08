@@ -198,8 +198,24 @@ def _order(symbol: str, side: str, *, quantity: float | None = None, dollar_amou
     return p
 
 
-def _operating_candidates(reports: dict, holdings: list, lim: RiskLimits) -> list:
-    """Profitable operating companies. Funds and critical vetoes are excluded."""
+_ACTIVE_POLICY = {"implementation", "enforcement", "enacted", "funded"}
+# Matches max_orders_per_day. The rest of the researched book stays for the next daily run.
+_DAILY_STOCK_BUYS = 6
+
+
+def _stemple_view(r) -> tuple[int, list[str], str, list]:
+    dims = {getattr(d, "dimension", None): d for d in getattr(r, "stemple", []) or []}
+    supportive = [k for k, d in dims.items() if k and getattr(d, "assessment", None) == "supportive"]
+    political = dims.get("political")
+    stance = getattr(political, "assessment", None) or "insufficient"
+    chains = [c for c in getattr(r, "policy_chains", []) or []
+              if getattr(c, "evidence_of_company_revenue", False) and getattr(c, "stage", "") in _ACTIVE_POLICY]
+    score = len(supportive) + (1 if chains else 0) + (1 if len(chains) >= 2 else 0)
+    return score, supportive, stance, chains
+
+
+def _stemple_candidates(reports: dict, holdings: list, lim: RiskLimits) -> list:
+    """Companies with a supportive STEMPLE read or a live policy linkage. Funds are excluded."""
     weights = {h.symbol: h.weight for h in holdings}
     funds = {h.symbol for h in holdings if getattr(h, "asset_type", None) in FUND_TYPES}
     found = []
@@ -209,23 +225,27 @@ def _operating_candidates(reports: dict, holdings: list, lim: RiskLimits) -> lis
         vetoes = getattr(r, "vetoes", []) or []
         if any(getattr(v, "code", None) in ACTIONABLE_VETOES | {"MATERIAL_WEAKNESS"} for v in vetoes):
             continue
+        score, supportive, stance, chains = _stemple_view(r)
+        if stance == "adverse" or not (supportive or chains):
+            continue
         val = getattr(r, "valuation", None)
         if val is None or getattr(val, "revenue_ttm", None) is None:
             continue
         margin = getattr(val, "operating_margin", None)
         fcf = getattr(val, "fcf_ttm", None)
-        growth = getattr(val, "revenue_growth_yoy", None)
+        growth = getattr(val, "revenue_growth_yoy", None) or 0.0
         ret = getattr(val, "return_12m", None)
-        yes = getattr(getattr(r, "tally", None), "independent_yes", None)
-        if margin is None or margin < 0.05 or fcf is None or fcf <= 0 or growth is None or growth < 0.15:
+        makes_money = margin is not None and margin > 0
+        growing_cash = growth > 0 and fcf is not None and fcf > 0
+        if not (makes_money or growing_cash):
             continue
         if ret is not None and ret >= 0.80:
             continue
-        if yes is None or yes < 25 or weights.get(r.ticker, 0.0) >= lim.trim_to_weight:
+        if weights.get(r.ticker, 0.0) >= lim.trim_to_weight:
             continue
-        found.append(r)
-    found.sort(key=lambda r: (r.tally.independent_yes, r.valuation.revenue_growth_yoy), reverse=True)
-    return found[:4]
+        found.append((score, len(chains), growth, r))
+    found.sort(key=lambda row: row[:3], reverse=True)
+    return [row[3] for row in found[:_DAILY_STOCK_BUYS]]
 
 
 def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits: RiskLimits | None = None,
@@ -307,16 +327,19 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
             rationale = ("No candidate passed the independent-evidence gate with bull case >= 2x and no critical veto; "
                          "no research buys." + ceiling)
         out.append({"symbol": "-", "side": "none", "kind": "no_buy", "rationale": rationale, "status": "INFORMATIONAL"})
-        for r in _operating_candidates(reports or {}, risk["holdings"], lim):
+        picks = _stemple_candidates(reports or {}, risk["holdings"], lim)
+        share = available / len(picks) if picks else 0.0
+        for r in picks:
             room = (lim.trim_to_weight - next((h.weight for h in risk["holdings"] if h.symbol == r.ticker), 0.0)) * total
-            amt = min(order_cap, room, available)
+            amt = min(order_cap, share, room, available)
             if amt < lim.min_trade_usd:
                 continue
-            growth = r.valuation.revenue_growth_yoy
+            _score, supportive, _stance, chains = _stemple_view(r)
+            policy = "; ".join(f"{c.country} {c.stage}" for c in chains[:2]) or "none linked to revenue"
             out.append({"symbol": r.ticker, "side": "buy", "dollar_amount": round(amt, 2), "order_type": "market",
                         "ref_price": r.price,
-                        "rationale": (f"operating company, {r.tally.independent_yes}/100 independent YES, "
-                                      f"revenue growth {growth:.0%}, positive free cash flow; not a fund"),
+                        "rationale": (f"STEMPLE supportive: {', '.join(supportive) or 'none'}. "
+                                      f"Policy: {policy}. Not a fund."),
                         "kind": "stock_buy", "status": APPROVAL,
                         "review_equity_order": _order(r.ticker, "buy", dollar_amount=amt)})
             available -= amt

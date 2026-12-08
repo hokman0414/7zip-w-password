@@ -76,9 +76,9 @@ The morning starts by finishing yesterday's Evaluate, so the lesson is already i
    Read the warnings and fix any transcription mistakes they reveal.
 
 ## 3. Assess — deep research (subagents)
-1. Run `silent-stocks research-tasks --limit 12`. It returns tickers that have no research or research older than
+1. Run `silent-stocks research-tasks --limit 24`. It returns tickers that have no research or research older than
    7 days, ordered holdings first, then the watchlist, then discoveries without critical vetoes.
-2. Launch up to 4 `generalPurpose` subagents in parallel, each with up to 3 tickers. Give each one the full text of
+2. Launch up to 4 `generalPurpose` subagents in parallel, each with up to 6 tickers. Give each one the full text of
    `silent_stocks/prompts/research_agent.md`, its tickers, and the output paths.
 3. On Mondays, also launch one subagent to refresh `data/research/policy/policy_events.json` with the same
    sourcing rules. Keep the existing format: `{"researched_at", "agent_id", "events": [{"id", "country", "policy", "stage",
