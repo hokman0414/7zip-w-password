@@ -1,13 +1,13 @@
 {
   "ticker": "GLD",
   "company": "SPDR Gold Trust",
-  "researched_at": "2026-12-02T04:14:02Z",
-  "agent_id": "research-agent-d",
+  "researched_at": "2026-12-09T12:54:30Z",
+  "agent_id": "research-agent-c",
   "findings": [
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "SPDR Gold Trust is a New York investment trust formed on November 12, 2004, sponsored by World Gold Trust Services, LLC, with The Bank of New York Mellon as trustee and HSBC Bank plc and JPMorgan Chase Bank, N.A. as custodians, and its objective is for the shares to reflect the price of gold bullion less the trust's expenses.",
+      "claim": "SPDR Gold Trust, whose shares are SPDR Gold Shares, is a New York investment trust formed on November 12, 2004, sponsored by World Gold Trust Services, LLC, with The Bank of New York Mellon as trustee and HSBC Bank plc and JPMorgan Chase Bank, N.A. as custodians, and its objective is for the shares to reflect the price of gold bullion less the trust's expenses.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
@@ -67,7 +67,7 @@
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "At September 30, 2026 the trust held no cash and no derivative instruments, and its only liabilities were a $48.185 million payable to the sponsor and $229.726 million of gold payable; gold held in the allocated account is not traded, leased, or loaned.",
+      "claim": "At September 30, 2026 the trust's assets equaled its gold holdings, gold receivable was zero, and its only liabilities were a $48.185 million payable to the sponsor and $229.726 million of gold payable. The trust holds no derivative instruments, and gold held in the allocated account is not traded, leased, or loaned.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
@@ -87,7 +87,7 @@
     {
       "dimension": "legal",
       "topic": "governance",
-      "claim": "Shareholders do not have ordinary corporate voting rights: holders of at least 66 2/3% of the shares may vote to remove the trustee or agree to terminate the trust, and the trust distributes cash only if excess cash exceeds anticipated expenses for the next 12 months and $0.01 per share, or on liquidation.",
+      "claim": "Shareholders have no voting rights except in limited cases: holders of at least 66 2/3% of the shares may vote to remove the trustee, and the trustee may terminate the trust with the agreement of holders of at least 66 2/3% of the shares. Cash is distributed only if the cash balance exceeds anticipated expenses for the next 12 months and the excess is more than $0.01 per share, or on liquidation.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
@@ -97,7 +97,7 @@
     {
       "dimension": "legal",
       "topic": "other",
-      "claim": "During creation and redemption, gold sits briefly in unallocated accounts where the trust and the authorized participant are unsecured creditors of the custodian, the trust is not a beneficiary of the custodians' insurance, and the custody agreements allow HSBC to terminate if any gold borrowed under an overdraft facility is not repaid within 30 business days of a request.",
+      "claim": "During creation and redemption, gold sits briefly in unallocated accounts where the holder is an unsecured creditor of the custodian, the trust is not a beneficiary of the custodians' insurance, and the HSBC unallocated agreement allows HSBC to terminate if any gold borrowed under the overdraft facility is not repaid within 30 business days of a request. That overdraft facility is limited to 430 fine ounces.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
@@ -137,7 +137,7 @@
     {
       "dimension": "environmental",
       "topic": "supply",
-      "claim": "LBMA Good Delivery refiners must implement the LBMA Responsible Sourcing Programme, including the Responsible Gold Guidance on money laundering, terrorist financing, human rights, and environmental considerations, and obtain annual independent assurance, or they can be removed from the Good Delivery List.",
+      "claim": "LBMA Good Delivery refiners must implement the LBMA Responsible Gold Guidance, covering money laundering, terrorist financing, human rights and environmental considerations, and obtain annual independent assurance, or they can be removed from the Good Delivery List.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
@@ -147,7 +147,7 @@
     {
       "dimension": "legal",
       "topic": "governance",
-      "claim": "KPMG LLP audited the trust's internal control over financial reporting and concluded it was effective as of September 30, 2026, and identified the existence of the $142.0 billion gold holdings, all held by third-party custodians, as a critical audit matter because of the nature and volume of the gold.",
+      "claim": "The sponsor's officers concluded that internal control over financial reporting was effective as of September 30, 2026, KPMG LLP reported that the trust maintained effective internal control as of that date, and KPMG identified the existence of the gold holdings, about 34.0 million ounces with a market value of $142.0 billion, all held by third-party custodians, as a critical audit matter.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
@@ -157,7 +157,7 @@
     {
       "dimension": "legal",
       "topic": "other",
-      "claim": "Bureau Veritas completed the annual full bar count of gold at the HSBC London vault and the JPMorgan London and New York vaults on September 30, 2026; JPMorgan held no trust gold at its Zurich vault during the count period, and the custodians have not used any subcustodian since August 13, 2020.",
+      "claim": "Bureau Veritas completed the annual full bar count of gold at the HSBC London vault and the JPMorgan London and New York vaults on September 30, 2026. JPMorgan held no trust gold at its Zurich vault during the count period, and the custodians have not used any subcustodian since August 13, 2020.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
@@ -171,16 +171,33 @@
       "expected_date": "2027-09-30",
       "date_confidence": "estimated",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm"
+    },
+    {
+      "event": "Next fiscal quarter-end in the trust's established quarterly calendar, following the quarters ended December 31, March 31, June 30 and September 30 shown in the fiscal 2026 10-K",
+      "expected_date": "2026-12-31",
+      "date_confidence": "estimated",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "Internal Revenue Code treatment of gold bullion and interests in a gold-holding trust as collectibles, taxed to individual holders at a maximum 28% long-term rate",
+      "policy": "Internal Revenue Code treatment of gold bullion and interests in a gold-holding trust as collectibles, taxed to individual holders at a maximum 28% long-term rate, plus a possible 3.8% net investment income tax",
       "stage": "enacted",
       "industry": "gold bullion ETFs",
-      "bottleneck": "shareholder tax on gold price gains and on gold sold to pay the sponsor fee",
+      "bottleneck": "Shareholder tax on gold price gains and on gold sold to pay the sponsor fee",
       "revenue_mechanism": "The trust pays no U.S. federal income tax. The tax is borne by shareholders when the trust sells gold or when they sell shares, so the rule does not create trust revenue.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
+      "published_date": "2026-11-24"
+    },
+    {
+      "country": "United Kingdom",
+      "policy": "LBMA Responsible Gold Guidance and Good Delivery Rules that govern which bars the trust can accept, hold and deliver",
+      "stage": "implementation",
+      "industry": "gold bullion",
+      "bottleneck": "Refiners must pass annual independent assurance or can be removed from the Good Delivery List, which the trust uses for creations and redemptions",
+      "revenue_mechanism": "The standard governs the bars behind the shares. It does not create a separate revenue stream for the trust, whose only assets are gold and occasional cash.",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
       "published_date": "2026-11-24"
@@ -188,19 +205,19 @@
   ],
   "key_risks": [
     {
-      "risk": "The share price is designed to move with gold, and the June 2026 quarter already produced a $19.377 billion loss after the LBMA Gold Price PM fell from a $5,405.00 high on January 29, 2026.",
+      "risk": "The share price is designed to move with gold, and the June 2026 quarter already produced a $19.377 billion loss after the LBMA Gold Price PM fell from a $5,405.00 high on January 29, 2026 to $4,176.30 at September 30, 2026.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
       "published_date": "2026-11-24"
     },
     {
-      "risk": "A 0.40% sponsor fee is paid by selling gold, so long-term holders receive less than the change in the gold price, and those sales are taxable to U.S. shareholders, with individual long-term gold gains taxed as collectibles at up to 28%.",
+      "risk": "A 0.40% sponsor fee is paid by selling gold, so the gold behind each share declines over time and long-term holders receive less than the change in the gold price. Those sales are taxable to U.S. shareholders, with individual long-term gold gains taxed as collectibles at up to 28%.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
       "published_date": "2026-11-24"
     },
     {
-      "risk": "Creations, redemptions, and custody depend on the custodians and on LBMA Good Delivery standards; unallocated gold during transfers is an unsecured claim, and the trust is not an insured beneficiary of the custodians.",
+      "risk": "Creations, redemptions and custody depend on the custodians and on LBMA Good Delivery standards. Unallocated gold during transfers is an unsecured claim, and the trust is not an insured beneficiary of the custodians. Shares outstanding also fell from 370.1 million at September 30, 2026 to 361.8 million at November 23, 2026.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm",
       "published_date": "2026-11-24"
@@ -208,5 +225,5 @@
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "GLD is the SPDR Gold Trust gold bullion ETF, not a mining company. Share creations and redemptions are in-kind exchanges for gold, not cash offerings, so they are not listed as dilution. The September 30, 2026 balance sheet shows no cash and no borrowings; the custody agreement describes an HSBC gold overdraft facility, but no amount outstanding was disclosed. KPMG's opinion is unqualified and internal control was reported effective. No Form 10-Q newer than this November 24, 2026 10-K was found. The next full bar count date is inferred from the trust's stated practice of counting at fiscal year end."
+  "notes": "GLD is the SPDR Gold Shares of SPDR Gold Trust, a gold bullion grantor trust, not an operating company. Share creations and redemptions are in-kind exchanges for gold, so they are not listed as equity dilution. The September 30, 2026 balance sheet shows assets equal to the gold holding and no debt; the custody agreements describe an HSBC and JPMorgan gold overdraft facility of up to 430 fine ounces, and no amount outstanding was disclosed. KPMG reported effective internal control over financial reporting as of September 30, 2026 and identified existence of the gold as a critical audit matter. No going-concern language was found. No Form 10-Q newer than this November 24, 2026 10-K was used. The next full bar-count date is inferred from the trust's stated practice of counting at fiscal year end, so its date confidence is estimated. The December 31, 2026 catalyst is the next quarter-end in the fiscal calendar shown in the 10-K, not a company-announced reporting date. Dollar figures in the financial statements are presented in thousands and were scaled accordingly: net income of $10,764,495 thousand is $10.764 billion, the June quarter loss of $19,376,899 thousand is $19.377 billion, and the unrealized-gain decline of $10,398,959 thousand is $10.399 billion. A live sponsor holdings page was not used because the figures above are the audited year-end amounts and the November 23, 2026 share count printed on the 10-K cover."
 }

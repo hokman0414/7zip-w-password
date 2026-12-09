@@ -1,118 +1,118 @@
 {
   "ticker": "BN",
   "company": "Brookfield Corporation Ltd.",
-  "researched_at": "2026-12-02T04:14:10Z",
-  "agent_id": "research-agent-a",
+  "researched_at": "2026-12-09T12:58:21Z",
+  "agent_id": "research-agent-d",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For the quarter ended September 30, 2026, Brookfield Corporation reported consolidated net income of $1.914 billion versus $284 million a year earlier, net income attributable to shareholders of $1.305 billion versus $219 million, and distributable earnings of $1.718 billion, or $0.73 per share, versus $0.63.",
+      "claim": "For the quarter ended September 30, 2026, Brookfield Corporation reported consolidated net income of $1,914 million versus $284 million a year earlier, net income attributable to shareholders of $1,305 million versus $219 million, and distributable earnings of $1,718 million, or $0.73 per share, versus $0.63.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm",
-      "source_title": "Brookfield Corporation Exhibit 99.1, Q3 2026 earnings release",
+      "source_title": "Brookfield Corporation Exhibit 99.1, third-quarter 2026 earnings release",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Fee-related earnings were $864 million in the third quarter of 2026 versus $754 million a year earlier, and fee-bearing capital was $78 billion, or 13%, higher than the prior-year quarter.",
+      "claim": "Fee-related earnings were $864 million in the third quarter of 2026 versus $754 million a year earlier, and the interim report says fee-bearing capital increased by $78 billion, or 13%, from the prior-year quarter.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "Fee-bearing capital fell by $13.857 billion during the third quarter of 2026, from $695.657 billion at June 30 to $681.800 billion at September 30, as inflows of $17.462 billion were more than offset by outflows of $6.330 billion, distributions of $8.937 billion, a $8.005 billion market-valuation decline, and $8.047 billion of other decreases.",
+      "claim": "Fee-bearing capital fell by $13,857 million during the third quarter of 2026, from $695,657 million at June 30 to $681,800 million at September 30, as inflows of $17,462 million were more than offset by outflows of $6,330 million, distributions of $8,937 million, an $8,005 million market-valuation decline, and $8,047 million of other decreases.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Wealth Solutions distributable earnings were $511 million in the quarter, up $91 million or 22% from the prior-year quarter, and insurance assets were $189.341 billion at September 30, 2026 versus $138.520 billion a year earlier.",
+      "claim": "Wealth Solutions distributable earnings were $511 million in the quarter versus $420 million a year earlier, and insurance assets were $189,341 million at September 30, 2026 versus $138,520 million a year earlier.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "On July 31, 2026, Brookfield acquired the remaining 26% of Oaktree for about $2.9 billion, including $2.2 billion of cash, remeasured its existing interest to $8.8 billion, and recognized a $3.3 billion step-up gain, while net fair-value changes for the quarter were a $1.152 billion gain versus a $736 million loss a year earlier after offsetting valuation decreases.",
+      "claim": "On July 31, 2026 Brookfield acquired the remaining 26% of Oaktree for about $2.9 billion, including $2.2 billion of cash, remeasured its existing interest to $8.8 billion, and recognized a $3.3 billion step-up gain, while the accounting is provisional and net fair-value changes for the quarter were a $1,152 million gain versus a $736 million loss a year earlier after offsetting valuation decreases on certain office, retail, and other assets.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "capacity",
-      "claim": "At September 30, 2026, total deployable capital was $206.623 billion, including corporate core liquidity of $5.402 billion, compared with $187.548 billion and $5.943 billion at December 31, 2025.",
+      "claim": "At September 30, 2026, total deployable capital was $206,623 million, including corporate core liquidity of $5,402 million, compared with $187,548 million and $5,943 million at December 31, 2025.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "Corporate borrowings rose to $16.056 billion at September 30, 2026 from $14.301 billion at December 31, 2025, including $14.955 billion of term debt at a 4.8% average rate and a 14-year average term and $1.211 billion of commercial paper at 4.2%, and corporate debt-to-capitalization was 22% versus 21%.",
+      "claim": "Corporate borrowings rose to $16,056 million at September 30, 2026 from $14,301 million at December 31, 2025, including $14,955 million of term debt at a 4.8% average rate and a 14-year average term and $1,211 million of commercial paper at 4.2%, and corporate debt-to-capitalization was 22% versus 21%.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "Consolidated borrowings were $282.069 billion at September 30, 2026 versus $259.612 billion at year-end 2025, consolidated debt-to-capitalization was 50%, and Brookfield said only 6% of consolidated leverage has recourse to the Corporation.",
+      "claim": "Consolidated borrowings were $282,069 million at September 30, 2026 versus $259,612 million at year-end 2025, consolidated debt-to-capitalization was 50%, and Brookfield said only 6% of consolidated leverage has recourse to the Corporation.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "Third-quarter interest expense on corporate borrowings was $198 million versus $188 million, while non-recourse interest was $4.199 billion on a same-store basis versus $4.126 billion, plus $34 million from acquisitions and $142 million from upfinancings.",
+      "claim": "The third-quarter earnings exhibit presents corporate-borrowing interest expense of $198 million versus $188 million, and non-recourse interest of $4,199 million on a same-store basis versus $4,126 million, plus $34 million from acquisitions net of dispositions and $142 million from upfinancings.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm",
-      "source_title": "Brookfield Corporation Exhibit 99.1, Q3 2026 earnings release",
+      "source_title": "Brookfield Corporation Exhibit 99.1, third-quarter 2026 earnings release",
       "published_date": "2026-11-12"
     },
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "Share repurchases, net of issuances, were $799 million for the nine months ended September 30, 2026, mainly from the repurchase of over 19 million Class A shares.",
+      "claim": "The interim report shows share repurchases, net of issuances, of $799 million for the nine months ended September 30, 2026, mainly from the repurchase of over 19 million Class A shares, and the shareholder letter in the same report says year-to-date repurchases were almost $900 million.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "Common equity declined to $42.991 billion at September 30, 2026 from $43.796 billion at December 31, 2025, and the NYSE trading price shown in the interim report was $36.46 versus $45.89.",
+      "claim": "Common equity declined to $42,991 million at September 30, 2026 from $43,796 million at December 31, 2025, and the NYSE trading price shown in the interim report was $36.46 versus $45.89.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
       "source_title": "Brookfield Corporation interim report for the quarter ended September 30, 2026",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "dimension": "economic",
@@ -121,7 +121,7 @@
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm",
-      "source_title": "Brookfield Corporation Exhibit 99.1, Q3 2026 earnings release",
+      "source_title": "Brookfield Corporation Exhibit 99.1, third-quarter 2026 earnings release",
       "published_date": "2026-11-12"
     },
     {
@@ -131,18 +131,8 @@
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm",
-      "source_title": "Brookfield Corporation Exhibit 99.1, Q3 2026 earnings release",
+      "source_title": "Brookfield Corporation Exhibit 99.1, third-quarter 2026 earnings release",
       "published_date": "2026-11-12"
-    },
-    {
-      "dimension": "political",
-      "topic": "contract",
-      "claim": "On September 30, 2026, Brookfield Asset Management said a U.S.-Korea framework commits up to $120 billion of Korean investment for eight U.S. reactors, including six Westinghouse AP1000 units, and a 5% to 10% Korean equity stake in Westinghouse, and that the terms are non-binding and subject to final negotiations.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.globenewswire.com/news-release/2026/09/30/3372473/0/en/u-s-korea-framework-advances-deployment-of-westinghouse-nuclear-technology-in-the-united-states.html",
-      "source_title": "U.S.-Korea framework advances deployment of Westinghouse nuclear technology",
-      "published_date": "2026-09-30"
     },
     {
       "dimension": "economic",
@@ -151,51 +141,55 @@
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm",
-      "source_title": "Brookfield Corporation Exhibit 99.1, Q3 2026 earnings release",
+      "source_title": "Brookfield Corporation Exhibit 99.1, third-quarter 2026 earnings release",
       "published_date": "2026-11-12"
+    },
+    {
+      "dimension": "political",
+      "topic": "governance",
+      "claim": "On December 1, 2026 Brookfield Corporation Ltd. completed the reorganization and had 1,759,584,563 Class A shares outstanding, excluding 723,796,475 Class A shares issuable on exchange of Brookfield Canada Corporation exchangeable shares, plus 36,000 Class B shares.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_8k12b.htm",
+      "source_title": "Brookfield Corporation Ltd. Form 6-K on the December 1, 2026 reorganization",
+      "published_date": "2026-12-01"
+    },
+    {
+      "dimension": "political",
+      "topic": "governance",
+      "claim": "Brookfield Partners Trust holds 100% of the Class B shares, and those Class B holders elect one-half of the board while Class A holders together with the Class E holder elect the other half.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_ex2-1.htm",
+      "source_title": "Brookfield Corporation Ltd. Exhibit 2.1, description of share capital",
+      "published_date": "2026-12-01"
     },
     {
       "dimension": "economic",
-      "topic": "earnings",
-      "claim": "The property-and-casualty business reported a combined ratio of 99.6% for the third quarter of 2026.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm",
-      "source_title": "Brookfield Corporation Exhibit 99.1, Q3 2026 earnings release",
-      "published_date": "2026-11-12"
-    },
-    {
-      "dimension": "political",
-      "topic": "governance",
-      "claim": "On December 1, 2026, Brookfield Corporation Ltd. completed the reorganization and had 1,759,584,563 Class A shares outstanding, excluding 723,796,475 Class A shares issuable on exchange of Brookfield Canada Corporation exchangeable shares, plus 36,000 Class B shares.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_8k12b.htm",
-      "source_title": "Brookfield Corporation Ltd. Form 6-K on the December 1, 2026 reorganization",
-      "published_date": "2026-12-01"
-    },
-    {
-      "dimension": "political",
-      "topic": "governance",
-      "claim": "Brookfield Partners Trust holds 100% of the 36,000 Class B shares, and those Class B holders elect one-half of the board while Class A holders together with the Class E holder elect the other half.",
+      "topic": "debt",
+      "claim": "On December 4, 2026 Brookfield Corporation Ltd. entered supplemental indentures that provide its full and unconditional guarantee of the predecessor's corporate notes, including the US$250 million 7.375% debentures due 2033, several U.S. dollar note series, Canadian medium-term notes, a yen 10 billion 1.42% note due 2038, and subordinated and perpetual notes.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_8k12b.htm",
-      "source_title": "Brookfield Corporation Ltd. Form 6-K on the December 1, 2026 reorganization",
-      "published_date": "2026-12-01"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926135293/tm2630629d7_6k.htm",
+      "source_title": "Brookfield Corporation Ltd. Form 6-K on December 4, 2026 supplemental indentures",
+      "published_date": "2026-12-07"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "On December 3, 2026 Brookfield Corporation Ltd. said its Class A shares would begin trading that day on the NYSE and TSX under BN, that exchangeable shares for Canadian holders who elected tax deferral would trade on the TSX as BNCC, and that it will adopt U.S. GAAP beginning in the first quarter of 2027 and intends to file a Form 10-K for the year ended December 31, 2026.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926134084/tm2630629d2_ex99-1.htm",
+      "source_title": "Brookfield Corporation Ltd. press release on the December 3, 2026 listing",
+      "published_date": "2026-12-03"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Brookfield Corporation Ltd. Class A shares are anticipated to begin trading on the NYSE and TSX under the symbol BN, while predecessor Brookfield Corporation and Brookfield Wealth Solutions shares are anticipated to be suspended.",
-      "expected_date": "2026-12-03",
-      "date_confidence": "company_guided",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_8k12b.htm"
-    },
-    {
       "event": "Cash distribution of $0.07 per share declared by Brookfield Corporation, payable to holders of record on December 16, 2026.",
       "expected_date": "2026-12-31",
-      "date_confidence": "company_guided",
+      "date_confidence": "confirmed",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm"
     },
     {
@@ -203,6 +197,12 @@
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000117184326007374/exh_991.htm"
+    },
+    {
+      "event": "Adoption of U.S. GAAP beginning in the first quarter of 2027, and the intended Form 10-K for the fiscal year ended December 31, 2026.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926134084/tm2630629d2_ex99-1.htm"
     }
   ],
   "policy_links": [
@@ -211,46 +211,63 @@
       "policy": "U.S.-Republic of Korea framework to finance up to $120 billion of investment in eight large U.S. nuclear reactors, including six Westinghouse AP1000 units, plus a possible 5% to 10% Korean equity stake in Westinghouse.",
       "stage": "proposed",
       "industry": "nuclear energy",
-      "bottleneck": "Binding contracts, site selection, and long-lead equipment financing are not final.",
-      "revenue_mechanism": "Westinghouse, owned with Brookfield, would receive construction scope, an upfront payment, and fuel-fabrication work if the non-binding framework is negotiated into contracts.",
+      "bottleneck": "The framework is non-binding and still subject to final negotiations, site selection, and contracts.",
+      "revenue_mechanism": "Westinghouse, owned with Brookfield and Cameco, would receive construction scope, an upfront payment, and fuel-fabrication work if the framework is negotiated into contracts. The September 30, 2026 release does not report revenue already booked from it.",
       "evidence_of_company_revenue": false,
-      "source_url": "https://www.globenewswire.com/news-release/2026/09/30/3372473/0/en/u-s-korea-framework-advances-deployment-of-westinghouse-nuclear-technology-in-the-united-states.html",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326006315/exh_991.htm",
+      "published_date": "2026-09-30"
+    },
+    {
+      "country": "United States",
+      "policy": "Department of Energy strategic partnership announced in June 2026, including a $17.5 billion conditional loan to support purchase of long-lead nuclear items",
+      "stage": "proposed",
+      "industry": "nuclear energy",
+      "bottleneck": "The loan is described as conditional and is separate from the Korea framework.",
+      "revenue_mechanism": "The arrangement would fund long-lead equipment purchases rather than a reported Westinghouse revenue contract. The September 30, 2026 release does not state that Brookfield or Westinghouse has recognized revenue from it.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326006315/exh_991.htm",
       "published_date": "2026-09-30"
     }
   ],
   "key_risks": [
     {
-      "risk": "Consolidated borrowings were $282.069 billion and 50% of capitalization at September 30, 2026. Most of that debt is non-recourse, but asset-level stress can still reduce cash distributions to the parent.",
+      "risk": "Consolidated borrowings were $282,069 million and 50% of capitalization at September 30, 2026. Most of that debt is non-recourse, but asset-level stress can still reduce cash distributions to the parent.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
-      "risk": "Fee-bearing capital fell $13.857 billion in the September quarter on client outflows, distributions, and lower market valuations of listed affiliates, which can slow fee-related earnings if it persists.",
+      "risk": "Fee-bearing capital fell $13,857 million in the September quarter on client outflows, distributions, and lower market valuations, which can slow fee-related earnings if it persists.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
-      "risk": "Real estate property-specific borrowings were $62.779 billion at a 6.1% average rate with a three-year average term, and the quarter included valuation decreases on certain office and retail assets.",
+      "risk": "Real estate property-specific borrowings were $62,779 million at a 6.1% average rate with a three-year average term, and the quarter included valuation decreases on certain office and retail assets.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
-      "published_date": "2026-11-12"
+      "published_date": "2026-11-16"
     },
     {
       "risk": "Brookfield Partners Trust owns all 36,000 Class B shares and those shares elect half of the board of Brookfield Corporation Ltd., so public Class A holders do not elect a majority of directors.",
       "severity": "medium",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_8k12b.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_ex2-1.htm",
       "published_date": "2026-12-01"
+    },
+    {
+      "risk": "The U.S.-Korea nuclear framework of up to $120 billion is non-binding and subject to final negotiations, so the Westinghouse construction scope, upfront payment, and fuel work described in the release are not contracted revenue.",
+      "severity": "medium",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1937926/000117184326006315/exh_991.htm",
+      "published_date": "2026-09-30"
     }
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Not a cash offering. The December 1, 2026 reorganization left 723,796,475 Brookfield Corporation Ltd. Class A shares issuable on exchange of Brookfield Canada Corporation exchangeable shares elected by certain Canadian holders instead of receiving Class A shares directly; 1,759,584,563 Class A shares were outstanding excluding those exchangeables. One Brookfield Corporation or Brookfield Wealth Solutions share was exchanged for one new share.",
+      "description": "Not a cash offering. The December 1, 2026 reorganization left 723,796,475 Brookfield Corporation Ltd. Class A shares issuable on exchange of Brookfield Canada Corporation exchangeable shares elected by certain Canadian holders; 1,759,584,563 Class A shares were outstanding excluding those exchangeables. One Brookfield Corporation or Brookfield Wealth Solutions share was exchanged for one new share.",
       "date": "2026-12-01",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2161815/000110465926133401/tm2630629d1_8k12b.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "On December 1, 2026, Brookfield Corporation Ltd. became the NYSE/TSX successor issuer under the symbol BN. Operating figures above are from Brookfield Corporation's quarter ended September 30, 2026. The $889 million gross repurchase figure is in the November 12 earnings exhibit; the interim report's $799 million figure is repurchases net of issuances, so the two numbers are not the same measure. No cash ATM, secondary offering, or going-concern language was found. The three-for-two split was completed on October 9, 2025, outside this 12-month window, and per-share figures in the filings are presented as adjusted for it. A later announcement that the infrastructure flagship first close had occurred was not found. The December 31, 2026 dividend was declared by the predecessor on November 12, 2026; the successor's 6-K reviewed here does not restate that declaration."
+  "notes": "On December 1, 2026 Brookfield Corporation Ltd. became the successor issuer, and on December 3, 2026 it said Class A shares would trade as BN. Operating figures above are from Brookfield Corporation's quarter ended September 30, 2026. The earnings release rounds fee-bearing capital to $682 billion and describes almost $900 million of year-to-date gross repurchases; the interim report's quarter-end fee-bearing capital is $681,800 million and its $799 million figure is repurchases net of issuances. The 5.3 million square feet of leasing is in the earnings exhibit. Real-estate property-specific borrowings of $62,779 million at a 6.1% average rate and a three-year average term are in the interim report and are cited on the related risk, not in the leasing finding. No cash ATM, secondary offering, or going-concern language was found in the filings reviewed. The three-for-two split was completed on October 9, 2025, outside this 12-month window, and per-share figures in the interim report are presented as adjusted for it. A later announcement that the infrastructure flagship first close had occurred was not found. The December 31, 2026 distribution was declared by the predecessor on November 12, 2026. Oaktree purchase accounting is provisional. The property-and-casualty combined ratio of 99.6% for the quarter is in the same earnings exhibit and was not given a separate finding."
 }

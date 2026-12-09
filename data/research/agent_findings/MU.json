@@ -1,43 +1,43 @@
 {
   "ticker": "MU",
   "company": "Micron Technology, Inc.",
-  "researched_at": "2026-12-02T04:14:02Z",
+  "researched_at": "2026-12-09T12:58:21Z",
   "agent_id": "research-agent-d",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For fiscal 2026, ended September 3, 2026, Micron reported revenue of $133.188 billion versus $37.378 billion in fiscal 2025, GAAP net income of $84.969 billion, or $74.33 per diluted share, and GAAP gross margin of 80.7%.",
+      "claim": "For fiscal 2026, ended September 3, 2026, Micron reported revenue of $133.19 billion versus $37.38 billion in fiscal 2025, GAAP net income of $84.97 billion, or $74.33 per diluted share, and GAAP gross margin of 80.7% of revenue.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
-      "source_title": "Micron reports record fiscal Q4 and full-year 2026 results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "source_title": "Micron Exhibit 99.1, fiscal fourth-quarter and full-year 2026 earnings release",
       "published_date": "2026-09-30"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Fiscal fourth-quarter 2026 revenue was $54.229 billion, GAAP gross margin was 86.8%, GAAP diluted EPS was $32.87, and non-GAAP diluted EPS was $33.42, compared with year-earlier revenue of $11.315 billion and GAAP gross margin of 44.7%.",
+      "claim": "Fiscal fourth-quarter 2026 revenue was $54.23 billion versus $41.46 billion in the prior quarter and $11.32 billion a year earlier, GAAP gross margin was 86.8% of revenue versus 44.7% a year earlier, GAAP diluted EPS was $32.87, and non-GAAP diluted EPS was $33.42.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
-      "source_title": "Micron reports record fiscal Q4 and full-year 2026 results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "source_title": "Micron Exhibit 99.1, fiscal fourth-quarter and full-year 2026 earnings release",
       "published_date": "2026-09-30"
     },
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "Micron guided fiscal first-quarter 2027 revenue to $61.5 billion plus or minus $1.5 billion, GAAP gross margin to about 85.95%, non-GAAP gross margin to about 86.25%, and non-GAAP diluted EPS to $38.15 plus or minus $1.00.",
+      "claim": "Micron guided fiscal first-quarter 2027 revenue to $61.5 billion plus or minus $1.5 billion, GAAP gross margin to about 85.95%, non-GAAP gross margin to about 86.25%, GAAP diluted EPS to $37.84 plus or minus $1.00, and non-GAAP diluted EPS to $38.15 plus or minus $1.00.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
-      "source_title": "Micron reports record fiscal Q4 and full-year 2026 results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "source_title": "Micron Exhibit 99.1, fiscal fourth-quarter and full-year 2026 earnings release",
       "published_date": "2026-09-30"
     },
     {
       "dimension": "technological",
       "topic": "product",
-      "claim": "Fiscal 2026 DRAM revenue was $100.679 billion and NAND revenue was $31.785 billion, compared with $28.578 billion and $8.503 billion in fiscal 2025.",
+      "claim": "The fiscal 2026 10-K reports DRAM revenue of $100,679 million and NAND revenue of $31,785 million, compared with $28,578 million and $8,503 million in fiscal 2025, and total revenue of $133,188 million.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
@@ -57,7 +57,7 @@
     {
       "dimension": "economic",
       "topic": "backlog",
-      "claim": "Remaining performance obligations were about $134 billion at September 3, 2026, of which $13 billion was recorded as contract liabilities, about one-fourth is expected to be recognized over the next twelve months, and the balance is expected within five years; a year earlier remaining performance obligations were not material.",
+      "claim": "Remaining performance obligations were about $134 billion at September 3, 2026, of which $13 billion was recorded as contract liabilities, about one-fourth is expected to be recognized over the next twelve months, and the balance is expected to be fully recognized within five years; a year earlier remaining performance obligations were not material.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
@@ -77,7 +77,7 @@
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "Cash and marketable investments were $73.45 billion at September 3, 2026, versus $11.94 billion a year earlier, debt carrying value was $5.18 billion, $2.00 billion remained undrawn on the revolving credit facility, and fiscal 2026 financing cash flows included $10.04 billion of debt repayments.",
+      "claim": "Cash and marketable investments were $73.45 billion at September 3, 2026, versus $11.94 billion a year earlier, debt carrying value was $5.18 billion, $2.00 billion remained available under the revolving credit facility, and fiscal 2026 financing cash flows included $10.04 billion of debt repayments, a $650 million repurchase of 2.5 million shares, $1.13 billion of withholding repurchases, and $610 million of dividends.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
@@ -97,7 +97,7 @@
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "In fiscal 2026, over half of revenue came from the top ten customers and about 60% of revenue came from the data center end market.",
+      "claim": "In 2026, over half of Micron's total revenue came from its top ten customers, and about 60% of total revenue was concentrated in the data center end market.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
@@ -117,7 +117,7 @@
     {
       "dimension": "political",
       "topic": "policy",
-      "claim": "China's Cyberspace Administration decided in May 2023 that critical information infrastructure operators in China may not purchase Micron products, and the fiscal 2026 10-K says that decision has adversely affected Micron's ability to compete and has impacted revenue with companies headquartered in mainland China and Hong Kong.",
+      "claim": "China's Cyberspace Administration decided in May 2023 that critical information infrastructure operators in China may not purchase Micron products, and the fiscal 2026 10-K says that decision has impacted revenue with companies headquartered in mainland China and Hong Kong, including direct sales and sales through distributors.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
@@ -127,9 +127,19 @@
     {
       "dimension": "political",
       "topic": "capacity",
-      "claim": "Micron has CHIPS Act direct-funding agreements for up to $6.4 billion and receives a 35% investment tax credit on qualified U.S. semiconductor investments, but the awards are conditional and subject to reduction, termination, or clawback; it guides property and equipment spending, net of government incentives, to about $11.5 billion in fiscal first-quarter 2027 and about $25 billion in the first half, with a higher amount in the second half.",
+      "claim": "Micron has CHIPS Act direct-funding agreements for up to $6.4 billion, including up to $6.1 billion for Idaho and New York and up to $275 million for Manassas, Virginia, and receives a 35% investment tax credit on qualified U.S. semiconductor investments, but the awards can be reduced, terminated, or clawed back; it guides property and equipment spending, net of government incentives, to about $11.5 billion in the first quarter of 2027, about $25 billion in the first six months, and a higher amount in the second half.",
       "evidence_type": "verified",
       "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "source_title": "Micron Technology Form 10-K for the year ended September 3, 2026",
+      "published_date": "2026-10-09"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "Micron projects first DRAM wafer output from the Boise fab in mid-calendar 2027, initial wafer output from a second Idaho fab by late calendar 2028, initial wafer output from the first Clay, New York fab in calendar 2030, and the start of expanded HBM advanced-packaging capacity in Singapore in early calendar 2027.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "source_title": "Micron Technology Form 10-K for the year ended September 3, 2026",
       "published_date": "2026-10-09"
@@ -150,14 +160,14 @@
       "claim": "Micron's fiscal fourth-quarter and full-year GAAP-to-non-GAAP reconciliation includes a $500 million patent license charge.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
-      "source_title": "Micron reports record fiscal Q4 and full-year 2026 results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "source_title": "Micron Exhibit 99.1, fiscal fourth-quarter and full-year 2026 earnings release",
       "published_date": "2026-09-30"
     },
     {
       "dimension": "economic",
       "topic": "governance",
-      "claim": "On October 8, 2026 the board raised the share-repurchase authorization to $35.16 billion, with repurchases to be made from December 9, 2026, but CHIPS Act funding agreements limit buybacks, and in fiscal 2026 Micron spent $650 million under the repurchase program plus $1.13 billion withholding shares for employee-equity taxes.",
+      "claim": "On October 8, 2026 the board raised the discretionary share-repurchase authorization to $35.16 billion, with repurchases to be made from December 9, 2026, while the CHIPS Act funding agreements, after the first two years following the December 9, 2024 Idaho and New York award date, subject buybacks to financial and other conditions including free-cash-flow limits.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
@@ -167,7 +177,7 @@
     {
       "dimension": "environmental",
       "topic": "supply",
-      "claim": "The 10-K says China is a predominant producer of rare earths and other materials used in manufacturing, has already restricted exports of some of those materials, and that a tighter supply could restrict Micron's ability to make certain products; it also says fabrication depends on uninterrupted power, gas, and water.",
+      "claim": "The 10-K says China is a predominant producer of rare earths and other materials used in manufacturing, has already restricted exports of some of those materials, and that a tighter supply could restrict Micron's ability to make certain products.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
@@ -177,19 +187,31 @@
   ],
   "upcoming_catalysts": [
     {
-      "event": "Discretionary share repurchases under the increased $35.16 billion authorization may begin, subject to CHIPS Act funding restrictions",
+      "event": "Fiscal first-quarter 2027 earnings conference call, which Micron scheduled for Thursday, December 17, 2026, at 2:30 p.m. Mountain time.",
+      "expected_date": "2026-12-17",
+      "date_confidence": "confirmed",
+      "source_url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx"
+    },
+    {
+      "event": "Discretionary share repurchases under the increased $35.16 billion authorization may begin, subject to the CHIPS Act funding restrictions described in the fiscal 2026 10-K.",
       "expected_date": "2026-12-09",
       "date_confidence": "confirmed",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
     },
     {
-      "event": "First DRAM wafer output from the Boise, Idaho fab, which Micron projects for mid-calendar 2027",
+      "event": "Annual shareholders meeting, which Micron said is expected to be held on January 14, 2027, when director Linnie M. Haynesworth is expected to retire and the board would have eight directors.",
+      "expected_date": "2027-01-14",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_ex99-1.htm"
+    },
+    {
+      "event": "First DRAM wafer output from the Boise, Idaho fab, which Micron projects for mid-calendar 2027.",
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
     },
     {
-      "event": "Volume ramp of HBM4E, which Micron expects in calendar 2027",
+      "event": "Volume ramp of HBM4E, which Micron expects in calendar 2027, and the start of expanded Singapore HBM advanced-packaging capacity, which it expects in early calendar 2027.",
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
@@ -198,11 +220,11 @@
   "policy_links": [
     {
       "country": "United States",
-      "policy": "CHIPS and Science Act direct funding and the 35% advanced-manufacturing investment tax credit",
+      "policy": "CHIPS and Science Act direct funding of up to $6.4 billion and the 35% advanced-manufacturing investment tax credit",
       "stage": "funded",
       "industry": "semiconductor memory manufacturing",
       "bottleneck": "U.S. leading-edge DRAM wafer capacity",
-      "revenue_mechanism": "Direct funding of up to $6.4 billion and a 35% credit reduce the cost of Idaho, New York, and Virginia fabs that are intended to produce DRAM Micron sells, but the 10-K treats the awards as conditional capital incentives rather than customer orders.",
+      "revenue_mechanism": "Direct funding of up to $6.1 billion for Idaho and New York fabs and up to $275 million for Manassas, plus a 35% credit, reduce the cost of capacity that is intended to produce DRAM Micron sells, but the 10-K treats the awards as conditional capital incentives rather than customer orders.",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "published_date": "2026-10-09"
@@ -228,17 +250,28 @@
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "published_date": "2026-10-09"
+    },
+    {
+      "country": "Singapore",
+      "policy": "Singapore government support for manufacturing expansion and R&D, finalized in November 2025 and April 2026",
+      "stage": "funded",
+      "industry": "semiconductor memory manufacturing",
+      "bottleneck": "HBM advanced packaging and NAND cleanroom capacity",
+      "revenue_mechanism": "The arrangements reimburse qualified capital spending and labor costs. The 10-K does not state a dollar amount or tie the incentives to a customer order, and it says they can be reduced, recaptured, or terminated.",
+      "evidence_of_company_revenue": false,
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "published_date": "2026-10-09"
     }
   ],
   "key_risks": [
     {
-      "risk": "A majority of fiscal 2026 DRAM output came from Taiwan fabs, so a political or physical disruption there would hit the product line that produced $100.679 billion of revenue.",
+      "risk": "A majority of fiscal 2026 DRAM output came from Taiwan fabs, so a political or physical disruption there would hit the product line that produced $100,679 million of revenue.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "published_date": "2026-10-09"
     },
     {
-      "risk": "About 60% of fiscal 2026 revenue was data-center end demand and more than half came from ten customers, while memory pricing has historically reversed when supply catches demand.",
+      "risk": "About 60% of fiscal 2026 revenue was data-center end demand and more than half came from ten customers, while the 10-K says added industry capacity could create DRAM and NAND oversupply and lower prices if demand does not stay strong.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "published_date": "2026-10-09"
@@ -250,13 +283,13 @@
       "published_date": "2026-10-09"
     },
     {
-      "risk": "CHIPS Act awards of up to $6.4 billion are conditional and can be reduced, terminated, or clawed back, while net capital spending is guided to about $25 billion in the first half of fiscal 2027 and higher after that.",
+      "risk": "CHIPS Act awards of up to $6.4 billion can be reduced, terminated, or clawed back, while net capital spending is guided to about $25 billion in the first half of 2027 and higher after that.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "published_date": "2026-10-09"
     },
     {
-      "risk": "The May 2023 CAC restriction still limits sales to Chinese critical-information-infrastructure customers and affected mainland China and Hong Kong revenue.",
+      "risk": "The May 2023 CAC restriction still limits sales to Chinese critical-information-infrastructure customers and has reduced mainland China and Hong Kong revenue.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
       "published_date": "2026-10-09"
@@ -264,5 +297,5 @@
   ],
   "dilution_events_last_12m": [],
   "going_concern_warning": false,
-  "notes": "No public equity offering, ATM, or convertible issuance was found in the fiscal 2026 10-K or the September 30, 2026 earnings release. Issued shares rose from 1,266 million to 1,277 million, consistent with employee equity rather than a financing. Fiscal 2026 cash returns were a $650 million repurchase-program purchase, $1.13 billion of tax-withholding repurchases, and $610 million of dividends. PricewaterhouseCoopers reported effective internal control over financial reporting as of September 3, 2026, and the 10-K does not contain a going-concern warning. The first-quarter 2027 earnings date was not stated in the sources used. The $500 million patent license charge is identified only as a reconciling item in the earnings release, which does not name the counterparty."
+  "notes": "No public equity offering, ATM, or convertible issuance was found in the fiscal 2026 10-K or the September 30, 2026 earnings release. Issued shares rose from 1,266 million to 1,277 million, which is consistent with employee equity rather than a financing. PricewaterhouseCoopers reported effective internal control over financial reporting as of September 3, 2026, and a search of the 10-K did not find going-concern or substantial-doubt language. The $500 million patent license charge is identified in the earnings-release reconciliation; the 10-K does not name the counterparty in the passage reviewed. The press release rounds full-year revenue to $133.19 billion; the 10-K states $133,188 million. Fiscal first-quarter 2027 results had not been released as of December 9, 2026; the company has scheduled the call for December 17, 2026. Boise wafer output, HBM4E volume, and Singapore packaging are company timing ranges, not single calendar days, so those catalyst dates are left null. The January 14, 2027 meeting date is the date the November 5, 2026 release says is expected, not a mailed proxy date."
 }

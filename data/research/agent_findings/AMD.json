@@ -1,7 +1,7 @@
 {
   "ticker": "AMD",
   "company": "Advanced Micro Devices, Inc.",
-  "researched_at": "2026-12-02T04:15:00Z",
+  "researched_at": "2026-12-09T12:54:30Z",
   "agent_id": "research-agent-c",
   "findings": [
     {
@@ -17,7 +17,7 @@
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Data Center revenue was a record $8.546 billion, up 97% year over year, with segment operating income of $2.882 billion. Client revenue was $2.949 billion, up 7%, and Embedded revenue was $1.109 billion, up 29%, led by aerospace and defense, automotive, communications and industrial markets.",
+      "claim": "Data Center revenue was a record $8.546 billion, up 97% year over year, with segment operating income of $2.882 billion. Client revenue was $2.949 billion, up 7%, and Embedded revenue was $1.109 billion, up 29%.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
@@ -65,24 +65,14 @@
       "published_date": "2026-11-23"
     },
     {
-      "dimension": "political",
-      "topic": "contract",
-      "claim": "The EuroHPC Joint Undertaking selected AMD Instinct MI430X GPUs and 6th Gen EPYC processors to power the LUMI-AI supercomputer.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
-      "source_title": "AMD Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
-      "published_date": "2026-11-03"
-    },
-    {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Gaming revenue was $773 million, down 40% year over year because of lower semi-custom and graphics revenue, and Client and Gaming segment operating income was $573 million versus $867 million a year earlier.",
+      "claim": "Gaming revenue was $773 million in the quarter ended September 26, 2026, down 40% from $1.298 billion a year earlier, and Client and Gaming operating income was $573 million versus $867 million a year earlier.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
-      "source_title": "AMD Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
-      "published_date": "2026-11-03"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+      "source_title": "Advanced Micro Devices, Inc. Form 10-Q for the quarter ended September 26, 2026",
+      "published_date": "2026-11-04"
     },
     {
       "dimension": "economic",
@@ -97,7 +87,7 @@
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "AMD issued warrants in October 2025 and February 2026 to two customers, each for up to 160 million shares at an exercise price of $0.01. At September 26, 2026 none had vested or been exercised, the warrant liability was $1.2 billion, the quarter included a $1.2 billion non-cash remeasurement charge, and $4.5 billion of unrecognized grant-date fair value remains to be recorded as a reduction of revenue as qualifying sales occur.",
+      "claim": "AMD issued warrants in October 2025 and February 2026 to two customers, each for up to 160 million shares at an exercise price of $0.01. At September 26, 2026 none had vested or been exercised, the warrant liability was $1.2 billion, the quarter included a $1.1 billion non-cash remeasurement loss, and $4.5 billion of unrecognized grant-date fair value remains to be recorded as a reduction of revenue as qualifying sales occur.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
@@ -111,18 +101,18 @@
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
-      "source_title": "AMD Form S-3ASR resale prospectus filed November 23, 2026",
+      "source_title": "AMD Form S-3 resale prospectus filed November 23, 2026",
       "published_date": "2026-11-23"
     },
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "AMD closed the World Labs acquisition on November 13, 2026 and issued 14,978,322 shares of common stock for a purchase price of approximately $8.2 billion that had been set off a 10-day volume-weighted average price.",
+      "claim": "AMD closed the World Labs acquisition on November 13, 2026 and the November 23, 2026 resale prospectus registers 14,978,322 shares issued as consideration for that acquisition.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
-      "source_title": "AMD Form 8-K/A reporting World Labs share issuance",
-      "published_date": "2026-11-16"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
+      "source_title": "AMD Form S-3 resale prospectus filed November 23, 2026",
+      "published_date": "2026-11-23"
     },
     {
       "dimension": "economic",
@@ -131,28 +121,28 @@
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm",
-      "source_title": "AMD Form S-3ASR resale prospectus filed November 23, 2026",
+      "source_title": "AMD Form S-3 resale prospectus filed November 23, 2026",
       "published_date": "2026-11-23"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "On August 17, 2026, AMD issued $4.75 billion aggregate principal of senior notes. At September 26, 2026, total debt principal was $7.125 billion after repayment of the $875 million 4.212% notes that matured in September 2026. The $5.0 billion revolving credit facility had no outstanding balance, and no commercial paper was outstanding under the $5.5 billion program.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
-      "source_title": "Advanced Micro Devices, Inc. Form 10-Q for the quarter ended September 26, 2026",
-      "published_date": "2026-11-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "At September 26, 2026, AMD held $7.404 billion of cash and cash equivalents and $8.372 billion of short-term investments, or $15.776 billion combined, against total debt of $7.079 billion.",
+      "claim": "At September 26, 2026, AMD held $7.404 billion of cash and cash equivalents and $8.372 billion of short-term investments, against total debt of $7.079 billion.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
       "source_title": "AMD Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
       "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "On August 17, 2026, AMD issued $4.75 billion aggregate principal of senior notes. At September 26, 2026, total debt principal was $7.125 billion, the 4.212% notes due 2026 that had been $875 million at the prior year-end were at zero, the $5.0 billion revolving credit facility had no outstanding balance, and no commercial paper was outstanding under the $5.5 billion program.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+      "source_title": "Advanced Micro Devices, Inc. Form 10-Q for the quarter ended September 26, 2026",
+      "published_date": "2026-11-04"
     },
     {
       "dimension": "economic",
@@ -197,12 +187,22 @@
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Nine-month 2026 revenue was $35.166 billion versus $24.369 billion a year earlier, and free cash flow for the nine months was $4.678 billion, even though third-quarter free cash flow fell to $554 million as inventory and receivables absorbed cash.",
+      "claim": "Nine-month 2026 revenue was $35.166 billion versus $24.369 billion a year earlier, and free cash flow for the nine months was $4.678 billion, even though third-quarter free cash flow was $554 million.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
       "source_title": "AMD Reports Third Quarter 2026 Financial Results (8-K Exhibit 99.1)",
       "published_date": "2026-11-03"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "As of September 26, 2026, AMD had commitments to make equity investments of up to $5.1 billion, primarily in privately held companies, expected to be made through fiscal 2028, and in October 2026 it invested $1.0 billion in an equity offering of a public company.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+      "source_title": "Advanced Micro Devices, Inc. Form 10-Q for the quarter ended September 26, 2026",
+      "published_date": "2026-11-04"
     }
   ],
   "upcoming_catalysts": [
@@ -213,7 +213,13 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm"
     },
     {
-      "event": "Prepared remarks said fourth-quarter Data Center revenue should rise about 50% sequentially and Client and Gaming should decline more than 20% sequentially",
+      "event": "Fiscal year 2026 ends December 26, 2026",
+      "expected_date": "2026-12-26",
+      "date_confidence": "confirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
+    },
+    {
+      "event": "Management outlook for 2027 revenue growth of more than 80%, with Data Center above 80% of revenue and server revenue doubling year over year",
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf"
@@ -225,10 +231,10 @@
       "source_url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf"
     },
     {
-      "event": "Management outlook for 2027 revenue growth of more than 80%, with Data Center above 80% of revenue and server revenue doubling year over year",
+      "event": "Data-center leases not yet commenced, with $13.3 billion of future payments, are expected to begin in the second quarter of fiscal 2027",
       "expected_date": null,
       "date_confidence": "company_guided",
-      "source_url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm"
     }
   ],
   "policy_links": [
@@ -245,19 +251,19 @@
     },
     {
       "country": "European Union",
-      "policy": "EuroHPC Joint Undertaking selection of AMD for the LUMI-AI supercomputer",
+      "policy": "EuroHPC Joint Undertaking selection of AMD Instinct MI430X GPUs and 6th Gen EPYC processors for the LUMI-AI supercomputer",
       "stage": "funded",
       "industry": "high-performance computing",
-      "bottleneck": "Deployment of the selected GPUs and CPUs into the LUMI-AI system",
-      "revenue_mechanism": "EuroHPC selected AMD Instinct MI430X GPUs and 6th Gen EPYC processors to power LUMI-AI. The earnings release states the selection and does not report a recognized revenue amount for it.",
+      "bottleneck": "Deployment of the selected GPUs and CPUs into LUMI-AI, planned for the second half of 2027",
+      "revenue_mechanism": "EuroHPC selected AMD Instinct MI430X GPUs and 6th Gen EPYC processors to power LUMI-AI. The prepared remarks state the selection and do not report a recognized revenue amount.",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+      "source_url": "https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf",
       "published_date": "2026-11-03"
     }
   ],
   "key_risks": [
     {
-      "risk": "Customer warrants cover up to 320 million shares at $0.01. None had vested as of September 26, 2026, but $4.5 billion of grant-date value is still to be booked against future revenue and the quarter already took a $1.2 billion non-cash warrant-liability charge.",
+      "risk": "Customer warrants cover up to 320 million shares at $0.01. None had vested as of September 26, 2026, but $4.5 billion of grant-date value is still to be booked against future revenue and the quarter already took a $1.1 billion non-cash warrant-liability loss.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
       "published_date": "2026-11-04"
@@ -275,7 +281,7 @@
       "published_date": "2026-11-04"
     },
     {
-      "risk": "Guarantees of partner data-center leases and debt had $8.5 billion of maximum potential payments, and data-center leases not yet commenced had $13.3 billion of future payments. No amounts had been paid and fair value was not material, so this is contingent exposure rather than a current solvency problem. The 10-Q reports cash, cash equivalents and short-term investments of $15.8 billion.",
+      "risk": "Guarantees of partner data-center leases and debt had $8.5 billion of maximum potential payments, and data-center leases not yet commenced had $13.3 billion of future payments. No amounts had been paid and the fair value of the guarantees was not material. The earnings release reports cash, cash equivalents and short-term investments of $15.776 billion.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
       "published_date": "2026-11-04"
@@ -299,9 +305,9 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
     },
     {
-      "description": "World Labs acquisition closed November 13, 2026. AMD issued 14,978,322 common shares for a purchase price of approximately $8.2 billion.",
+      "description": "World Labs acquisition closed November 13, 2026. The November 23, 2026 prospectus registers 14,978,322 common shares issued as consideration.",
       "date": "2026-11-13",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526472370/d171551ds3asr.htm"
     },
     {
       "description": "Taalas acquisition closed November 17, 2026. AMD issued 16,627 common shares and a subsidiary issued exchangeable preferred shares convertible into 466,267 common shares. Up to 568,128 contingent common shares and 904,980 contingent underlying shares may still be issued.",
@@ -310,5 +316,5 @@
     }
   ],
   "going_concern_warning": false,
-  "notes": "No going-concern language was found in the November 4, 2026 10-Q. Cash, cash equivalents and short-term investments were $15.776 billion, above $7.125 billion of debt principal. The OpenAI warrant was issued October 5, 2025, which is outside the strict 12-month window ending December 2, 2026, but it remains outstanding and was registered for resale on November 23, 2026, so it is described in the findings and in the registration event rather than as a separate issuance inside the window. The 10-Q valued the Taalas agreement at approximately $2.9 billion in cash and stock, including contingent consideration of up to approximately $1.4 billion; the November 23 prospectus confirms the close and the share counts but was not used for that dollar figure. The 10-Q also disclosed equity-investment commitments of up to $5.1 billion through fiscal 2028 and a $1.0 billion investment in a public-company equity offering in October 2026. World Labs and Taalas both closed in November, after the 10-Q said they were expected to close by the end of 2026. Customer warrants were excluded from diluted shares and none had vested as of September 26, 2026. The November 18, 2026 bylaw amendment 8-K did not change the share count."
+  "notes": "No going-concern phrase was found in the November 4, 2026 10-Q. The 10-Q says cash, cash equivalents, short-term investments, operating cash flow, the revolving credit facility and the commercial paper program are expected to fund operations, capital expenditures, commitments and strategic activities over the next 12 months. Cash, cash equivalents and short-term investments were $15.776 billion, above $7.125 billion of debt principal and $7.079 billion of debt carrying value. The earnings-release reconciliation shows the warrant remeasurement at $1,097 million; the 10-Q narrative rounds that loss to $1.1 billion and the liability to $1.2 billion. The OpenAI warrant was issued October 5, 2025, which is outside a strict 12-month window ending December 9, 2026, but it remains outstanding and was registered for resale on November 23, 2026, so it is described with the registration rather than as a new issuance inside the window. The 10-Q valued the pending World Labs agreement at approximately $8.2 billion and the pending Taalas agreement at approximately $2.9 billion including up to approximately $1.4 billion of contingent consideration; the November 23 prospectus confirms both closes and the share counts but was not used as the source of those dollar figures. The 10-Q states that the fiscal year ends December 26, 2026. The earnings release does not give a results-announcement date, so the revenue-guidance catalyst has no expected date. The 10-Q says there were no material legal proceedings in the quarter. Customer warrants were excluded from diluted shares and none had vested as of September 26, 2026. The public company in which AMD invested $1.0 billion in October 2026 is not named in the 10-Q."
 }
