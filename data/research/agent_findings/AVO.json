@@ -1,55 +1,45 @@
 {
   "ticker": "AVO",
   "company": "Mission Produce, Inc.",
-  "researched_at": "2026-12-02T04:14:00Z",
+  "researched_at": "2026-12-09T12:55:21Z",
   "agent_id": "research-agent-b",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Fiscal third-quarter 2026 revenue rose 26% to $450.0 million, driven by a 38% increase in avocado volume sold that was partly offset by a 9% decline in per-unit avocado prices, with volume lifted by the Calavo acquisition and higher Mexican yields.",
+      "claim": "For the fiscal third quarter ended July 31, 2026, Mission Produce reported total revenue of $450.0 million, up 26% from $357.7 million, as avocado volume sold rose 38% to 252.7 million pounds while the average sales price fell 9% to $1.58 per pound from $1.74.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://investors.missionproduce.com/news-releases/news-release-details/mission-producer-announces-fiscal-2026-third-quarter-financial/",
-      "source_title": "Mission Produce Announces Fiscal 2026 Third Quarter Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
+      "source_title": "Mission Produce fiscal 2026 third-quarter earnings release, Exhibit 99.1",
       "published_date": "2026-09-08"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Mission Produce reported a fiscal third-quarter net loss attributable to the company of $6.5 million, or $0.08 per diluted share, versus net income of $14.7 million, or $0.21, a year earlier, including $25.4 million of pre-tax Calavo acquisition costs, while adjusted EBITDA was $32.4 million versus $32.6 million.",
+      "claim": "The same quarter produced a net loss attributable to Mission Produce of $6.5 million, or $0.08 per diluted share, versus net income of $14.7 million, or $0.21, a year earlier, including $25.4 million of pre-tax Calavo acquisition costs; adjusted net income was $15.0 million, or $0.18 per diluted share, versus $18.2 million, or $0.26, and adjusted EBITDA was $32.4 million versus $32.6 million. Gross profit was $44.7 million versus $45.1 million, and gross margin fell 270 basis points to 9.9% of revenue.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://investors.missionproduce.com/news-releases/news-release-details/mission-producer-announces-fiscal-2026-third-quarter-financial/",
-      "source_title": "Mission Produce Announces Fiscal 2026 Third Quarter Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
+      "source_title": "Mission Produce fiscal 2026 third-quarter earnings release, Exhibit 99.1",
       "published_date": "2026-09-08"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Gross profit fell $0.4 million, or 1%, to $44.7 million in the quarter ended July 31, 2026, and gross margin fell 270 basis points to 9.9% of revenue; International Farming gross profit fell on lower prices from higher global supply, while Marketing and Distribution gross profit was higher because of Calavo and was only partly offset by amortization of assets recognized in the business combination.",
+      "claim": "For the nine months ended July 31, 2026, net sales fell to $1,019.5 million from $1,072.2 million, the company recorded an operating loss of $4.0 million and a net loss attributable to Mission Produce of $14.4 million, versus operating income of $37.2 million and net income of $21.7 million a year earlier, and the average avocado sales price fell to $1.38 per pound from $1.83 even as pounds sold rose to 625.7 million from 509.8 million.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
-      "source_title": "Mission Produce, Inc. Form 10-Q for the quarter ended July 31, 2026",
-      "published_date": "2026-09-08"
-    },
-    {
-      "dimension": "economic",
-      "topic": "earnings",
-      "claim": "For the nine months ended July 31, 2026, net sales fell to $1,019.5 million from $1,072.2 million and the company swung to an operating loss of $4.0 million and a net loss attributable to Mission Produce of $14.4 million, from operating income of $37.2 million and net income of $21.7 million, with Marketing and Distribution per-unit avocado prices down 25% and volume up 23%.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
-      "source_title": "Mission Produce, Inc. Form 10-Q for the quarter ended July 31, 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
+      "source_title": "Mission Produce fiscal 2026 third-quarter earnings release, Exhibit 99.1",
       "published_date": "2026-09-08"
     },
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "On May 28, 2026 Mission Produce acquired Calavo Growers for preliminary consideration of about $466 million, consisting of 17,530,762 shares and about $269 million of cash, and the new Prepared Foods segment contributed $15.5 million of third-party sales and a $4.1 million operating loss in the fiscal third quarter, including amortization of inventory assets recognized in the combination.",
+      "claim": "Mission completed the Calavo Growers acquisition on May 28, 2026 for preliminary consideration of about $466 million, consisting of 17,530,762 shares and about $269 million of cash; preliminary goodwill was $228.9 million, and the new Prepared Foods segment contributed $15.5 million of third-quarter sales and a $4.1 million operating loss, including amortization of inventory recognized in the combination.",
       "evidence_type": "verified",
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
       "source_title": "Mission Produce, Inc. Form 10-Q for the quarter ended July 31, 2026",
       "published_date": "2026-09-08"
@@ -57,7 +47,7 @@
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "Common shares issued and outstanding rose to 87,678,404 at July 31, 2026 from 70,569,517 at October 31, 2025, including the 17,530,762 shares issued to Calavo stockholders, and basic weighted-average shares for the quarter rose to 82,847,263 from 70,618,199.",
+      "claim": "Common shares issued and outstanding were 87,678,404 at July 31, 2026 and at September 1, 2026, up from 70,788,984 at the start of the quarter in the equity rollforward, after the 17,530,762 shares issued to Calavo stockholders; basic loss per share for the quarter used 82,847,263 weighted-average shares.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
@@ -67,7 +57,7 @@
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "Long-term debt rose to $402.1 million at July 31, 2026 from $96.0 million at October 31, 2025, comprising a $55.0 million revolver at 5.48%, a $197.5 million Term A-1 loan at 5.48% due April 1, 2031, and a $149.6 million Term A-2 loan at 5.73% due April 1, 2033, against a $550 million Bank of America facility that also limits dividends, investments, and capital expenditures; the company was in compliance with its covenants.",
+      "claim": "Long-term debt was $402.1 million at July 31, 2026 versus $96.0 million at October 31, 2025, comprising a $55.0 million revolver at 5.48% due April 1, 2031, a $197.5 million Term A-1 loan at 5.48% due April 1, 2031, and a $149.6 million Term A-2 loan at 5.73% due April 1, 2033, under a $550 million Bank of America facility of two $350 million term loans in total and a $200 million revolver; the company said it was in compliance with its financial covenants.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
@@ -77,47 +67,67 @@
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "Cash and cash equivalents were $47.1 million at July 31, 2026 versus $64.8 million at October 31, 2025, and operating activities used $25.9 million of cash in the nine months ended July 31, 2026 versus $21.4 million provided a year earlier, including $26.0 million of Calavo transaction and integration costs.",
+      "claim": "Cash and cash equivalents were $47.1 million at July 31, 2026 versus $64.8 million at October 31, 2025, and operating activities used $25.9 million of cash in the nine months ended July 31, 2026 versus $21.4 million provided a year earlier, including $26.0 million of transaction advisory and integration costs.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://investors.missionproduce.com/news-releases/news-release-details/mission-producer-announces-fiscal-2026-third-quarter-financial/",
-      "source_title": "Mission Produce Announces Fiscal 2026 Third Quarter Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
+      "source_title": "Mission Produce fiscal 2026 third-quarter earnings release, Exhibit 99.1",
       "published_date": "2026-09-08"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "The October 8, 2026 investor presentation shows net debt to adjusted EBITDA of 0.5x for fiscal 2024, 0.3x for fiscal 2025, and an unaudited fiscal 2026 estimate of 2.7x that includes pre-acquisition Calavo results, and it says the company is targeting a ratio below 1.5x within two years.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/missionproduce_investord.htm",
+      "source_title": "Mission Produce 2026 Investor Day presentation, Exhibit 99.2",
+      "published_date": "2026-10-08"
     },
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "Management raised its estimated annualized Calavo synergy opportunity to more than $30 million, reaffirmed second-half fiscal 2026 adjusted EBITDA of $84 million to $88 million, and said that implies about $52 million to $55 million of fourth-quarter adjusted EBITDA, with fiscal 2026 capital expenditures expected at about $45 million.",
+      "claim": "On October 8, 2026 Mission raised the annualized Calavo synergy target from at least $25 million to more than $30 million, said it expects only a small contribution in the fiscal fourth quarter and the full run rate within 18 months of the May 28, 2026 closing, and reaffirmed second-half fiscal 2026 adjusted EBITDA of $84 million to $88 million, including $52 million to $55 million in the fourth quarter, plus Peru exportable volume of 120 million to 130 million pounds, of which 67 million to 77 million pounds are expected in the fourth quarter.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://investors.missionproduce.com/news-releases/news-release-details/mission-producer-announces-fiscal-2026-third-quarter-financial/",
-      "source_title": "Mission Produce Announces Fiscal 2026 Third Quarter Financial Results",
-      "published_date": "2026-09-08"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/investordaypr.htm",
+      "source_title": "Mission Produce 2026 Investor Day press release, Exhibit 99.1",
+      "published_date": "2026-10-08"
+    },
+    {
+      "dimension": "technological",
+      "topic": "capacity",
+      "claim": "By the October 8, 2026 investor day Mission said it had pooled Calavo supply, closed the Temecula facility, and announced a future-state U.S. distribution footprint, with U.S. fresh operations in fall 2026 covering network and systems transitions and an ERP launch across six locations, and with Mexico packing and Prepared Foods integration left for 2027.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/missionproduce_investord.htm",
+      "source_title": "Mission Produce 2026 Investor Day presentation, Exhibit 99.2",
+      "published_date": "2026-10-08"
+    },
+    {
+      "dimension": "economic",
+      "topic": "capacity",
+      "claim": "On September 11, 2026 Mission decided to consolidate Swedesboro, New Jersey into one facility, combine its Dallas-area facilities into one facility in Garland, Texas, and close the Calavo facility in Jacksonville, Florida, and it estimated severance of about $1.4 million, accelerated depreciation of about $8.6 million, and asset retirement obligations of about $5.4 million, while saying lease-termination costs and the total cost were not yet estimable.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000119312526393058/d162936d8k.htm",
+      "source_title": "Mission Produce, Inc. Form 8-K dated September 11, 2026",
+      "published_date": "2026-09-11"
     },
     {
       "dimension": "economic",
       "topic": "supply",
-      "claim": "For the fiscal fourth quarter the company expected industry avocado volumes to rise about 10% and exportable production from its owned Peru farms to be 120 million to 130 million pounds versus 105 million pounds in the fiscal 2025 harvest, of which about 53 million pounds had been sold by July 31, 2026, while pricing was expected to be about 10% below the $1.39 per pound average of the year-ago fourth quarter.",
+      "claim": "For the fiscal fourth quarter the September 8, 2026 release expected industry avocado volumes to rise about 10% and pricing to be about 10% below the $1.39 per pound average of the year-ago fourth quarter, and it expected exportable production from owned Peru farms of 120 million to 130 million pounds versus 105 million pounds in the fiscal 2025 harvest, of which about 53 million pounds had been sold by July 31, 2026.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://investors.missionproduce.com/news-releases/news-release-details/mission-producer-announces-fiscal-2026-third-quarter-financial/",
-      "source_title": "Mission Produce Announces Fiscal 2026 Third Quarter Financial Results",
-      "published_date": "2026-09-08"
-    },
-    {
-      "dimension": "economic",
-      "topic": "earnings",
-      "claim": "International Farming segment sales were $45.8 million in the fiscal third quarter versus $49.0 million a year earlier, segment operating income fell to $1.1 million from $6.7 million, and segment adjusted EBITDA fell to $7.6 million from $12.1 million because higher global avocado supply lowered average prices.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://investors.missionproduce.com/news-releases/news-release-details/mission-producer-announces-fiscal-2026-third-quarter-financial/",
-      "source_title": "Mission Produce Announces Fiscal 2026 Third Quarter Financial Results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
+      "source_title": "Mission Produce fiscal 2026 third-quarter earnings release, Exhibit 99.1",
       "published_date": "2026-09-08"
     },
     {
       "dimension": "legal",
-      "topic": "debt",
-      "claim": "Mexico's SAT assessment against Calavo de Mexico for fiscal 2013, including interest, penalties, and inflation adjustments, was about 3.6 billion pesos, or about $207.4 million, at July 31, 2026, plus asserted employee profit-sharing of about $6.8 million; an administrative appeal failed and a nullity claim filed August 20, 2021 remains pending, while the recorded provision for the uncertain tax positions was about $27.1 million.",
+      "topic": "other",
+      "claim": "Mexico's SAT assessment against Calavo de Mexico, including interest, penalties, and inflation adjustments, was about 3.6 billion pesos, or about $207.4 million, at July 31, 2026, while the recorded provision for the uncertain tax positions was about $27.1 million, and Calavo de Mexico had VAT receivables of about $25.7 million whose amount and timing of recovery the company said remain uncertain.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
@@ -127,27 +137,7 @@
     {
       "dimension": "legal",
       "topic": "governance",
-      "claim": "On January 21, 2026 the board adopted a one-year stockholder rights plan, expiring January 21, 2027, that is triggered if a person or group acquires 15% or more of the common stock and that lets holders buy shares at an exercise price of $63.00 per one-hundredth of a preferred share in that event.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
-      "source_title": "Mission Produce, Inc. Form 10-Q for the quarter ended July 31, 2026",
-      "published_date": "2026-09-08"
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "On June 3, 2026 the board authorized repurchases of up to $100 million of common stock over 36 months, replacing a prior program that had about $11.2 million remaining, and the company repurchased $7.2 million in the quarter and $9.4 million in the nine months ended July 31, 2026.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
-      "source_title": "Mission Produce, Inc. Form 10-Q for the quarter ended July 31, 2026",
-      "published_date": "2026-09-08"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "Preliminary Calavo goodwill was $228.9 million and is not expected to be deductible for income tax, and goodwill carrying amounts at both July 31, 2026 and October 31, 2025 were already net of $49.5 million of accumulated impairment losses in the International Farming segment.",
+      "claim": "On January 21, 2026 the board adopted a one-year stockholder rights plan, expiring January 21, 2027 unless earlier redeemed, exchanged, terminated, or extended, that is triggered if a person or group acquires 15% or more of the common stock and that lets holders buy one one-hundredth of a Series A preferred share at an exercise price of $63.00 in that event.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
@@ -157,7 +147,7 @@
     {
       "dimension": "legal",
       "topic": "other",
-      "claim": "The Organic Consumers Association sustainability suit against Mission was dismissed on July 24, 2026 and appealed on August 21, 2026, a related California grower class action was dismissed without leave to amend on June 3, 2026 and appealed, and Calavo wage-and-hour matters had a February 12, 2026 agreement in principle to settle for $610,000 that was fully accrued and still subject to court approval.",
+      "claim": "The Organic Consumers Association sustainability suit was dismissed on July 24, 2026 and appealed on August 21, 2026, a related California grower class action was dismissed without leave to amend on June 3, 2026 and appealed on July 2, 2026, and Calavo wage-and-hour matters had a February 12, 2026 agreement in principle to settle for $610,000 that was fully accrued and still subject to court approval.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
@@ -167,7 +157,47 @@
     {
       "dimension": "political",
       "topic": "policy",
-      "claim": "After the February 20, 2026 Supreme Court ruling striking down certain IEEPA tariffs, Mission submitted or planned to submit about $12.5 million of refund claims in the fiscal third quarter and recognized a portion as received, while the company said the administration had announced new tariffs and that duration, level, and retaliation remained substantially uncertain.",
+      "claim": "The 10-Q says the Supreme Court struck down certain IEEPA tariffs, that Mission submitted or planned to submit about $12.5 million of refund claims in the fiscal third quarter and had received a portion, and that the administration announced new tariffs whose duration, level, and retaliation remained substantially uncertain.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
+      "source_title": "Mission Produce, Inc. Form 10-Q for the quarter ended July 31, 2026",
+      "published_date": "2026-09-08"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "International Farming segment sales were $45.8 million in the fiscal third quarter versus $49.0 million a year earlier, segment operating income fell to $1.1 million from $6.7 million, and segment adjusted EBITDA fell to $7.6 million from $12.1 million because higher global avocado supply lowered average prices. Blueberries third-quarter operating income of $2.4 million was driven primarily by IEEPA tariff refunds, while segment adjusted EBITDA was negative $0.1 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
+      "source_title": "Mission Produce fiscal 2026 third-quarter earnings release, Exhibit 99.1",
+      "published_date": "2026-09-08"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "On June 3, 2026 the board authorized repurchases of up to $100 million of common stock over 36 months, replacing a prior program that had about $11.2 million remaining, and the company repurchased $7.2 million in the quarter and $9.4 million in the nine months ended July 31, 2026. The 10-Q also says cash, expected operating cash flow, and availability under the credit facility should be sufficient for the next 12 months and beyond, and fiscal 2026 capital expenditures are expected to be about $45 million.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
+      "source_title": "Mission Produce, Inc. Form 10-Q for the quarter ended July 31, 2026",
+      "published_date": "2026-09-08"
+    },
+    {
+      "dimension": "legal",
+      "topic": "governance",
+      "claim": "Fourth Sail Capital LP and related reporting persons filed a Schedule 13G reporting shared beneficial ownership of 4,434,647 Mission Produce shares, or 5.05%, with an event date of December 3, 2026 under Rule 13d-1(c). Fourth Sail Long Short LLC accounts for 3,921,477 of those shares and Fourth Sail Discovery LLC for 513,170, so the positions are not additive across the reporting persons.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1803158/000180315826000019/primary_doc.xml",
+      "source_title": "Schedule 13G filed by Fourth Sail Capital LP regarding Mission Produce, Inc.",
+      "published_date": "2026-12-08"
+    },
+    {
+      "dimension": "environmental",
+      "topic": "supply",
+      "claim": "Mission's Form 10-Q risk factors list reliance on primarily one main product and inherent farming risks, including climate change, among the factors that could cause results to differ from forward-looking statements, and the earnings release says International Farming results are concentrated in the Peruvian harvest that typically runs from April through September.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
@@ -177,26 +207,44 @@
   ],
   "upcoming_catalysts": [
     {
-      "event": "Fiscal fourth-quarter 2026 results, which will test the September 8 outlook for about $52 million to $55 million of adjusted EBITDA, roughly 10% higher industry volumes, and pricing about 10% below $1.39 per pound.",
+      "event": "Fiscal fourth-quarter and full-year 2026 results for the year ended October 31, 2026, to be released after the close, with a conference call at 5:00 p.m. Eastern Time.",
       "expected_date": "2026-12-17",
-      "date_confidence": "estimated",
-      "source_url": "https://www.marketbeat.com/stocks/NASDAQ/AVO/"
+      "date_confidence": "confirmed",
+      "source_url": "https://www.globenewswire.com/news-release/2026/12/03/3414654/0/en/mission-produce-to-release-fiscal-fourth-quarter-and-full-year-2026-financial-results-on-thursday-december-17-2026.html"
     },
     {
       "event": "Stockholder rights plan adopted January 21, 2026 expires, unless earlier redeemed, exchanged, terminated, or extended.",
       "expected_date": "2027-01-21",
       "date_confidence": "confirmed",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm"
+    },
+    {
+      "event": "Company target for the full annualized Calavo synergy run rate of more than $30 million, which the October 8, 2026 release says is within 18 months of the May 28, 2026 closing.",
+      "expected_date": "2027-11-28",
+      "date_confidence": "estimated",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/investordaypr.htm"
+    },
+    {
+      "event": "Investor-day target to reduce net leverage by 0.5x by year-end 2027, from the estimated fiscal 2026 net debt to adjusted EBITDA of 2.7x.",
+      "expected_date": "2027-12-31",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/missionproduce_investord.htm"
+    },
+    {
+      "event": "Integration of remaining Calavo operations, including Mexico packing and Prepared Foods, which the investor presentation places in 2027.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/missionproduce_investord.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "Supreme Court invalidation of certain IEEPA tariffs and CBP CAPE refund processing",
+      "policy": "Supreme Court invalidation of certain IEEPA tariffs and CBP refund processing",
       "stage": "implementation",
       "industry": "fresh produce",
-      "bottleneck": "Import duties on blueberries and other produce that the company had already paid",
-      "revenue_mechanism": "Refunds of IEEPA tariffs, primarily in the Blueberries segment, are recognized as allowances against revenue and cost of sales; the company submitted or planned about $12.5 million of claims in the fiscal third quarter.",
+      "bottleneck": "Import duties already paid, primarily on blueberries",
+      "revenue_mechanism": "Refunds of IEEPA tariffs are recognized as allowances against revenue and cost of sales. The company submitted or planned about $12.5 million of claims in the fiscal third quarter and said Blueberries operating income was driven primarily by those refunds.",
       "evidence_of_company_revenue": true,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
       "published_date": "2026-09-08"
@@ -206,40 +254,40 @@
       "policy": "USMCA exemption of compliant goods from the tariff charges that applied to Mexican imports for March 4-6, 2025",
       "stage": "enacted",
       "industry": "avocados",
-      "bottleneck": "Duty treatment of Mexican fruit, which is a principal source of the company's avocado supply",
+      "bottleneck": "Duty treatment of Mexican fruit, a principal source of avocado supply",
       "revenue_mechanism": "The company said the three-day 2025 charges on USMCA-compliant goods could not be passed through in customer prices or supplier costs, and that USMCA-compliant goods were subsequently exempted from those U.S. import tariff charges.",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
       "published_date": "2026-09-08"
     }
   ],
   "key_risks": [
     {
-      "risk": "Debt rose to $402.1 million to fund Calavo while cash was $47.1 million, and a covenant breach could restrict capital uses and accelerate the secured facility.",
+      "risk": "Debt rose to $402.1 million to fund Calavo while cash was $47.1 million, the investor presentation estimates fiscal 2026 net debt to adjusted EBITDA at 2.7x, and a covenant breach could restrict capital uses and accelerate the secured facility.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000046/missionproduce_investord.htm",
+      "published_date": "2026-10-08"
+    },
+    {
+      "risk": "An unresolved Mexican tax assessment of about $207.4 million against Calavo de Mexico far exceeds the $27.1 million provision, and about $25.7 million of related VAT receivables may not be collected in full or on time.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
       "published_date": "2026-09-08"
     },
     {
-      "risk": "An unresolved Mexican tax assessment of about $207.4 million against Calavo de Mexico, plus about $6.8 million of asserted profit-sharing, far exceeds the $27.1 million provision, and $25.7 million of related VAT receivables may not be collected in full or on time.",
+      "risk": "The company discloses reliance on primarily one main product, the nine-month average avocado price fell from $1.83 to $1.38 per pound, and fiscal-third-quarter gross margin fell to 9.9%. The fourth-quarter outlook called for pricing about 10% below $1.39 per pound.",
       "severity": "high",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000042/exh991avoq32026earningsrel.htm",
       "published_date": "2026-09-08"
     },
     {
-      "risk": "The company discloses reliance on primarily one main product, Marketing and Distribution per-unit avocado prices fell 25% over nine months, and fiscal-third-quarter gross margin fell to 9.9%.",
-      "severity": "high",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
-      "published_date": "2026-09-08"
-    },
-    {
-      "risk": "The 10-Q warns that Calavo cost savings and other synergies may not be fully realized or may take longer than expected, $228.9 million of deal goodwill is not tax deductible, and International Farming goodwill already carries $49.5 million of accumulated impairment.",
+      "risk": "The September 11, 2026 facility closures have identified charges of about $1.4 million, $8.6 million, and $5.4 million, but lease-termination costs and the total amount are not yet estimable, and the 10-Q warns that Calavo synergies may not be fully realized or may take longer than expected.",
       "severity": "medium",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
-      "published_date": "2026-09-08"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000119312526393058/d162936d8k.htm",
+      "published_date": "2026-09-11"
     },
     {
-      "risk": "The January 21, 2026 rights plan can dilute a stockholder that crosses a 15% ownership threshold, and it sits on top of the 17,530,762 shares already issued in the Calavo deal.",
+      "risk": "Goodwill from Calavo was a preliminary $228.9 million, and goodwill carrying amounts at both July 31, 2026 and October 31, 2025 were already net of $49.5 million of accumulated impairment in the International Farming segment.",
       "severity": "medium",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm",
       "published_date": "2026-09-08"
@@ -247,11 +295,11 @@
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Issued 17,530,762 common shares plus about $269 million of cash as preliminary consideration of about $466 million to acquire Calavo Growers.",
+      "description": "Issued 17,530,762 common shares plus about $269 million of cash as preliminary consideration of about $466 million to acquire Calavo Growers. Outstanding shares rose to 87,678,404.",
       "date": "2026-05-28",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1802974/000180297426000043/avo-20260731.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "The September 8, 2026 press release says cash paid in the Calavo deal was approximately $267 million; the Form 10-Q says approximately $269 million and total preliminary consideration of approximately $466 million. The 10-Q states that cash, expected operating cash flow, and availability under the credit facility should be sufficient for the next 12 months and beyond, and no going-concern language was found. The Mexican assessment arises from a fiscal 2013 audit, an administrative appeal was lost, and the court case has been pending since 2021. No ATM or convertible issuance was found. The December 17, 2026 earnings date is a MarketBeat estimate, not a company announcement. Blueberries third-quarter operating income of $2.4 million was driven primarily by IEEPA tariff refunds, while segment adjusted EBITDA was negative $0.1 million."
+  "notes": "The September 8, 2026 earnings release says cash paid in the Calavo deal was approximately $267 million; the Form 10-Q says approximately $269 million and total preliminary consideration of approximately $466 million. The 10-Q states that cash, expected operating cash flow, and availability under the credit facility should be sufficient for the next 12 months and beyond, and no going-concern language was found. The $49.5 million International Farming impairment was already accumulated at October 31, 2025. No ATM or convertible issuance was found. The January 21, 2026 rights plan is a contingent dilution mechanism, not a completed issuance. Fourth Sail's 5.05% stake is below the 15% rights-plan trigger. The Schedule 13G XML also prints a 25.25 class percent that equals the sum of the reporting persons' overlapping percentages, so it is not a separate holding. The November 28, 2027 synergy date is 18 months after the May 28, 2026 closing and is an estimate of the company's 'within 18 months' wording. The December 17, 2026 earnings time is the company's December 3, 2026 announcement. The USMCA three-day tariff fact is in the earnings-release footnote; the IEEPA refund amount is in the 10-Q."
 }
