@@ -18,7 +18,7 @@ from .discovery import enrich_and_filter, screen_universe
 from .http import CachedHttp
 from .models import CompanyReport, Status
 from .pipeline import Sources, analyze_universe, load_research
-from .portfolio_risk import assess, propose
+from .portfolio_risk import assess
 from .price_trend import render_trend, update_from_market
 
 log = logging.getLogger(__name__)
@@ -135,9 +135,13 @@ def run_daily(settings: Settings, watchlist: list[str] | None = None, discoverie
     if market.positions:
         from .execution import AutotradeConfig
         cfg = AutotradeConfig.load()
+        from .conversion import active_proposals, annotate_holdings, load_conversion
+        conversion = load_conversion()
+        if conversion:
+            annotate_holdings(market.positions, conversion)
         risk = assess(market.positions, by_t, core_symbol=cfg.reinvest_symbol)
-        proposals = propose(risk, by_t, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol,
-                            max_order_usd=cfg.max_order_usd)
+        proposals = active_proposals(risk, by_t, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol,
+                                     max_order_usd=cfg.max_order_usd, conversion=conversion)
         store.save_proposals(run_id, now.isoformat(), proposals)
         (sdir / "latest_proposals.json").write_text(json.dumps({"run_id": run_id, "created_at": now.isoformat(),
                                                                 "proposals": proposals}, indent=1, default=str))
