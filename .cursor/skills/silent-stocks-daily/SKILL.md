@@ -88,6 +88,7 @@ The morning starts by finishing yesterday's Evaluate, so the lesson is already i
 
 ## 4. Assess — analysis
 1. Run `silent-stocks daily`. It writes `reports/briefs/<date>.md` and `.json`, `data/state/*`, and today's proposals.
+   Check 100 reads public Form 4 filings. A yes requires two or more reporting owners buying in the open market over 180 days. Grants, gifts, option exercises, and Rule 10b5-1 sales do not count.
    The run also writes `data/state/sat_feedback.json`: today's ACH leading hypothesis and red-team result for each
    holding, compared with the previous run, plus monthly-return correlations. A pair above 0.75 is research for the
    next run. It does not create an order by itself.

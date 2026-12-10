@@ -32,6 +32,8 @@ class CompanyContext:
     industries: set[str]
     evidence: dict[str, Evidence] = field(default_factory=dict)
     finding_ev: list[tuple[Evidence, dict]] = field(default_factory=list)
+    insider_trades: list[dict] = field(default_factory=list)
+    insider_loaded: bool = False
 
     def add(self, ev: Evidence) -> Evidence:
         self.evidence.setdefault(ev.id, ev)
@@ -75,7 +77,7 @@ class SliceView:
         if s == "contracts":
             return [e for e in c.evidence.values() if e.provider == "usaspending"]
         if s in ("filings", "risks"):
-            return [e for e in c.evidence.values() if e.provider in ("sec-edgar-fts", "sec-submissions")]
+            return [e for e in c.evidence.values() if e.provider in ("sec-edgar-fts", "sec-submissions", "sec-form4")]
         if s in ("market", "valuation"):
             return [e for e in c.evidence.values() if e.provider in ("robinhood-mcp", "valuation-engine")]
         return []
@@ -159,6 +161,10 @@ class SliceView:
     def filings(self) -> list[dict]:
         self._need("filings")
         return list(self._ctx.filings)
+
+    def insider_trades(self) -> tuple[bool, list[dict]]:
+        self._need("filings")
+        return self._ctx.insider_loaded, list(self._ctx.insider_trades)
 
     def filing_search(self, key: str) -> dict | None:
         if "filings" not in self._inputs and "risks" not in self._inputs:
