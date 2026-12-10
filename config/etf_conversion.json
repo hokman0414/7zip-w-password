@@ -1,5 +1,6 @@
 {
   "enabled": true,
+  "buys": false,
   "keep": ["LLY", "MU"],
   "targets": [
     {"symbol": "VTI", "weight": 0.35, "asset_type": "index_etf"},

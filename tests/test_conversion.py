@@ -85,6 +85,14 @@ def test_targets_sum_to_85_percent():
     assert conv is not None
     assert sum(t["weight"] for t in conv["targets"]) == pytest.approx(0.85)
     assert conv["keep"] == ["LLY", "MU"]
+    assert conv["buys"] is False
+
+
+def test_buys_stay_off_when_the_operator_turns_them_off():
+    risk = assess(book(), core_symbol=None)
+    props = conversion_proposals(risk, {**SLEEVE, "buys": False}, max_order_usd=400)
+    assert props and all(p["side"] == "sell" for p in props)
+    assert not any(p["symbol"] in {"VTI", "BUG", "VXUS", "SGOV"} and p["side"] == "buy" for p in props)
 
 
 def test_conversion_sells_the_stock_book_and_keeps_the_two_winners():

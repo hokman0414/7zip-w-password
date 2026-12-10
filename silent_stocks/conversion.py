@@ -75,6 +75,8 @@ def conversion_proposals(risk: dict, conversion: dict, max_order_usd: float) -> 
     sells.sort(key=lambda p: p["est_value"], reverse=True)
 
     buys: list[dict] = []
+    if not conversion.get("buys", True):
+        return sells
     for target in targets:
         holding = held.get(target["symbol"])
         value = holding.value if holding else 0.0
