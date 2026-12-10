@@ -101,6 +101,36 @@ def test_research_buy_budget_ignores_names_already_held():
     assert buys[0]["ref_price"] == 10.0
 
 
+def test_idle_cash_buys_operating_companies_not_funds():
+    from types import SimpleNamespace
+    from silent_stocks.models import Status
+    from silent_stocks.portfolio_risk import Holding
+
+    def val(growth, margin=0.2, fcf=1e6, ret=0.1, revenue=1e6):
+        return SimpleNamespace(revenue_ttm=revenue, operating_margin=margin, fcf_ttm=fcf,
+                               revenue_growth_yoy=growth, return_12m=ret)
+
+    def name(ticker, score, growth, **kw):
+        return SimpleNamespace(ticker=ticker, status=Status.DISQUALIFIED, price=20.0, vetoes=[],
+                               valuation=val(growth, **kw),
+                               tally=SimpleNamespace(independent_yes=score, threshold=80))
+
+    spy = Holding("SPY", 3, 700.0, [], asset_type="index_etf", value=2100.0, weight=0.20)
+    risk = {"total_value": 10000.0, "cash": 2500.0, "cash_spendable": 2500.0, "portfolio_beta": 1.0,
+            "option_level": None, "holdings": [spy]}
+    reports = {
+        "FUND": name("FUND", 40, 0.5, revenue=None),
+        "LOSER": name("LOSER", 40, 0.3, fcf=-1.0),
+        "HOT": name("HOT", 34, 2.0, ret=1.2),
+        "NEW": name("NEW", 30, 0.7),
+        "ADD": name("ADD", 31, 0.22),
+    }
+    props = propose(risk, reports)
+    buys = [p for p in props if p["side"] == "buy"]
+    assert [p["symbol"] for p in buys] == ["ADD", "NEW"]
+    assert all(p["kind"] == "stock_buy" and p["dollar_amount"] == 400.0 for p in buys)
+
+
 def test_no_buy_names_the_best_score():
     from types import SimpleNamespace
     from silent_stocks.models import Status

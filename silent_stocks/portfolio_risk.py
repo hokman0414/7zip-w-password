@@ -198,6 +198,36 @@ def _order(symbol: str, side: str, *, quantity: float | None = None, dollar_amou
     return p
 
 
+def _operating_candidates(reports: dict, holdings: list, lim: RiskLimits) -> list:
+    """Profitable operating companies. Funds and critical vetoes are excluded."""
+    weights = {h.symbol: h.weight for h in holdings}
+    funds = {h.symbol for h in holdings if getattr(h, "asset_type", None) in FUND_TYPES}
+    found = []
+    for r in reports.values():
+        if r.ticker in funds or not getattr(r, "price", None):
+            continue
+        vetoes = getattr(r, "vetoes", []) or []
+        if any(getattr(v, "code", None) in ACTIONABLE_VETOES | {"MATERIAL_WEAKNESS"} for v in vetoes):
+            continue
+        val = getattr(r, "valuation", None)
+        if val is None or getattr(val, "revenue_ttm", None) is None:
+            continue
+        margin = getattr(val, "operating_margin", None)
+        fcf = getattr(val, "fcf_ttm", None)
+        growth = getattr(val, "revenue_growth_yoy", None)
+        ret = getattr(val, "return_12m", None)
+        yes = getattr(getattr(r, "tally", None), "independent_yes", None)
+        if margin is None or margin < 0.05 or fcf is None or fcf <= 0 or growth is None or growth < 0.15:
+            continue
+        if ret is not None and ret >= 0.80:
+            continue
+        if yes is None or yes < 25 or weights.get(r.ticker, 0.0) >= lim.trim_to_weight:
+            continue
+        found.append(r)
+    found.sort(key=lambda r: (r.tally.independent_yes, r.valuation.revenue_growth_yoy), reverse=True)
+    return found[:4]
+
+
 def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits: RiskLimits | None = None,
             hedge_symbol: str = "SH", reinvest_symbol: str | None = None,
             max_order_usd: float | None = None) -> list[dict]:
@@ -277,6 +307,19 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
             rationale = ("No candidate passed the independent-evidence gate with bull case >= 2x and no critical veto; "
                          "no research buys." + ceiling)
         out.append({"symbol": "-", "side": "none", "kind": "no_buy", "rationale": rationale, "status": "INFORMATIONAL"})
+        for r in _operating_candidates(reports or {}, risk["holdings"], lim):
+            room = (lim.trim_to_weight - next((h.weight for h in risk["holdings"] if h.symbol == r.ticker), 0.0)) * total
+            amt = min(order_cap, room, available)
+            if amt < lim.min_trade_usd:
+                continue
+            growth = r.valuation.revenue_growth_yoy
+            out.append({"symbol": r.ticker, "side": "buy", "dollar_amount": round(amt, 2), "order_type": "market",
+                        "ref_price": r.price,
+                        "rationale": (f"operating company, {r.tally.independent_yes}/100 independent YES, "
+                                      f"revenue growth {growth:.0%}, positive free cash flow; not a fund"),
+                        "kind": "stock_buy", "status": APPROVAL,
+                        "review_equity_order": _order(r.ticker, "buy", dollar_amount=amt)})
+            available -= amt
     else:
         per = min(lim.max_new_position_weight * total, available / max(len(fresh), 1))
         for r in sorted(fresh, key=lambda r: r.tally.independent_yes, reverse=True):
@@ -288,7 +331,7 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
                         "kind": "research_buy", "status": APPROVAL,
                         "review_equity_order": _order(r.ticker, "buy", dollar_amount=per)})
             available -= per
-    if reinvest_symbol and available >= lim.min_trade_usd:
+    if reinvest_symbol and not any(p.get("kind") == "stock_buy" for p in out) and available >= lim.min_trade_usd:
         core = next((h for h in risk["holdings"] if h.symbol == reinvest_symbol), None)
         room = lim.core_target_weight * total - (core.value if core else 0.0)
         amt = min(available, room)
