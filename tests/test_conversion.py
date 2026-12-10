@@ -85,7 +85,7 @@ def test_targets_sum_to_85_percent():
     assert conv is not None
     assert sum(t["weight"] for t in conv["targets"]) == pytest.approx(0.85)
     assert conv["keep"] == ["LLY", "MU"]
-    assert conv["buys"] is False
+    assert conv["buys"] is True
 
 
 def test_buys_stay_off_when_the_operator_turns_them_off():
