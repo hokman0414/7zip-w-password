@@ -260,7 +260,7 @@ def main(argv=None):
     x.add_argument("--day")
     x.set_defaults(fn=cmd_validate_snapshot)
     x = sub.add_parser("research-tasks", help="tickers needing fresh deep research, prioritized")
-    x.add_argument("--limit", type=int, default=12)
+    x.add_argument("--limit", type=int, default=24)
     x.add_argument("--max-age-days", type=int, default=7)
     x.set_defaults(fn=cmd_research_tasks)
     x = sub.add_parser("validate-research", help="validate research findings files (exit 1 on errors)")

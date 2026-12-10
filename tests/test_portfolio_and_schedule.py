@@ -101,7 +101,7 @@ def test_research_buy_budget_ignores_names_already_held():
     assert buys[0]["ref_price"] == 10.0
 
 
-def test_idle_cash_buys_operating_companies_not_funds():
+def test_stemple_and_policy_pick_stocks_not_funds():
     from types import SimpleNamespace
     from silent_stocks.models import Status
     from silent_stocks.portfolio_risk import Holding
@@ -110,24 +110,32 @@ def test_idle_cash_buys_operating_companies_not_funds():
         return SimpleNamespace(revenue_ttm=revenue, operating_margin=margin, fcf_ttm=fcf,
                                revenue_growth_yoy=growth, return_12m=ret)
 
-    def name(ticker, score, growth, **kw):
+    def dim(name, label):
+        return SimpleNamespace(dimension=name, assessment=label)
+
+    def chain():
+        return SimpleNamespace(country="United States", stage="implementation", evidence_of_company_revenue=True)
+
+    def name(ticker, growth, stemple, chains, **kw):
         return SimpleNamespace(ticker=ticker, status=Status.DISQUALIFIED, price=20.0, vetoes=[],
-                               valuation=val(growth, **kw),
-                               tally=SimpleNamespace(independent_yes=score, threshold=80))
+                               valuation=val(growth, **kw), stemple=stemple, policy_chains=chains,
+                               tally=SimpleNamespace(independent_yes=30, threshold=80))
 
     spy = Holding("SPY", 3, 700.0, [], asset_type="index_etf", value=2100.0, weight=0.20)
     risk = {"total_value": 10000.0, "cash": 2500.0, "cash_spendable": 2500.0, "portfolio_beta": 1.0,
             "option_level": None, "holdings": [spy]}
+    mil = [dim("military", "supportive")]
     reports = {
-        "FUND": name("FUND", 40, 0.5, revenue=None),
-        "LOSER": name("LOSER", 40, 0.3, fcf=-1.0),
-        "HOT": name("HOT", 34, 2.0, ret=1.2),
-        "NEW": name("NEW", 30, 0.7),
-        "ADD": name("ADD", 31, 0.22),
+        "SPY": name("SPY", 0.5, mil, [chain(), chain()]),
+        "ADVERSE": name("ADVERSE", 0.4, mil + [dim("political", "adverse")], [chain()]),
+        "THIN": name("THIN", 0.9, [dim("economic", "mixed")], []),
+        "MID": name("MID", 0.2, mil, []),
+        "HIGH": name("HIGH", 0.4, mil + [dim("technological", "supportive")], [chain(), chain()]),
     }
     props = propose(risk, reports)
     buys = [p for p in props if p["side"] == "buy"]
-    assert [p["symbol"] for p in buys] == ["ADD", "NEW"]
+    assert [p["symbol"] for p in buys] == ["HIGH", "MID"]
+    assert "Policy: United States implementation" in buys[0]["rationale"]
     assert all(p["kind"] == "stock_buy" and p["dollar_amount"] == 400.0 for p in buys)
 
 

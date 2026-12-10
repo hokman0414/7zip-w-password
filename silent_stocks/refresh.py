@@ -117,7 +117,7 @@ def validate_day(settings: Settings, day: str, now: datetime) -> dict:
 
 
 def research_tasks(settings: Settings, holdings: list[str], discoveries: list[str], now: datetime,
-                   max_age_days: int = 7, limit: int = 12) -> list[dict]:
+                   max_age_days: int = 7, limit: int = 24) -> list[dict]:
     have = load_findings(settings.findings_dir)
     out, seen = [], set()
     for prio, group in ((1, holdings), (2, DEFAULT_WATCHLIST), (3, discoveries)):
