@@ -1,8 +1,8 @@
 {
   "ticker": "AMZN",
   "company": "Amazon.com, Inc.",
-  "researched_at": "2026-12-02T04:14:00Z",
-  "agent_id": "research-agent-b",
+  "researched_at": "2026-12-09T12:52:46Z",
+  "agent_id": "research-agent-a",
   "findings": [
     {
       "dimension": "economic",
@@ -10,19 +10,29 @@
       "claim": "Third-quarter 2026 net sales rose 12% to $201.9 billion, or 13% excluding a $0.9 billion foreign-exchange headwind, operating income rose to $28.1 billion at a 13.9% margin that Amazon called its highest ever, and net income fell to $20.7 billion, or $1.89 per diluted share, from $21.2 billion, or $1.95, primarily because the year-ago quarter included $9.5 billion of pre-tax gains on the Anthropic investment.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
       "source_title": "Amazon.com Announces Third Quarter Results",
       "published_date": "2026-10-29"
     },
     {
       "dimension": "technological",
       "topic": "earnings",
-      "claim": "AWS net sales increased 39.3% in the third quarter of 2026, which Amazon described as its fastest AWS growth in nearly five years and a $184 billion annualized revenue run rate, with the segment's sales at $46.0 billion and AWS operating income at $17.8 billion versus $11.4 billion a year earlier.",
+      "claim": "AWS net sales increased 39.3% in the third quarter of 2026, which Amazon described as its fastest AWS growth in nearly five years and a $184 billion annualized revenue run rate, and Andy Jassy projected AWS revenue growth rates of over 40% in both 2027 and 2028.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
       "source_title": "Amazon.com Announces Third Quarter Results",
       "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "economic",
+      "topic": "earnings",
+      "claim": "The 10-Q reports third-quarter AWS net sales of $45.984 billion versus $33.006 billion, AWS operating income of $17.773 billion versus $11.434 billion, North America net sales growth of 6% to $112.852 billion, and International net sales growth of 5% to $43.108 billion.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "source_title": "Amazon.com, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-30"
     },
     {
       "dimension": "economic",
@@ -47,20 +57,20 @@
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "Amazon guided fourth-quarter 2026 net sales to $240.0 billion to $247.0 billion, or 12% to 16% growth with about a 60-basis-point foreign-exchange headwind, operating income to $28.5 billion to $33.5 billion versus $25.0 billion a year earlier, and advertising growth in the high teens after third-quarter advertising grew 12% excluding foreign exchange.",
+      "claim": "Amazon guided fourth-quarter 2026 net sales to $240.0 billion to $247.0 billion, or 12% to 16% growth with about a 60-basis-point foreign-exchange headwind, operating income to $28.5 billion to $33.5 billion versus $25.0 billion a year earlier, advertising growth in the high teens after third-quarter advertising grew 12% excluding foreign exchange, and 2026 cash capital expenditures of about $220 billion.",
       "evidence_type": "verified",
       "sentiment": "positive",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
       "source_title": "Amazon.com Announces Third Quarter Results",
       "published_date": "2026-10-29"
     },
     {
       "dimension": "economic",
       "topic": "capacity",
-      "claim": "Trailing-twelve-month free cash flow swung to an outflow of $42.4 billion from an inflow of $14.8 billion a year earlier, driven primarily by a $94.8 billion year-over-year increase in purchases of property and equipment net of sales and incentives for artificial-intelligence investment, and Amazon said it still expects 2026 cash capital expenditures of about $220 billion.",
+      "claim": "Trailing-twelve-month operating cash flow increased 29% to $168.3 billion, while free cash flow swung to an outflow of $42.4 billion from an inflow of $14.8 billion a year earlier, driven primarily by a $94.8 billion year-over-year increase in purchases of property and equipment net of sales and incentives for artificial-intelligence investment.",
       "evidence_type": "verified",
       "sentiment": "negative",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
       "source_title": "Amazon.com Announces Third Quarter Results",
       "published_date": "2026-10-29"
     },
@@ -87,9 +97,19 @@
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "Amazon completed a $50.0 billion Series C preferred investment in OpenAI by September 30, 2026, recorded Anthropic nonvoting preferred stock at about $92.5 billion and Anthropic convertible notes at an estimated fair value of about $146.2 billion, and said those private-company marks are Level 3 measurements whose maximum loss exposure includes the carrying values plus future funding commitments.",
+      "claim": "Amazon completed a $50.0 billion Series C preferred investment in OpenAI by September 30, 2026 and accounts for it as a Level 3 private-company equity investment, while Anthropic nonvoting preferred stock was carried at about $92.5 billion and Anthropic convertible notes at an estimated fair value of about $146.2 billion.",
       "evidence_type": "verified",
       "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+      "source_title": "Amazon.com, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-30"
+    },
+    {
+      "dimension": "economic",
+      "topic": "contract",
+      "claim": "On April 13, 2026 Amazon agreed to acquire Globalstar for cash or stock at $90.00 per share or 0.3210 Amazon shares capped at $90.00, implying about $10.9 billion including Globalstar debt, with closing expected in 2027 subject to regulatory approvals and satellite-replacement milestones.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
       "source_title": "Amazon.com, Inc. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-30"
@@ -127,12 +147,32 @@
     {
       "dimension": "military",
       "topic": "contract",
-      "claim": "On January 26, 2026 the Air Force awarded Amazon Web Services Inc. a $581,318,585 sole-source firm-fixed-price contract (FA8726-26-F-B004) for Amazon cloud service supporting the Cloud One program, with work expected to be completed by December 7, 2028 and $3,497,937 of fiscal 2026 operations-and-maintenance funds obligated at award.",
+      "claim": "On January 26, 2026 the Department of War reported that Amazon Web Service Inc. was awarded a $581,318,585 firm-fixed-price sole-source contract (FA8726-26-F-B004) for Amazon cloud service supporting the Air Force Cloud One program, with work expected to be completed by December 7, 2028 and $3,497,937 of fiscal 2026 operations-and-maintenance funds obligated at award.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.defense.gov/News/Contracts/Contract/Article/4389804/",
       "source_title": "U.S. Department of War contracts for January 26, 2026",
       "published_date": "2026-01-26"
+    },
+    {
+      "dimension": "economic",
+      "topic": "supply",
+      "claim": "Amazon's October 29, 2026 outlook said results may be materially affected by resource and supply volatility, including for memory chips, as well as by tariff and trade policies, energy prices, and customer demand.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "source_title": "Amazon.com Announces Third Quarter Results",
+      "published_date": "2026-10-29"
+    },
+    {
+      "dimension": "technological",
+      "topic": "product",
+      "claim": "As of the October 29, 2026 earnings release, Amazon Leo remained on track to begin initial low-Earth-orbit satellite service later in 2026, and AT&T had signed on as the first major U.S. telecom provider to offer Leo connectivity to enterprise and public-sector customers.",
+      "evidence_type": "verified",
+      "sentiment": "positive",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+      "source_title": "Amazon.com Announces Third Quarter Results",
+      "published_date": "2026-10-29"
     },
     {
       "dimension": "environmental",
@@ -143,66 +183,48 @@
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
       "source_title": "Amazon.com, Inc. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-30"
-    },
-    {
-      "dimension": "economic",
-      "topic": "supply",
-      "claim": "Amazon's October 29, 2026 outlook said results may be materially affected by resource and supply volatility, including for memory chips, as well as by tariff and trade policies, energy prices, and customer demand.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
-      "source_title": "Amazon.com Announces Third Quarter Results",
-      "published_date": "2026-10-29"
-    },
-    {
-      "dimension": "technological",
-      "topic": "product",
-      "claim": "As of the October 29, 2026 earnings release, Amazon Leo remained on track to begin initial low-Earth-orbit satellite service later in 2026, and AT&T had signed on as the first major U.S. telecom provider to offer Leo connectivity to enterprise and public-sector customers.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
-      "source_title": "Amazon.com Announces Third Quarter Results",
-      "published_date": "2026-10-29"
-    },
-    {
-      "dimension": "social",
-      "topic": "other",
-      "claim": "Reuters reported on December 1, 2026 that Amazon confirmed job cuts across books, Kindle, Amazon Business, and human resources that a person familiar with the matter said affected fewer than 1,000 workers, following a cut of 16,000 positions in January 2026.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.investing.com/news/stock-market-news/amazon-cuts-whitecollar-jobs-across-units-as-company-hosts-flashy-aws-show-5059496",
-      "source_title": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show, Reuters",
-      "published_date": "2026-12-01"
     }
   ],
   "upcoming_catalysts": [
     {
       "event": "Fourth-quarter 2026 results, which will be measured against October 29 guidance of $240.0 billion to $247.0 billion of net sales and $28.5 billion to $33.5 billion of operating income.",
       "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+      "date_confidence": "company_guided",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"
     },
     {
-      "event": "Initial commercial service for the Amazon Leo low-Earth-orbit satellite network, which the company said on October 29, 2026 remained on track to begin later in 2026.",
+      "event": "Andy Jassy projected AWS revenue growth rates of over 40% in both 2027 and 2028.",
       "expected_date": null,
       "date_confidence": "company_guided",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx"
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"
+    },
+    {
+      "event": "Globalstar acquisition is expected to close in 2027, subject to regulatory approvals and Globalstar satellite-replacement milestones, and can be paid partly in Amazon stock.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
     },
     {
       "event": "Secured supplier loan facility of up to about $80 billion becomes available for discretionary draws from the first quarter of 2027 through the third quarter of 2028.",
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+    },
+    {
+      "event": "Initial commercial service for the Amazon Leo low-Earth-orbit satellite network, which the company said on October 29, 2026 remained on track to begin later in 2026.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "Air Force Cloud One cloud-services task order FA8726-26-F-B004 awarded to Amazon Web Services",
+      "policy": "Air Force Cloud One cloud-services contract FA8726-26-F-B004 awarded to Amazon Web Service Inc.",
       "stage": "funded",
       "industry": "cloud computing",
-      "bottleneck": "Department of the Air Force demand for commercial cloud services under the Cloud One program",
-      "revenue_mechanism": "A sole-source firm-fixed-price contract pays Amazon Web Services for cloud service through December 7, 2028, with $3,497,937 obligated at award against a $581,318,585 contract value.",
+      "bottleneck": "Department of the Air Force demand for commercial cloud services under the Cloud One program.",
+      "revenue_mechanism": "A sole-source firm-fixed-price contract pays Amazon Web Service Inc. for cloud service through December 7, 2028, with $3,497,937 obligated at award against a $581,318,585 contract value.",
       "evidence_of_company_revenue": true,
       "source_url": "https://www.defense.gov/News/Contracts/Contract/Article/4389804/",
       "published_date": "2026-01-26"
@@ -228,19 +250,25 @@
       "published_date": "2026-10-30"
     },
     {
-      "risk": "The OpenAI and Anthropic stakes are Level 3 private assets, with Anthropic preferred stock carried at about $92.5 billion and Anthropic convertible notes at about $146.2 billion of fair value, and Amazon's loss exposure includes future funding commitments.",
+      "risk": "The OpenAI and Anthropic stakes are Level 3 private assets, with the OpenAI preferred investment carried at $50.0 billion, Anthropic preferred stock at about $92.5 billion, and Anthropic convertible notes at about $146.2 billion of fair value.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
       "published_date": "2026-10-30"
     },
     {
-      "risk": "Management listed memory-chip supply volatility among factors that may materially affect results while AWS is adding capacity.",
+      "risk": "Management listed memory-chip supply volatility among factors that may materially affect results while AWS is adding capacity, and trailing-twelve-month free cash flow was already an outflow of $42.4 billion.",
       "severity": "medium",
-      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+      "source_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
       "published_date": "2026-10-29"
     }
   ],
-  "dilution_events_last_12m": [],
+  "dilution_events_last_12m": [
+    {
+      "description": "On April 13, 2026 Amazon agreed to acquire Globalstar for a mix of cash and stock. Each Globalstar share can elect $90.00 cash or 0.3210 Amazon shares, with the stock value capped at $90.00 and aggregate cash elections capped at 40% of Globalstar shares, so excess cash elections convert into stock. The implied value was about $10.9 billion including debt. Closing is expected in 2027 and had not occurred as of the September 30, 2026 10-Q. Separately, Amazon granted 112.8 million restricted stock units in the first nine months of 2026 and repurchased no common stock.",
+      "date": "2026-04-13",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+    }
+  ],
   "going_concern_warning": false,
-  "notes": "No equity offering, ATM, or Amazon-issued convertible was found in the last 12 months. The share-count increase is from restricted stock units, and the Anthropic convertible notes are securities Amazon holds, not securities Amazon issued. Cash and cash equivalents were $55.783 billion at September 30, 2026 versus $86.810 billion at December 31, 2025, with marketable securities of $58.443 billion versus $36.219 billion. The 10-Q notes are not subject to financial covenants, and the $15 billion and $5 billion revolvers were undrawn and were replaced in October 2026. USAspending amounts for Cloud One order FA8726-26-F-B004 were not used because they differ from the January 26, 2026 Department of War award notice. No going-concern language was found. A specific date for the fourth-quarter earnings release was not disclosed in the sources used."
+  "notes": "No Amazon equity offering, ATM, or Amazon-issued convertible was found in the last 12 months. The share-count increase is from restricted stock units, and the Anthropic convertible notes are securities Amazon holds, not securities Amazon issued. The Globalstar stock election can issue Amazon shares if the deal closes. Cash and cash equivalents were $55.783 billion at September 30, 2026 versus $86.810 billion at December 31, 2025, with marketable securities of $58.443 billion versus $36.219 billion. The 10-Q says the notes are not subject to financial covenants, and the $15 billion and $5 billion revolvers were undrawn and were replaced in October 2026. The Department of War award notice names the contractor Amazon Web Service Inc. No going-concern language was found. A specific date for the fourth-quarter earnings release, and a later confirmation that Amazon Leo had started service, were not in the sources used. Advertising services were $19.637 billion in the third quarter of 2026 versus $17.703 billion a year earlier in the 10-Q; the 12% ex-foreign-exchange growth rate is the figure Amazon stated in the earnings release."
 }

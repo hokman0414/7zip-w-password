@@ -1,43 +1,43 @@
 {
   "ticker": "SPCX",
   "company": "Space Exploration Technologies Corp.",
-  "researched_at": "2026-12-02T04:14:02Z",
+  "researched_at": "2026-12-09T12:58:21Z",
   "agent_id": "research-agent-d",
   "findings": [
     {
       "dimension": "economic",
       "topic": "other",
-      "claim": "On April 7, 2026, Tuttle Capital Management changed the ticker of The SPAC and New Issue ETF from SPCX to SPCK, effective at the start of trading that day, and said the change would not affect that fund's objective, strategy, or fees.",
-      "evidence_type": "verified",
-      "sentiment": "neutral",
-      "source_url": "https://www.nasdaq.com/press-release/tuttle-capitals-spac-and-new-issue-etf-change-ticker-spck-2026-04-07",
-      "source_title": "Tuttle Capital's SPAC and New Issue ETF to Change Ticker to SPCK",
-      "published_date": "2026-04-07"
-    },
-    {
-      "dimension": "economic",
-      "topic": "other",
-      "claim": "Space Exploration Technologies Corp., a Texas corporation, reports that its Class A common stock trades on Nasdaq and Nasdaq Texas under the symbol SPCX, and as of October 15, 2026 it had 8,246,541,218 Class A shares and 5,334,522,491 Class B shares outstanding.",
+      "claim": "Space Exploration Technologies Corp., a Texas corporation, states that its Class A common stock trades on Nasdaq and Nasdaq Texas under the symbol SPCX, and that as of October 15, 2026 it had 8,246,541,218 Class A shares and 5,334,522,491 Class B shares outstanding.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "economic",
       "topic": "dilution",
-      "claim": "In June 2026 SpaceX completed its IPO by selling 638.9 million Class A shares at $135.00, including the full underwriters' option, for net proceeds of $85,675 million after $575 million of underwriting commissions and offering costs.",
+      "claim": "In June 2026 SpaceX completed its IPO by selling 638.9 million Class A shares at $135.00, including the full underwriters' option, for net proceeds of $85,675 million after $575 million of underwriting commissions and offering costs, and the nine-month equity rollforward also shows 6,728 million shares issued on conversion of redeemable convertible preferred stock into common stock.",
       "evidence_type": "verified",
-      "sentiment": "positive",
+      "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "On February 2, 2026 SpaceX completed the acquisition of X.AI Holdings Corp., and the September 30, 2026 10-Q, which retroactively adjusts pre-split share counts for the May 2026 five-for-one split, shows 1,424 million common shares issued on conversion of redeemable convertible preferred stock in that merger.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "economic",
       "topic": "governance",
-      "claim": "The June 12, 2026 prospectus said that if the underwriters' option was exercised in full Elon Musk would hold about 82.3% of voting power immediately after the offering, because Class B shares carry 10 votes, and that SpaceX would be a Nasdaq and Nasdaq Texas controlled company that intends to use exemptions from certain independent-board and committee requirements.",
+      "claim": "The June 12, 2026 prospectus said that if the underwriters' option was exercised in full Elon Musk would hold about 82.3% of voting power immediately after the offering, because Class B shares carry 10 votes, and that SpaceX would be a Nasdaq controlled company that intends to use exemptions from certain independent-board and committee requirements.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
@@ -51,57 +51,57 @@
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For the nine months ended September 30, 2026, SpaceX reported a net loss of $413 million and a net loss attributable to shareholders of $1,084 million, accumulated deficit was $37,448 million, and the quarter's results included a $561 million unrealized gain on an equity-method investment in The Boring Company, which the filing says the CEO controls.",
+      "claim": "For the nine months ended September 30, 2026, SpaceX reported a net loss of $413 million and a net loss attributable to shareholders of $1,084 million, accumulated deficit was $37,448 million, and the quarter included a $561 million unrealized gain on an equity-method investment in The Boring Company, which the 10-Q says the CEO controls through a controlling voting interest.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "Third-quarter 2026 segment results were Connectivity operating income of $2,367 million on $5,248 million of revenue, Super Intelligence operating income of $431 million on $7,560 million of revenue, and a Space operating loss of $7 million on $1,767 million of revenue; for the nine months Space lost $1,211 million from operations and Super Intelligence lost $3,295 million, with Space research and development of $1,225 million in the quarter.",
+      "claim": "Third-quarter 2026 segment results were Connectivity operating income of $2,367 million on $5,248 million of revenue, Super Intelligence operating income of $431 million on $7,560 million of revenue, and a Space operating loss of $7 million on $1,767 million of revenue; for the nine months Space lost $1,211 million from operations and Super Intelligence lost $3,295 million, and Space research and development was $1,225 million in the quarter.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "technological",
       "topic": "product",
-      "claim": "Starlink consumer subscribers were 13.6 million at September 30, 2026, up from 7.2 million a year earlier, while consumer ARPU was $69 in the third quarter versus $83 a year earlier; the company attributed the quarter's consumer revenue increase to 88.9% subscriber growth and a 16.9% ARPU decline from international expansion and lower-priced plans.",
+      "claim": "Starlink consumer subscribers were 13.6 million at September 30, 2026, up from 7.2 million a year earlier, while consumer ARPU was $69 in the third quarter versus $83 a year earlier, and the company attributed the quarter's consumer revenue increase to 88.9% subscriber growth and a 16.9% ARPU decline from international expansion and lower-priced plans.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "economic",
       "topic": "customer",
-      "claim": "Customer B accounted for 34.5% of third-quarter 2026 consolidated revenue and 24.2% of nine-month revenue, all of it in the Super Intelligence segment, while Customer A accounted for 16.6% of third-quarter revenue across all three segments, and one customer was 27.7% of accounts receivable at September 30, 2026.",
+      "claim": "Customer B accounted for 34.5% of third-quarter 2026 consolidated revenue and 24.2% of nine-month revenue, all of it in the Super Intelligence segment, Customer A accounted for 16.6% of third-quarter revenue across all three segments, and one customer was 27.7% of accounts receivable at September 30, 2026.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "economic",
       "topic": "backlog",
-      "claim": "Backlog was $62,959 million at September 30, 2026, of which $17,520 million was already recorded as deferred revenue, and about 67% of backlog was expected to be recognized within one year.",
+      "claim": "Backlog was $62,959 million at September 30, 2026, of which $17,520 million was already recorded as deferred revenue, and about 67% was expected to be recognized within one year, 27% between one and three years, and 6% thereafter.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
@@ -111,18 +111,28 @@
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "economic",
       "topic": "debt",
-      "claim": "In June 2026 SpaceX issued $25,000 million of senior unsecured notes across five tranches maturing from 2031 to 2056, recorded a $1,545 million loss on debt extinguishment for the nine months, and at September 30, 2026 carried $2,698 million of current and $36,146 million of noncurrent debt and finance leases, including $2,181 million current and $10,716 million noncurrent related-party equipment leases with Valor Equity Partners.",
+      "claim": "In June 2026 SpaceX issued $25,000 million of senior unsecured notes across five tranches maturing from July 15, 2031 to July 15, 2056, recorded a $1,545 million loss on debt extinguishment for the nine months, and at September 30, 2026 carried $2,698 million of current and $36,146 million of noncurrent debt and finance leases, including $2,181 million current and $10,716 million noncurrent related-party equipment leases with Valor Equity Partners.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "On December 1, 2026 SpaceX entered a master equipment lease with an Apollo-managed lessor under which the lessor may buy and lease GPU pods and related equipment for an aggregate purchase price of up to about $51.3 billion, with quarterly rent generally equal to one-nineteenth of each tranche's financed cost plus interest at a weighted-average rate of about 8.28%, financed-cost rent expected to total about $43.6 billion, and an initial rent payment of 15% of each tranche, about $7.7 billion in total if all equipment is acquired.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "source_title": "SpaceX Form 8-K on the December 1, 2026 GPU master equipment lease",
+      "published_date": "2026-12-04"
     },
     {
       "dimension": "economic",
@@ -131,85 +141,101 @@
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
-      "published_date": "2026-10-22"
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "Diluted share count at September 30, 2026 excluded 1,333 million share-based awards whose performance and market conditions were not met, and the Cursor and Mesh Optical acquisitions added 65 million options, 28 million RSUs, and 96 million restricted shares.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "technological",
       "topic": "product",
-      "claim": "The October 20, 2026 earnings release said Starship Flight 14 was the first orbital Starship flight and the first revenue-generating Starship mission, deploying 26 Starlink V3 satellites with about 10 times the downlink capacity of a Falcon 9 Starlink launch, while customer launches were 12 in the quarter versus 15 a year earlier and total launches were 35 versus 44.",
+      "claim": "The 10-Q says that to date all Starship launches have been classified as internal, and that Space segment revenue reflects only customer launches and customer activities.",
       "evidence_type": "verified",
       "sentiment": "neutral",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
-      "source_title": "SpaceX third-quarter 2026 earnings release, Exhibit 99.1 to Form 8-K",
-      "published_date": "2026-10-20"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-10-22"
     },
     {
       "dimension": "military",
       "topic": "contract",
-      "claim": "The October 20, 2026 earnings release said SpaceX signed three additional NASA ISS crew missions, 18 National Security Space Launch missions, and a contract to deliver a payload to the lunar surface with Starship, and it reported Launch and Development revenue of $637 million for the quarter.",
+      "claim": "The October 20, 2026 earnings release said Starship Flight 14 was the first orbital Starship flight and the first revenue-generating Starship mission, deploying 26 Starlink V3 satellites with about 10 times the downlink capacity of a Falcon 9 Starlink launch, and that SpaceX signed three additional NASA ISS crew missions, 18 National Security Space Launch missions, and a contract to deliver a payload to the lunar surface with Starship, while Launch and Development revenue was $637 million, customer launches were 12 versus 15 a year earlier, and total launches were 35 versus 44.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
-      "source_title": "SpaceX third-quarter 2026 earnings release, Exhibit 99.1 to Form 8-K",
+      "source_title": "SpaceX third-quarter 2026 earnings release, Exhibit 99.1",
       "published_date": "2026-10-20"
     },
     {
       "dimension": "legal",
       "topic": "other",
-      "claim": "The European Commission imposed a EUR 120 million Digital Services Act fine on December 5, 2025 that is on appeal to the EU General Court; beginning in January 2026 subsidiaries were sued over allegations that Grok generated nonconsensual explicit images of women and children; the Virginia Attorney General sent a notice of violation on October 19, 2026; and probable litigation losses accrued were $350 million at September 30, 2026.",
+      "claim": "On December 5, 2025 the European Commission imposed a EUR 120 million Digital Services Act fine on XIUC, X Corp., X.AI Holdings Corp., and Elon Musk, which those parties challenged in the EU General Court on February 16, 2026; beginning in January 2026 subsidiaries were sued over allegations that Grok generated nonconsensual explicit images of women and children; the Virginia Attorney General sent a notice of violation on October 19, 2026; and probable litigation losses accrued were $350 million at September 30, 2026.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
     },
     {
       "dimension": "technological",
       "topic": "capacity",
-      "claim": "Nameplate compute reached 1.7 gigawatts at September 30, 2026, up from 0.6 gigawatts a year earlier, while nine-month purchases of property, plant, and equipment were $48,069 million, of which the Super Intelligence segment spent $39,995 million.",
+      "claim": "Nameplate compute, defined as installed GPU power rather than power actually used, was 1.7 gigawatts at September 30, 2026 versus 0.6 gigawatts a year earlier, and nine-month capital expenditures were $48,069 million, of which the Super Intelligence segment spent $39,995 million.",
       "evidence_type": "verified",
       "sentiment": "neutral",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "source_title": "SpaceX Form 10-Q for the quarter ended September 30, 2026",
+      "source_title": "Space Exploration Technologies Corp. Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-10-22"
+    },
+    {
+      "dimension": "economic",
+      "topic": "other",
+      "claim": "On December 7, 2026 SpaceX said a special committee discontinued its evaluation of a potential combination with Tesla because the parties could not agree on price and other terms, the board dissolved the committee, and the company said it will continue a stand-alone strategy.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "source_title": "SpaceX Form 8-K discontinuing the Tesla combination evaluation",
+      "published_date": "2026-12-07"
+    },
+    {
+      "dimension": "political",
+      "topic": "governance",
+      "claim": "On November 4, 2026 Class B director Donald Harrison resigned from the board effective immediately, and the company said the resignation was not due to any disagreement on operations, policies, or practices.",
+      "evidence_type": "verified",
+      "sentiment": "neutral",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm",
+      "source_title": "SpaceX Form 8-K on the resignation of director Donald Harrison",
+      "published_date": "2026-11-06"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "First launch from the planned Starbase, Louisiana spaceport, which the company said is targeted for 2029",
+      "event": "Spectrum Acquisition Closing used as the assumed date in the payment schedule, when EchoStar AWS-4, H-Block, and AWS-3 licenses now held by a trust would transfer to SpaceX and about $11.1 billion of Class A stock would be issued; the 10-Q assumes an expected closing date of November 30, 2027 and says $856 million had already been paid and remained a prepaid asset at September 30, 2026.",
+      "expected_date": "2027-11-30",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+      "event": "Commencement of GPU lease schedules. The October 26, 2026 commitment letter said schedules were expected to start in the first half of 2027 upon GPU delivery; the December 1, 2026 definitive master lease does not restate that date and sets an equipment purchase ceiling of about $51.3 billion.",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm"
+    },
+    {
+      "event": "First launch from the planned Starbase, Louisiana spaceport, which the October 20, 2026 earnings release said is targeted for 2029.",
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
-    },
-    {
-      "event": "Spectrum Acquisition Closing, after which EchoStar AWS-4, H-Block, and AWS-3 licenses now held by a trust would transfer to SpaceX; $856 million had been paid and remained a prepaid asset at September 30, 2026",
-      "expected_date": null,
-      "date_confidence": "unknown",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "NASA and U.S. national-security launch and spacecraft-development procurement",
+      "policy": "NASA crew-transport and U.S. National Security Space Launch procurement",
       "stage": "funded",
       "industry": "space launch and satellite services",
       "bottleneck": "government access to crew transport, national-security launch, and lunar delivery",
-      "revenue_mechanism": "Fixed-price Launch and Development contracts for government agency space programs are recognized as Space segment revenue.",
+      "revenue_mechanism": "Fixed-price Launch and Development contracts for government agency space programs are recognized as Space segment revenue, and the company reported $637 million of that revenue in the third quarter of 2026 after signing additional NASA and National Security Space Launch missions.",
       "evidence_of_company_revenue": true,
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
-      "published_date": "2026-10-22"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+      "published_date": "2026-10-20"
     },
     {
       "country": "United States",
@@ -228,7 +254,7 @@
       "stage": "enacted",
       "industry": "social media and online platforms",
       "bottleneck": "content-moderation and transparency compliance at X",
-      "revenue_mechanism": "The decision imposes a EUR 120 million fine rather than generating revenue; the parties have challenged it in the EU General Court.",
+      "revenue_mechanism": "The decision imposes a EUR 120 million fine rather than generating revenue, and the named parties challenged it in the EU General Court on February 16, 2026.",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
       "published_date": "2026-10-22"
@@ -236,19 +262,25 @@
   ],
   "key_risks": [
     {
-      "risk": "Elon Musk's post-IPO voting control, through 10-vote Class B shares, makes SpaceX a controlled company that plans to skip some independent-board and committee requirements.",
+      "risk": "Elon Musk's post-IPO voting control, through 10-vote Class B shares, was disclosed as about 82.3% if the greenshoe was exercised, and SpaceX said it would be a controlled company that plans to skip some independent-board and committee requirements.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
       "published_date": "2026-06-12"
     },
     {
-      "risk": "One Super Intelligence customer was 34.5% of third-quarter revenue, so a loss or pause of that relationship would hit the segment that drove most of the year's revenue growth.",
+      "risk": "One Super Intelligence customer was 34.5% of third-quarter revenue, so a loss or pause of that relationship would hit the segment that drove most of the quarter's revenue.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
       "published_date": "2026-10-22"
     },
     {
-      "risk": "The Space segment lost $1,211 million from operations in the first nine months of 2026 while spending $1,225 million on research and development in the third quarter, and Starship remains a development program whose launches the 10-Q still classifies as internal.",
+      "risk": "The December 1, 2026 GPU master lease can require up to about $51.3 billion of equipment purchases, about $7.7 billion of initial rent if fully drawn, and about $43.6 billion of financed-cost rent at roughly 8.28% interest.",
+      "severity": "high",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "published_date": "2026-12-04"
+    },
+    {
+      "risk": "The Spectrum Acquisition Closing, assumed in the filing for November 30, 2027, would issue about $11.1 billion of Class A stock and can require cash to pay off up to $8.5 billion of designated EchoStar debt.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
       "published_date": "2026-10-22"
@@ -262,16 +294,21 @@
   ],
   "dilution_events_last_12m": [
     {
-      "description": "June 2026 IPO of 638.9 million Class A shares at $135.00, including the full underwriters' option, for net proceeds of $85,675 million after $575 million of commissions and offering costs",
+      "description": "February 2, 2026 xAI merger: the 10-Q, after retroactive adjustment for the May 2026 five-for-one split, shows 1,424 million common shares issued on conversion of redeemable convertible preferred stock.",
+      "date": "2026-02-02",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    },
+    {
+      "description": "June 2026 IPO of 638.9 million Class A shares at $135.00, including the full underwriters' option, for net proceeds of $85,675 million after $575 million of commissions and offering costs, plus conversion of redeemable convertible preferred stock that the nine-month rollforward presents as 6,728 million common shares.",
       "date": null,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
     },
     {
-      "description": "August 14, 2026 Cursor acquisition: 271 million Class A shares issued as purchase consideration at $141.29, total consideration $42,474 million, plus post-acquisition equity awards valued at $23,376 million and additional acquisition grants of 65 million options, 28 million RSUs, and 96 million restricted shares",
+      "description": "August 14, 2026 Cursor acquisition: 271 million Class A shares issued as purchase consideration at $141.29, total consideration $42,474 million, plus post-acquisition equity awards valued at $23,376 million.",
       "date": "2026-08-14",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "SPCX is Space Exploration Technologies Corp., which listed in June 2026. The SPAC and New Issue ETF that previously used SPCX moved to SPCK on April 7, 2026. The 82.3% voting-power figure is the prospectus amount immediately after the IPO if the greenshoe was exercised; the 10-Q confirms the greenshoe was exercised, but later share issuance, including 271 million Cursor shares, means that percentage is not a current holding figure and was not recalculated. The 10-Q says all Starship launches to date are classified as internal, while the earnings release calls Flight 14 the first revenue-generating Starship mission because it deployed Starlink satellites. The 10-Q states liquidity is sufficient for at least twelve months and does not contain a going-concern warning. Nine-month net loss of $413 million differs from the $1,084 million loss attributable to shareholders; the filing shows both and this note does not assign the reconciling amount. No 10-Q or earnings release newer than the September 30, 2026 quarter was found."
+  "notes": "The September 30, 2026 10-Q says liquidity is sufficient for at least twelve months and does not use going-concern language. EDGAR's recent-filings list through December 9, 2026 shows no 10-Q newer than that quarter. The 82.3% voting figure is the prospectus amount immediately after the IPO if the greenshoe was exercised; the 10-Q confirms the greenshoe was exercised, but later issuance, including the Cursor shares, means that percentage is not a current holding and was not recalculated. The 10-Q classifies every Starship launch to date as internal, while the earnings release calls Flight 14 the first revenue-generating Starship mission because it deployed Starlink satellites. The October 26, 2026 commitment letter expected GPU lease schedules to start in the first half of 2027 and aggregate principal payments of about $40 billion; the December 1 definitive lease raises the purchase ceiling to about $51.3 billion and does not repeat the start date. The November 30, 2027 spectrum date is the closing date the company assumes in its payment schedule, not a separately announced closing notice. The EUR 120 million fine is imposed on XIUC, X Corp., X.AI Holdings Corp., and Elon Musk; the $350 million accrual is the company's total probable estimable litigation accrual, not a line item identified as that fine. No public equity ATM or new convertible issuance after the IPO was found in the filings reviewed."
 }

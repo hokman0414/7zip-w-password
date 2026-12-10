@@ -1,13 +1,13 @@
 {
   "ticker": "IREN",
   "company": "IREN Limited",
-  "researched_at": "2026-12-02T04:15:00Z",
+  "researched_at": "2026-12-09T12:54:30Z",
   "agent_id": "research-agent-c",
   "findings": [
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "For the quarter ended September 30, 2026, IREN reported total revenue of $228 million, up 66% sequentially, including AI Cloud revenue of $200 million, made up of $135 million of AI Cloud Services and $65 million of AI Cloud Lease, up 182% sequentially, and an AI Cloud segment gross margin of 86% before depreciation, amortization and site-level costs.",
+      "claim": "For the quarter ended September 30, 2026, IREN reported total revenue of $228 million, up 66% from $137 million in the June 2026 quarter, including AI Cloud revenue of $200 million made up of $135 million of AI Cloud Services and $65 million of AI Cloud Lease, and an AI Cloud segment gross margin of 86% before depreciation, amortization and site-level costs.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
@@ -17,7 +17,7 @@
     {
       "dimension": "economic",
       "topic": "earnings",
-      "claim": "The same quarter produced a net loss of $263 million, versus net income of $385 million a year earlier, and Bitcoin mining revenue fell to $28 million from $233 million. Adjusted EBITDA was $66 million versus $92 million a year earlier.",
+      "claim": "The same quarter produced a net loss of $263 million, compared with net income of $385 million a year earlier, Bitcoin mining revenue fell to $28 million from $233 million, and Adjusted EBITDA was $66 million versus $92 million a year earlier.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
@@ -27,7 +27,7 @@
     {
       "dimension": "economic",
       "topic": "backlog",
-      "claim": "IREN said revenue backlog rose 22% sequentially to $20.3 billion, with about two-thirds of that backlog at investment-grade counterparties, and that a more than $4 billion annualized-run-rate target is fully contracted and fully funded for the 0.3 GW IT program, subject to financing conditions.",
+      "claim": "IREN said revenue backlog rose 22% sequentially to $20.3 billion, with about two-thirds of that backlog at investment-grade counterparties, and that the more than $4 billion ARR target is fully contracted and fully funded for the 0.3 GW IT program, subject to financing conditions.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
@@ -37,7 +37,7 @@
     {
       "dimension": "economic",
       "topic": "guidance",
-      "claim": "The more than $4 billion ARR target, previously set for year-end 2026, is now targeted for January 31, 2027 and may extend to the end of February 2027 after a customer-requested design change and supplier timing. The company warns ARR is not GAAP revenue and recognized revenue may be materially lower.",
+      "claim": "The more than $4 billion ARR target, previously set for year-end 2026, is now targeted for January 31, 2027 and may extend to the end of February 2027 after a customer-requested design change and supplier timing, and the company warns that ARR is not a GAAP measure and recognized revenue may be materially lower.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
@@ -67,7 +67,7 @@
     {
       "dimension": "technological",
       "topic": "capacity",
-      "claim": "As of September 30, 2026, IREN had executed grid-connection agreements or equivalents for about 5 GW of power in the United States, Canada, Spain and Australia, operating AI Cloud capacity of about 93 MW, and installed Bitcoin mining capacity of about 7.9 EH/s, or about 180 MW, which it aims to substantially retire from mining by December 31, 2026.",
+      "claim": "As of September 30, 2026, IREN had executed grid-connection agreements or equivalents for about 5 GW of power in the United States, Canada, Spain and Australia, operating AI Cloud capacity of about 93 MW, and installed Bitcoin mining capacity of about 7.9 EH/s, or about 180 MW, which it aims to substantially retire from mining by December 31, 2026, with only immaterial mining expected through calendar 2027.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
@@ -77,61 +77,11 @@
     {
       "dimension": "economic",
       "topic": "contract",
-      "claim": "After quarter-end IREN said it signed a five-year contract at about $22 million of revenue per IT megawatt with the customer prepaying 90% of the associated GPU capex, and a short-term contract at $40 million per IT megawatt.",
+      "claim": "After quarter-end IREN said it signed a five-year contract at about $22 million of revenue per IT megawatt, with the customer prepaying 90% of the associated GPU capex, and a short-term contract at $40 million per IT megawatt.",
       "evidence_type": "verified",
       "sentiment": "positive",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
       "source_title": "IREN Reports Q1 FY27 Results (8-K Exhibit 99.1)",
-      "published_date": "2026-11-05"
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "IREN's December 4, 2025 prospectus supplement offered 39,699,102 ordinary shares at $41.12 per share, the December 2, 2025 closing price, for $1,632,427,074.24 of proceeds before expenses, with delivery expected on or about December 8, 2025.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044381/ny20060080x3_424b5.htm",
-      "source_title": "IREN Limited Prospectus Supplement for 39,699,102 ordinary shares (424B5)",
-      "published_date": "2025-12-04"
-    },
-    {
-      "dimension": "economic",
-      "topic": "dilution",
-      "claim": "Under the March 4, 2026 ATM prospectus supplement for up to $6.0 billion, IREN had issued 59,431,312 ordinary shares for about $3.0 billion of gross proceeds by September 30, 2026, including 12,265,474 shares for $541 million net in that quarter, and by October 30, 2026 the cumulative total was 76,806,302 shares and about $3.7 billion gross, with 424,357,381 ordinary shares outstanding.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
-      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
-      "published_date": "2026-11-05"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "At September 30, 2026, six series of convertible notes had $6.746 billion of outstanding principal, maturing from December 2029 to December 2033 with coupons from 0% to 3.50%, and 127,225,107 shares issuable on those notes were excluded from diluted EPS because the quarter was a loss. The conversion-price trigger for the 2029 and 2030 notes was met, and no new convertible notes were issued in the quarter.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
-      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
-      "published_date": "2026-11-05"
-    },
-    {
-      "dimension": "economic",
-      "topic": "debt",
-      "claim": "GPU Financing 1.0 commitments of $3.645 billion support the Microsoft Agreement at Horizons 1-4. GPU Financing 2.0 provides up to $2.447 billion at a fixed 9.0% rate, with $947 million funded and $1.500 billion available through December 31, 2026, and GPU Financing 3.0 was fully drawn at $363 million and 9.51%. Current debt was $950 million and long-term debt was $8.947 billion.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
-      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
-      "published_date": "2026-11-05"
-    },
-    {
-      "dimension": "economic",
-      "topic": "capacity",
-      "claim": "Capital commitments were $18.947 billion at September 30, 2026, compared with unrestricted cash of $3.522 billion and restricted cash of $2.256 billion. Investing cash outflow in the quarter was $5.146 billion. Management said existing cash, expected operating cash flow and financing in the normal course should be sufficient for obligations due for at least the next 12 months.",
-      "evidence_type": "verified",
-      "sentiment": "negative",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
-      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-11-05"
     },
     {
@@ -142,6 +92,56 @@
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
       "source_title": "IREN Reports Q1 FY27 Results (8-K Exhibit 99.1)",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "IREN's prospectus supplement dated December 2, 2025 offered 39,699,102 ordinary shares at $41.12 per share, the December 2, 2025 closing price, for $1,632,427,074.24 of proceeds before expenses, with delivery expected on or about December 8, 2025, and told readers not to assume a concurrent convertible-note offering would close.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044381/ny20060080x3_424b5.htm",
+      "source_title": "IREN Limited prospectus supplement dated December 2, 2025",
+      "published_date": "2025-12-02"
+    },
+    {
+      "dimension": "economic",
+      "topic": "dilution",
+      "claim": "Under the March 4, 2026 ATM prospectus supplement for up to $6.0 billion, IREN had issued 59,431,312 ordinary shares for about $3.0 billion of gross proceeds by September 30, 2026, including 12,265,474 shares for $541 million net of issuance costs in that quarter, and by October 30, 2026 the cumulative total was 76,806,302 shares and about $3.7 billion gross, with 424,357,381 ordinary shares outstanding.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "At September 30, 2026, six series of convertible notes had $6,746 million of outstanding principal, maturing from December 2029 to December 2033 with coupons from 0% to 3.50%, and 127,225,107 shares issuable on those notes were excluded from diluted EPS as anti-dilutive. The conversion-price trigger for the 2029 and 2030 notes was met, and no new convertible notes were issued in the quarter.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "debt",
+      "claim": "GPU Financing 1.0 commitments of $3,645 million support the Microsoft Agreement at Horizons 1-4. GPU Financing 2.0 provides up to $2,447 million at a fixed 9.0% rate, with $947 million funded and $1,500 million available through December 31, 2026, and GPU Financing 3.0 was fully drawn at about $363 million and 9.51%. Current debt was $950 million and long-term debt was $8,947 million.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
+      "published_date": "2026-11-05"
+    },
+    {
+      "dimension": "economic",
+      "topic": "capacity",
+      "claim": "Capital commitments were $18,947 million at September 30, 2026, compared with unrestricted cash of $3,522 million and restricted cash of $2,256 million, and management said existing cash, expected operating cash flow and financing in the normal course should be sufficient for obligations due for at least the next 12 months.",
+      "evidence_type": "verified",
+      "sentiment": "negative",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-11-05"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "dimension": "legal",
-      "topic": "legal",
+      "topic": "other",
       "claim": "In October 2026, U.S. Customs and Border Protection approved IREN's protests and accepted the declared country of origin of mining hardware, so no additional tariff, fee or interest is payable on a previously disclosed assessment of about $100 million.",
       "evidence_type": "verified",
       "sentiment": "positive",
@@ -176,7 +176,7 @@
     },
     {
       "dimension": "legal",
-      "topic": "legal",
+      "topic": "other",
       "claim": "The Canada Revenue Agency GST dispute over intercompany services was about $28 million at September 30, 2026. IREN recorded no loss contingency because an outflow was reasonably possible but not probable, and a Tax Court of Canada appeal is pending.",
       "evidence_type": "verified",
       "sentiment": "negative",
@@ -186,40 +186,18 @@
     },
     {
       "dimension": "economic",
-      "topic": "dilution",
-      "claim": "IREN completed the Mirantis acquisition on August 3, 2026 and issued 12,632,234 ordinary shares recorded at $502 million for that acquisition, while stock-based compensation in the September quarter was $106 million.",
+      "topic": "governance",
+      "claim": "IREN completed the Mirantis acquisition on August 3, 2026 and issued 12,632,234 ordinary shares recorded at $502 million, stock-based compensation in the September quarter was $106 million, and on July 1, 2026 the company granted 9,099,328 service-condition RSUs to each co-CEO with a grant-date fair value of $276 million, respectively.",
       "evidence_type": "verified",
       "sentiment": "negative",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
       "source_title": "IREN Limited Form 10-Q for the quarter ended September 30, 2026",
       "published_date": "2026-11-05"
-    },
-    {
-      "dimension": "legal",
-      "topic": "governance",
-      "claim": "At the November 24, 2026 annual meeting, shareholders approved ordinary-share repurchases under prepaid-forward transactions by 293,779,457 votes to 305,120 and under capped-call transactions by 289,018,510 votes to 4,509,003. The December 1, 2026 8-K does not state how many shares will be repurchased.",
-      "evidence_type": "verified",
-      "sentiment": "positive",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/ef20086906_8k.htm",
-      "source_title": "IREN Limited Form 8-K reporting November 24, 2026 annual meeting results",
-      "published_date": "2026-12-01"
     }
   ],
   "upcoming_catalysts": [
     {
-      "event": "Target to substantially complete the shift of Bitcoin mining capacity to AI Cloud, with only immaterial mining expected through calendar 2027",
-      "expected_date": "2026-12-31",
-      "date_confidence": "company_guided",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
-    },
-    {
-      "event": "Draw period for up to $1.5 billion still available under GPU Financing 2.0 ends, subject to conditions",
-      "expected_date": "2026-12-31",
-      "date_confidence": "confirmed",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
-    },
-    {
-      "event": "More than $4 billion contracted ARR targeted to be operational by January 31, 2027, and the company said the date may extend to the end of February 2027",
+      "event": "More than $4 billion of contracted ARR targeted to be operational by January 31, 2027, and the company said the date may extend to the end of February 2027",
       "expected_date": "2027-01-31",
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm"
@@ -229,16 +207,28 @@
       "expected_date": null,
       "date_confidence": "company_guided",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
+    },
+    {
+      "event": "Company target of 0.8 GW of data center capacity by the end of calendar 2027, which the earnings release says may require additional fiscal 2027 capex",
+      "expected_date": "2027-12-31",
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm"
+    },
+    {
+      "event": "Of the $6,347 million ASC 606 remaining performance obligations at September 30, 2026, $1,652 million is expected to be recognized between months 13 and 24",
+      "expected_date": null,
+      "date_confidence": "company_guided",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
     }
   ],
   "policy_links": [
     {
       "country": "United States",
-      "policy": "ERCOT large-load interconnection, including Batch Zero for the Sweetwater Hub",
+      "policy": "ERCOT large-load interconnection, including conditional Batch Zero inclusion of the 2 GW Sweetwater Hub as base load",
       "stage": "implementation",
       "industry": "data centers",
-      "bottleneck": "Grid interconnection studies, ERCOT large-load approval changes, and conditional Batch Zero inclusion before power can be energized",
-      "revenue_mechanism": "Secured grid power is what IREN sells as AI Cloud capacity. The earnings release said the 2 GW Sweetwater Hub had conditional inclusion in ERCOT Batch Zero as base load, which is not yet operating revenue.",
+      "bottleneck": "Grid interconnection studies and ERCOT large-load approval before Sweetwater power can be energized",
+      "revenue_mechanism": "Secured grid power is what IREN sells as AI Cloud capacity. The earnings release describes conditional Batch Zero inclusion, which is not yet operating revenue.",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
       "published_date": "2026-11-05"
@@ -249,7 +239,7 @@
       "stage": "expired",
       "industry": "bitcoin mining hardware",
       "bottleneck": "A 25% China-origin tariff assessment of about $100 million was protested",
-      "revenue_mechanism": "The assessment would have been a cash cost, not revenue. CBP closed it in IREN's favor in October 2026, so it does not reduce current liquidity.",
+      "revenue_mechanism": "The assessment would have been a cash cost, not revenue. CBP closed it in IREN's favor in October 2026.",
       "evidence_of_company_revenue": false,
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
       "published_date": "2026-11-05"
@@ -257,13 +247,13 @@
   ],
   "key_risks": [
     {
-      "risk": "Equity issuance remains large: under the March 4, 2026 ATM, about $3.7 billion of gross proceeds and 76.8 million shares had been sold by October 30, 2026; the Mirantis deal issued 12.6 million shares; and $6.746 billion of convertible notes represent 127.2 million potentially issuable shares, with the 2029 and 2030 conversion-price triggers already met.",
+      "risk": "Equity issuance remains large: the March 4, 2026 ATM had sold 76,806,302 shares for about $3.7 billion gross by October 30, 2026; the Mirantis deal issued 12,632,234 shares; each co-CEO received 9,099,328 RSUs on July 1, 2026; and $6,746 million of convertible notes represent 127,225,107 potentially issuable shares, with the 2029 and 2030 conversion-price triggers already met.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
       "published_date": "2026-11-05"
     },
     {
-      "risk": "Capital commitments of $18.947 billion compare with $3.522 billion of unrestricted cash and $2.256 billion of restricted cash, and management's 12-month liquidity conclusion depends on operating cash flow plus financing in the normal course. The 10-Q does not contain a going-concern warning.",
+      "risk": "Capital commitments of $18,947 million compare with $3,522 million of unrestricted cash and $2,256 million of restricted cash. Management's 12-month liquidity conclusion depends on operating cash flow plus financing in the normal course. The 10-Q does not contain going-concern language.",
       "severity": "high",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
       "published_date": "2026-11-05"
@@ -283,36 +273,36 @@
   ],
   "dilution_events_last_12m": [
     {
-      "description": "Registered direct offering of 39,699,102 ordinary shares at $41.12 per share, the December 2, 2025 closing price, for $1,632,427,074.24 of proceeds before expenses. The prospectus supplement was filed December 4, 2025 and expected delivery on or about December 8, 2025.",
-      "date": "2025-12-04",
+      "description": "Registered direct offering documented in the prospectus supplement dated December 2, 2025: 39,699,102 ordinary shares at $41.12 per share, the December 2, 2025 closing price, for $1,632,427,074.24 of proceeds before expenses, with delivery expected on or about December 8, 2025. The supplement says not to assume the concurrent convertible offering closed.",
+      "date": "2025-12-02",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044381/ny20060080x3_424b5.htm"
     },
     {
-      "description": "ATM under the March 4, 2026 prospectus supplement for up to $6.0 billion: 59,431,312 ordinary shares and about $3.0 billion gross proceeds through September 30, 2026, including 12,265,474 shares for $541 million net in the September quarter.",
+      "description": "On May 14, 2026 IREN issued $3.0 billion principal amount of 1.00% convertible senior notes due December 1, 2033, including $400 million from the initial purchasers' full option exercise. Net proceeds were about $2.96 billion, of which $201.3 million funded capped calls. The initial conversion rate is 13.6848 shares per $1,000, or about $73.07 per share.",
+      "date": "2026-05-14",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_8k.htm"
+    },
+    {
+      "description": "ATM under the March 4, 2026 prospectus supplement for up to $6.0 billion: 59,431,312 ordinary shares and about $3.0 billion gross proceeds through September 30, 2026, including 12,265,474 shares for $541 million net of issuance costs in the September quarter.",
       "date": "2026-09-30",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
     },
     {
-      "description": "Further ATM sales after September 30, 2026 of 17,374,990 ordinary shares for about $630 million gross. As of October 30, 2026, cumulative ATM issuance under the March 4, 2026 supplement was 76,806,302 shares and about $3.7 billion gross.",
+      "description": "As of October 30, 2026, cumulative ATM issuance under the March 4, 2026 supplement was 76,806,302 ordinary shares and about $3.7 billion gross. The subsequent-events note says 17,374,990 of those shares, for about $630 million gross, were issued after September 30, 2026.",
       "date": "2026-10-30",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
     },
     {
-      "description": "Mirantis acquisition completed August 3, 2026, issued 12,632,234 ordinary shares recorded at $502 million.",
+      "description": "Mirantis acquisition completed August 3, 2026. Consideration included 12,632,234 ordinary shares recorded at $502 million.",
       "date": "2026-08-03",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
     },
     {
-      "description": "Six series of convertible notes had $6.746 billion of combined principal outstanding at September 30, 2026, equal to 127,225,107 potentially issuable ordinary shares. No additional convertible notes were issued in the quarter ended September 30, 2026. Capped calls are intended to reduce conversion dilution up to a cap.",
+      "description": "Six series of convertible notes had $6,746 million of combined principal outstanding at September 30, 2026, equal to 127,225,107 potentially issuable ordinary shares. No additional convertible notes were issued in the quarter. Capped calls are intended to reduce conversion dilution up to a cap.",
       "date": "2026-09-30",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm"
-    },
-    {
-      "description": "The Q1 FY27 earnings release cash-flow statement shows $3.000 billion of proceeds from convertible notes in the quarter ended June 30, 2026, and no convertible-note proceeds in the quarter ended September 30, 2026.",
-      "date": "2026-06-30",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm"
     }
   ],
   "going_concern_warning": false,
-  "notes": "The 10-Q states that cash, expected operating cash flow and normal-course financing should be sufficient for at least 12 months, and the downloaded 10-Q text does not contain going-concern language. ARR is a company operating metric, not GAAP revenue, and the earnings release says recognized revenue may be materially lower. The December 4, 2025 prospectus describes a concurrent confidential offering of $1.0 billion 0.25% notes due 2032 and $1.0 billion 1.00% notes due 2033, plus $150 million greenshoes on each, and tells readers not to assume that concurrent offering closed. Outstanding convertible principal of $6.746 billion is from the September 30, 2026 10-Q. The $3.0 billion of convertible-note proceeds in the June 2026 quarter is from the November 5, 2026 earnings-release cash-flow statement, whose columns are the September 30, 2026 quarter and then the June 30, 2026 quarter. GPU Financing 2.0 is shown as $2,447 million of borrowing capacity in the debt note and described in narrative as up to $2.4 billion; funded plus remaining commitment is $947 million plus $1,500 million. The November 24, 2026 shareholder approvals of prepaid-forward and capped-call repurchases were reported on December 1, 2026 and do not quantify shares. Investing cash outflow of $5.146 billion is the September 30, 2026 column of the earnings-release cash-flow statement and matches the 10-Q financing discussion of hardware and construction spending. The Horizon acceptance finding is positive because Horizon 1 is in service, while the separate capacity finding records the later-horizon delay."
+  "notes": "The 10-Q states that cash, expected operating cash flow and normal-course financing should be sufficient for at least 12 months. A text search of the downloaded 10-Q found no going-concern phrase. ARR is a company operating metric, not GAAP revenue. The backlog finding cites the earnings release for the $20.3 billion figure; the 10-Q components of $6,347 million of ASC 606 remaining performance obligations and about $13,957 million of contracted lease value add to about $20.3 billion, but the release's backlog definition also includes other estimated amounts under committed contracts. The equity statement records the September-quarter ATM at $541 million net of issuance costs, while the earnings-release cash-flow statement shows $498 million of proceeds from ordinary-share issuance in that quarter; both figures are as printed and were not forced to match. The debt-note principal lines for the six convertible series add to $6,745 million, while the MD&A states combined outstanding principal of $6,746 million; the MD&A figure is the one used. The December 2, 2025 prospectus describes a concurrent confidential offering of $1.0 billion 0.25% notes due 2032 and $1.0 billion 1.00% notes due 2033, plus $150 million greenshoes on each, and tells readers not to assume that concurrent offering closed. The September 30, 2026 debt table shows $1,150 million of June 2032 notes and $1,150 million of June 2033 notes, which matches those sizes plus full greenshoes, but this pass did not rely on a closing document for that concurrent deal. The May 14, 2026 1.00% notes due 2033 are a separate, closed issuance. The 10-Q also lists 30,000,000 investment rights among securities excluded from diluted EPS; their terms were not described in the sections reviewed, so they are not characterized further. Forward-looking factors mention ongoing securities litigation, while the contingencies note says management does not believe a material loss from claims is reasonably possible. The November 24, 2026 annual meeting, reported on a December 1, 2026 8-K, approved ordinary-share repurchases under prepaid-forward transactions by 293,779,457 votes to 305,120 and under capped-call transactions by 289,018,510 votes to 4,509,003, without stating how many shares will be repurchased. The earnings-release footnote says the more-than-35 GW development pipeline is speculative and that the company does not currently expect a significant portion of it to become secured power."
 }
