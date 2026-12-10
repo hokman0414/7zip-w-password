@@ -198,9 +198,47 @@ def _order(symbol: str, side: str, *, quantity: float | None = None, dollar_amou
     return p
 
 
+# A buy needs this calibrated SAT posterior. ACH and the Monte Carlo rate are not probabilities.
+CONFIDENCE_TO_BUY = 0.75
 _ACTIVE_POLICY = {"implementation", "enforcement", "enacted", "funded"}
 # Matches max_orders_per_day. The rest of the researched book stays for the next daily run.
 _DAILY_STOCK_BUYS = 6
+
+
+def _technique(r, name: str):
+    for t in getattr(r, "techniques", []) or []:
+        if getattr(t, "technique", None) == name:
+            return t
+    return None
+
+
+def months_confidence(r) -> tuple[float | None, int]:
+    """Calibrated chance the thesis is ahead over the coming months.
+
+    The number exists only when political theory, economic theory, and strategic
+    intel agree with the ACH compounder hypothesis and the red team. The count is
+    how many of those five checks pass.
+    """
+    ach = _technique(r, "Analysis of Competing Hypotheses")
+    red = _technique(r, "Red Team Analysis")
+    cross = _technique(r, "Cross-Impact Analysis")
+    bayes = _technique(r, "Bayesian Update")
+    states = (getattr(cross, "details", None) or {}).get("driver_states") or {}
+    dims = {getattr(d, "dimension", None): getattr(d, "assessment", None) for d in getattr(r, "stemple", []) or []}
+    checks = [
+        (getattr(ach, "details", None) or {}).get("leading") == "H1",
+        (getattr(red, "details", None) or {}).get("survives") is True,
+        states.get("policy_tailwind") == "favorable" or dims.get("political") == "supportive",
+        states.get("demand_growth") == "favorable" and states.get("financing_risk") != "adverse",
+        dims.get("military") == "supportive",
+    ]
+    posterior = None
+    if bayes is not None and getattr(bayes, "applied", False):
+        posterior = (getattr(bayes, "details", None) or {}).get("posterior")
+    passed = sum(bool(c) for c in checks)
+    if passed < len(checks) or not isinstance(posterior, (int, float)):
+        return None, passed
+    return float(posterior), passed
 
 
 def _stemple_view(r) -> tuple[int, list[str], str, list]:
@@ -326,31 +364,40 @@ def propose(risk: dict, reports: dict[str, CompanyReport] | None = None, limits:
                 ceiling = ""
             rationale = ("No candidate passed the independent-evidence gate with bull case >= 2x and no critical veto; "
                          "no research buys." + ceiling)
+        ranked = sorted(((months_confidence(r)[1], r.ticker) for r in (reports or {}).values()
+                         if getattr(r, "price", None)), reverse=True)
+        if ranked:
+            rationale += f" SAT buy bar is {CONFIDENCE_TO_BUY:.0%}. Closest structured read is {ranked[0][1]} at {ranked[0][0]} of 5 checks."
+        else:
+            rationale += f" SAT buy bar is {CONFIDENCE_TO_BUY:.0%}."
         out.append({"symbol": "-", "side": "none", "kind": "no_buy", "rationale": rationale, "status": "INFORMATIONAL"})
-        picks = _stemple_candidates(reports or {}, risk["holdings"], lim)
+        picks = [r for r in _stemple_candidates(reports or {}, risk["holdings"], lim)
+                 if (months_confidence(r)[0] or 0.0) >= CONFIDENCE_TO_BUY]
         share = available / len(picks) if picks else 0.0
         for r in picks:
             room = (lim.trim_to_weight - next((h.weight for h in risk["holdings"] if h.symbol == r.ticker), 0.0)) * total
             amt = min(order_cap, share, room, available)
             if amt < lim.min_trade_usd:
                 continue
-            _score, supportive, _stance, chains = _stemple_view(r)
-            policy = "; ".join(f"{c.country} {c.stage}" for c in chains[:2]) or "none linked to revenue"
+            conf, _passed = months_confidence(r)
             out.append({"symbol": r.ticker, "side": "buy", "dollar_amount": round(amt, 2), "order_type": "market",
                         "ref_price": r.price,
-                        "rationale": (f"STEMPLE supportive: {', '.join(supportive) or 'none'}. "
-                                      f"Policy: {policy}. Not a fund."),
+                        "rationale": (f"SAT posterior {conf:.0%} over the coming months. Political, economic, "
+                                      f"and strategic reads agree."),
                         "kind": "stock_buy", "status": APPROVAL,
                         "review_equity_order": _order(r.ticker, "buy", dollar_amount=amt)})
             available -= amt
     else:
+        fresh = [r for r in fresh if (months_confidence(r)[0] or 0.0) >= CONFIDENCE_TO_BUY]
         per = min(lim.max_new_position_weight * total, available / max(len(fresh), 1))
         for r in sorted(fresh, key=lambda r: r.tally.independent_yes, reverse=True):
             if per < lim.min_trade_usd:
                 continue
+            conf, _passed = months_confidence(r)
             out.append({"symbol": r.ticker, "side": "buy", "dollar_amount": round(per, 2), "order_type": "market",
                         "ref_price": r.price,
-                        "rationale": f"QUALIFIED ({r.tally.independent_yes}/100 independent YES); starter position capped at {lim.max_new_position_weight:.0%}",
+                        "rationale": (f"QUALIFIED ({r.tally.independent_yes}/100 independent YES) and SAT posterior "
+                                      f"{conf:.0%} over the coming months"),
                         "kind": "research_buy", "status": APPROVAL,
                         "review_equity_order": _order(r.ticker, "buy", dollar_amount=per)})
             available -= per
