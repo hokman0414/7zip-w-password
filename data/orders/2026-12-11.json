@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-11",
+  "created_at": "2026-12-11T14:48:51.342742+00:00",
+  "armed": true,
+  "blocked_reasons": [],
+  "drawdown_from_hwm": 0.2154,
+  "high_water_mark": 12451.647455273109,
+  "buys_halted": true,
+  "orders": [
+    {
+      "symbol": "BRK.B",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "est_usd": 356.48,
+      "ref_price": 561.325,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "85% ETF conversion: sell this holding",
+      "ref_id": "72257765-95e1-5d1f-86c1-c6a75485a1d8",
+      "params": {
+        "symbol": "BRK.B",
+        "side": "sell",
+        "type": "market",
+        "quantity": "0.635061",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": false
+    },
+    {
+      "symbol": "NVDA",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "est_usd": 341.97,
+      "ref_price": 124.33,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "85% ETF conversion: sell this holding",
+      "ref_id": "3119ed61-0db6-523b-86c8-0cef98823aac",
+      "params": {
+        "symbol": "NVDA",
+        "side": "sell",
+        "type": "market",
+        "quantity": "2.750501",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": false
+    },
+    {
+      "symbol": "AMD",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "est_usd": 278.48,
+      "ref_price": 407.6001,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "85% ETF conversion: sell this holding",
+      "ref_id": "cc32ff7b-17d2-54cb-bc43-5254821519d7",
+      "params": {
+        "symbol": "AMD",
+        "side": "sell",
+        "type": "market",
+        "quantity": "0.683215",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": true
+    },
+    {
+      "symbol": "VTI",
+      "side": "buy",
+      "kind": "etf_conversion",
+      "est_usd": 400.0,
+      "ref_price": null,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "85% ETF conversion: buy VTI toward 35% ($3,419 of room; this order is capped at $400)",
+      "ref_id": "7ea2e822-6eea-5bcb-a579-2a525a1969e8",
+      "params": {
+        "symbol": "VTI",
+        "side": "buy",
+        "type": "market",
+        "dollar_amount": "400.00",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": false
+    },
+    {
+      "symbol": "BUG",
+      "side": "buy",
+      "kind": "etf_conversion",
+      "est_usd": 400.0,
+      "ref_price": null,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "85% ETF conversion: buy BUG toward 18% ($1,758 of room; this order is capped at $400)",
+      "ref_id": "89b31284-3aac-508e-be0f-c1a48507fb2c",
+      "params": {
+        "symbol": "BUG",
+        "side": "buy",
+        "type": "market",
+        "dollar_amount": "400.00",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": false
+    },
+    {
+      "symbol": "VXUS",
+      "side": "buy",
+      "kind": "etf_conversion",
+      "est_usd": 176.92,
+      "ref_price": null,
+      "max_quote_drift_pct": 0.05,
+      "rationale": "85% ETF conversion: buy VXUS toward 18% ($1,758 of room; this order is capped at $400)",
+      "ref_id": "dcb78f88-444b-5322-ae7d-567e072139c1",
+      "params": {
+        "symbol": "VXUS",
+        "side": "buy",
+        "type": "market",
+        "dollar_amount": "176.92",
+        "account_number": "$ROBINHOOD_AGENTIC_ACCOUNT",
+        "time_in_force": "gfd",
+        "market_hours": "regular_hours"
+      },
+      "clipped": true
+    }
+  ],
+  "would_place_if_armed": [],
+  "rejected": [
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "cooldown: traded sell on 2026-12-10"
+    },
+    {
+      "symbol": "WDC",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "cooldown: traded sell on 2026-12-10"
+    },
+    {
+      "symbol": "BN",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "cooldown: traded sell on 2026-12-10"
+    },
+    {
+      "symbol": "NFLX",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "ELV",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "AVO",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "GOOGL",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "GLD",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "cooldown: traded sell on 2026-12-10"
+    },
+    {
+      "symbol": "SPCX",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "MSFT",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "CODA",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "CIFR",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "MPTI",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "META",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "cooldown: traded sell on 2026-12-10"
+    },
+    {
+      "symbol": "EWY",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "SIL",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "PLPC",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "NBIS",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "IREN",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "WULF",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "DRAM",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "SNDK",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "AMZN",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "cooldown: traded sell on 2026-12-10"
+    },
+    {
+      "symbol": "ONDS",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "DUK",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "STX",
+      "side": "sell",
+      "kind": "etf_conversion",
+      "reason": "clipped below min_order_usd (turnover left $976.92)"
+    },
+    {
+      "symbol": "SGOV",
+      "side": "buy",
+      "kind": "etf_conversion",
+      "reason": "max_orders_per_day reached"
+    }
+  ],
+  "instructions": "Sells first. For each order: substitute ROBINHOOD_AGENTIC_ACCOUNT, call review_equity_order; skip if order_checks/alerts are non-empty or the quoted price drifts more than max_quote_drift_pct from ref_price; otherwise call place_equity_order with the same params and ref_id. Never place an order that is not in `orders`."
+}
