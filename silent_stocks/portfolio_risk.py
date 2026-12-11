@@ -77,7 +77,7 @@ def _beta(r: list[float], m: list[float]) -> float | None:
     return 0.67 * raw + 0.33
 
 
-FUND_TYPES = {"commodity_etf", "country_etf", "index_etf"}
+FUND_TYPES = {"commodity_etf", "country_etf", "index_etf", "treasury_etf"}
 # Only vetoes derived from the company's own filings/listing/research justify selling a holding. Data-availability
 # vetoes (missing fundamentals for ETFs or foreign filers, stale data) are not evidence about the security.
 ACTIONABLE_VETOES = {"GOING_CONCERN", "CASH_RUNWAY", "SEVERE_DILUTION", "NEGATIVE_EQUITY", "LISTING_NONCOMPLIANT",

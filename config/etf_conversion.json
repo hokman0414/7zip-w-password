@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "buys": true,
+  "keep": ["LLY", "MU"],
+  "targets": [
+    {"symbol": "VTI", "weight": 0.35, "asset_type": "index_etf"},
+    {"symbol": "BUG", "weight": 0.18, "asset_type": "index_etf"},
+    {"symbol": "VXUS", "weight": 0.18, "asset_type": "index_etf"},
+    {"symbol": "SGOV", "weight": 0.14, "asset_type": "treasury_etf"}
+  ]
+}

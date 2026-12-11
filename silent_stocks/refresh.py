@@ -27,6 +27,8 @@ def refresh_plan(settings: Settings, holdings: list[str], extra: list[str] | Non
     as_of = as_of or datetime.now(timezone.utc).date()
     start = date(as_of.year - 1, as_of.month, 1)
     syms = list(dict.fromkeys([s.upper() for s in DEFAULT_WATCHLIST + tracked_symbols() + holdings + _latest_screen(settings) + (extra or [])] + ["SPY"]))
+    from .conversion import target_symbols
+    syms = list(dict.fromkeys(syms + target_symbols()))
     return {"symbols": syms, "batches": [syms[i:i + 10] for i in range(0, len(syms), 10)],
             "historicals": {"interval": "month", "start_time": f"{start.isoformat()}T00:00:00Z",
                             "end_time": f"{date(as_of.year, as_of.month, 1).isoformat()}T00:00:00Z"},
