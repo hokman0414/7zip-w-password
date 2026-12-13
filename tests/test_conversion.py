@@ -4,9 +4,11 @@ from dataclasses import replace
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
+import json
+
 import pytest
 
-from silent_stocks.config import Settings
+from silent_stocks.config import ROOT, Settings
 from silent_stocks.conversion import active_proposals, conversion_proposals, load_conversion
 from silent_stocks.execution import plan_orders
 from silent_stocks.portfolio_risk import assess
@@ -80,12 +82,24 @@ def book():
                           "holdings": holdings}}
 
 
-def test_targets_sum_to_85_percent():
-    conv = load_conversion()
-    assert conv is not None
-    assert sum(t["weight"] for t in conv["targets"]) == pytest.approx(0.85)
-    assert conv["keep"] == ["LLY", "MU"]
-    assert conv["buys"] is True
+def test_live_sleeve_is_paused_until_the_operator_approves():
+    assert load_conversion() is None
+    raw = json.loads((ROOT / "config" / "etf_conversion.json").read_text())
+    assert raw["enabled"] is False
+    assert raw["buys"] is False
+    assert raw["sells"] is False
+    assert raw["require_approval"] is True
+    assert raw["do_not_buy"] == ["VOO", "SPY", "QQQ", "CIBR", "BUG"]
+    assert sum(t["weight"] for t in raw["targets"]) == pytest.approx(1.0)
+    assert [t["symbol"] for t in raw["targets"]] == ["VTI", "VXUS", "SCHD", "AVUV", "SGOV"]
+
+
+def test_paused_sells_and_banned_buys_drop_out_of_the_plan():
+    risk = assess(book(), core_symbol=None)
+    props = conversion_proposals(risk, {**SLEEVE, "sells": False, "do_not_buy": ["BUG", "SPY"]}, max_order_usd=400)
+    assert props and all(p["side"] == "buy" for p in props)
+    assert "BUG" not in {p["symbol"] for p in props}
+    assert "SPY" not in {p["symbol"] for p in props}
 
 
 def test_buys_stay_off_when_the_operator_turns_them_off():
