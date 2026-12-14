@@ -112,17 +112,53 @@
       "as_of": "2026-12-08",
       "source": "historic fill",
       "gap": "SPY buy at 720.61 vs regular price 724.005 (+0.5%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-11",
+      "source": "historic fill",
+      "gap": "SPY sell at 721.54 vs regular price 703.03 (-2.6%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-11",
+      "source": "historic fill",
+      "gap": "WDC sell at 316.877 vs regular price 296.25 (-6.5%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-11",
+      "source": "historic fill",
+      "gap": "GLD sell at 345.2 vs regular price 340.03 (-1.5%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-11",
+      "source": "historic fill",
+      "gap": "META sell at 667.86 vs regular price 665.895 (-0.3%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-11",
+      "source": "historic fill",
+      "gap": "AMZN sell at 256.7 vs regular price 251.71 (-1.9%). No shared trim fraction moves."
+    },
+    {
+      "as_of": "2026-12-11",
+      "source": "historic fill",
+      "gap": "BN sell at 41.745 vs regular price 41.52 (-0.5%). No shared trim fraction moves."
     }
   ],
   "scored_ref_ids": [
     "0058f9db-5f27-54e6-b29f-77c47468e2f7",
     "1afa2eb3-463b-59bf-b71d-389034bbf8af",
+    "1fc20d7f-931f-5d1c-b128-6db86076fee7",
+    "358393e3-72fc-5c12-8d83-d065f0b0de6f",
     "4020b73b-744e-57df-9018-94dd385f7e9b",
     "501efe14-9a6a-503c-aff6-48fe0c5632d1",
     "53ff0204-aa8d-54d4-ac67-f7a184e3835b",
+    "5df059de-d6f7-5f46-aab6-46d4ce8eba42",
+    "6b7740ed-9687-5efd-8cde-f8b4b576e42a",
     "7279ed3c-3575-5826-aee4-276abcdcae18",
     "72d13e78-d725-5842-a293-dca851785fb5",
+    "856e4da1-3344-5df9-9755-1f8b37cb3328",
     "86da871a-5605-5df0-b981-575562b334f4",
+    "abf7b947-3aec-56a1-aa92-beefaad1f681",
     "b6fe14cf-44f1-5085-97ba-0e50a75127d5",
     "ce842aa4-909c-5044-af55-2b6c9f2bef6e",
     "e2c07266-dbbe-527b-a0bd-7d047ffbc948",

@@ -89,18 +89,22 @@ def cmd_propose(a, s):
     from .connectors.market import SnapshotMarketConnector
     from .db import Store
     from .execution import AutotradeConfig
-    from .portfolio_risk import assess, propose
+    from .portfolio_risk import assess
     m = SnapshotMarketConnector(s.snapshot_dir)
     if not m.positions:
         sys.exit("no portfolio snapshot found under data/snapshots/robinhood (capture via the Robinhood MCP)")
     reports = {r.ticker: r for r in Store(s.db_path).latest_reports()}
+    from .conversion import active_proposals, annotate_holdings, load_conversion
     cfg = AutotradeConfig.load()
+    conversion = load_conversion()
+    if conversion:
+        annotate_holdings(m.positions, conversion)
     risk = assess(m.positions, reports, core_symbol=cfg.reinvest_symbol)
     out = {"risk": {k: v for k, v in risk.items() if k != "holdings"},
            "holdings": [{"symbol": h.symbol, "weight": round(h.weight, 4), "vol": h.vol, "beta": h.beta,
                          "research_status": h.report_status, "critical_vetoes": h.critical_vetoes} for h in risk["holdings"]],
-           "proposals": propose(risk, reports, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol,
-                                max_order_usd=cfg.max_order_usd),
+           "proposals": active_proposals(risk, reports, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol,
+                                         max_order_usd=cfg.max_order_usd, conversion=conversion),
            "notice": "Proposals only. This system never calls place_equity_order. Review each with review_equity_order and approve manually."}
     print(json.dumps(out, indent=2, default=str))
 
@@ -145,21 +149,32 @@ def cmd_validate_research(a, s):
 
 
 def cmd_plan_orders(a, s):
+    from .conversion import active_proposals, annotate_holdings, load_conversion
     from .execution import AutotradeConfig, load_state, plan_orders, save_state, write_plan
+    from .portfolio_risk import assess
     from .refresh import latest_portfolio_doc, validate_portfolio
     now = datetime.now(timezone.utc)
     doc, _ = latest_portfolio_doc(s)
     if doc is None:
         sys.exit("no portfolio snapshot")
     errors, _ = validate_portfolio(doc, now)
-    props_path = s.data_dir / "state" / "latest_proposals.json"
-    if not props_path.exists():
-        sys.exit("no proposals; run `silent-stocks daily` first")
-    props = json.loads(props_path.read_text())
-    if props["created_at"][:10] != now.date().isoformat():
-        errors.append(f"proposals are from {props['created_at'][:10]}, not today")
+    cfg = AutotradeConfig.load()
+    conversion = load_conversion()
+    if conversion:
+        annotate_holdings(doc, conversion)
+        risk = assess(doc, core_symbol=cfg.reinvest_symbol)
+        proposals = active_proposals(risk, {}, hedge_symbol=cfg.hedge_symbol, reinvest_symbol=cfg.reinvest_symbol,
+                                     max_order_usd=cfg.max_order_usd, conversion=conversion)
+    else:
+        props_path = s.data_dir / "state" / "latest_proposals.json"
+        if not props_path.exists():
+            sys.exit("no proposals; run `silent-stocks daily` first")
+        props = json.loads(props_path.read_text())
+        if props["created_at"][:10] != now.date().isoformat():
+            errors.append(f"proposals are from {props['created_at'][:10]}, not today")
+        proposals = props["proposals"]
     state = load_state(s)
-    plan = plan_orders(AutotradeConfig.load(), s, props["proposals"], doc, errors, now, state)
+    plan = plan_orders(cfg, s, proposals, doc, errors, now, state)
     state["high_water_mark"] = plan["high_water_mark"]
     save_state(s, state)
     path = write_plan(s, plan)

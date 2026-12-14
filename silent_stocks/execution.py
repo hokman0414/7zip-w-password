@@ -134,6 +134,11 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
     turnover_left = cfg.max_daily_turnover_pct * total
     orders, rejected = [], []
     actionable = [p for p in proposals if p.get("side") in ("buy", "sell")]
+    # Once yesterday's sales have raised cash, spend half the day's turnover on the ETF buys
+    # and half on the next exits. A sell-only day still uses the full turnover.
+    funded_conversion_buys = buy_budget >= cfg.min_order_usd and any(
+        p.get("kind") == "etf_conversion" and p.get("side") == "buy" for p in actionable)
+    sell_turnover = turnover_left - min(buy_budget, turnover_left / 2) if funded_conversion_buys else turnover_left
     for p in sorted(actionable, key=lambda p: p["side"] != "sell"):
         sym, side, kind = p["symbol"], p["side"], p.get("kind", "")
 
@@ -157,7 +162,8 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
                 continue
             price = float(h["price"])
             avail = float(h.get("available", h["quantity"]))
-            qty = min(float(p["quantity"]), avail, cfg.max_order_usd / price, turnover_left / price)
+            room = sell_turnover if kind == "etf_conversion" else turnover_left
+            qty = min(float(p["quantity"]), avail, cfg.max_order_usd / price, room / price)
             qty = float(f"{qty:.6f}")
             usd = qty * price
             if usd < cfg.min_order_usd:
@@ -166,8 +172,13 @@ def plan_orders(cfg: AutotradeConfig, settings: Settings, proposals: list[dict],
             params = {"symbol": sym, "side": "sell", "type": "market", "quantity": f"{qty:.6f}"}
             ref_price = price
             clipped = float(params["quantity"]) < float(p["quantity"]) - 1e-6
+            if kind == "etf_conversion":
+                sell_turnover -= usd
         else:
-            if buys_halted:
+            # The 15% halt still blocks new stock, hedge, and core buys. The operator ordered
+            # the ETF conversion while the book was already under that line, and selling does
+            # not lift it, so those buys would never print. The 30% halt still blocks the plan.
+            if buys_halted and kind != "etf_conversion":
                 reject(f"buys halted: drawdown {drawdown:.0%} >= {cfg.drawdown_halt_buys_pct:.0%}")
                 continue
             once = state.get("next_core_order_cap_usd") if kind == "core_reinvest" else None

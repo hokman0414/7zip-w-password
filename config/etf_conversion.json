@@ -1,0 +1,15 @@
+{
+  "enabled": false,
+  "buys": false,
+  "sells": false,
+  "require_approval": true,
+  "do_not_buy": ["VOO", "SPY", "QQQ", "CIBR", "BUG"],
+  "keep": ["LLY", "MU"],
+  "targets": [
+    {"symbol": "VTI", "weight": 0.35, "asset_type": "index_etf"},
+    {"symbol": "VXUS", "weight": 0.20, "asset_type": "index_etf"},
+    {"symbol": "SCHD", "weight": 0.15, "asset_type": "dividend_etf"},
+    {"symbol": "AVUV", "weight": 0.15, "asset_type": "index_etf"},
+    {"symbol": "SGOV", "weight": 0.15, "asset_type": "treasury_etf"}
+  ]
+}
