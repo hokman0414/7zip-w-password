@@ -1,5 +1,5 @@
 {
-  "executions": 27,
+  "executions": 28,
   "high_water_mark": 12451.647455273109,
   "last_trades": {
     "AMD": {
@@ -78,8 +78,8 @@
       "side": "sell"
     },
     "VTI": {
-      "at": "2026-12-11T14:49:51.080531+00:00",
-      "ref_id": "7ea2e822-6eea-5bcb-a579-2a525a1969e8",
+      "at": "2026-12-14T14:49:39.690662+00:00",
+      "ref_id": "d1a475d9-1a6f-5836-9f50-0680ae592621",
       "side": "buy"
     },
     "VXUS": {

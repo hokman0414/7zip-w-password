@@ -1,0 +1,17 @@
+[
+  {
+    "ref_id": "d1a475d9-1a6f-5836-9f50-0680ae592621",
+    "symbol": "VTI",
+    "side": "buy",
+    "kind": "etf_conversion",
+    "verb": "buy",
+    "status": "placed",
+    "order_id": "6b2001ed-1dd0-4b88-85d3-2e8ef4b01454",
+    "broker_state": "filled",
+    "usd": 302.47,
+    "fill_price": 351.3319,
+    "fill_quantity": 0.860923,
+    "filled_at": "2026-12-14T14:49:18.153Z",
+    "recorded_at": "2026-12-14T14:49:39.690662+00:00"
+  }
+]
